@@ -1,0 +1,4 @@
+LIBRARY HwpCoachAddon
+EXPORTS
+ QueryUserActionInterface
+ IsAccessiblePath

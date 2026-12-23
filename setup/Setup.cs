@@ -1,0 +1,122 @@
+using System; using System.Collections.Generic; using System.Diagnostics; using System.Drawing; using System.IO; using System.IO.Compression; using System.Linq; using System.Reflection; using System.Text; using System.Windows.Forms; using Microsoft.Win32;
+[assembly: AssemblyTitle("오피스 따라하기 설치")]
+[assembly: AssemblyVersion("3.0.0.0")]
+static class Setup
+{
+    static readonly string Dir = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "OfficeCoach"), Data = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.ApplicationData), "OfficeCoach");
+    static readonly string[][] Apps = { new[] { "Excel", "excel.exe", "엑셀", "EXCEL" }, new[] { "Word", "winword.exe", "워드", "WINWORD" }, new[] { "PowerPoint", "powerpnt.exe", "파워포인트", "POWERPNT" } };
+    static IEnumerable<RegistryView> Views { get { if (Environment.Is64BitOperatingSystem) yield return RegistryView.Registry64; yield return RegistryView.Registry32; } }
+
+    static string AppPath(string exe)
+    {
+        foreach (var v in Views) foreach (var hive in new[] { RegistryHive.LocalMachine, RegistryHive.CurrentUser }) try { using (var b = RegistryKey.OpenBaseKey(hive, v)) using (var k = b.OpenSubKey(@"SOFTWARE\Microsoft\Windows\CurrentVersion\App Paths\" + exe)) { var p = k == null ? null : (k.GetValue("") as string ?? "").Trim('"'); if (!string.IsNullOrEmpty(p)) return p; } } catch { }
+        return null;
+    }
+    static string HwpPath()
+    {
+        foreach (var v in Views) try
+        {
+            using (var b = RegistryKey.OpenBaseKey(RegistryHive.ClassesRoot, v)) using (var c = b.OpenSubKey(@"HWPFrame.HwpObject\CLSID"))
+            {
+                var id = c == null ? null : c.GetValue("") as string; if (id == null) continue;
+                using (var s = b.OpenSubKey(@"CLSID\" + id + @"\LocalServer32")) { var p = s == null ? null : s.GetValue("") as string; if (p == null) continue; int i = p.IndexOf(".exe", StringComparison.OrdinalIgnoreCase); if (i > 0) p = p.Substring(0, i + 4).Trim('"'); return p; }
+            }
+        } catch { }
+        return AppPath("Hwp.exe");
+    }
+    /// <summary>한글이 64비트인지 실행 파일 머리말에서 확인한다</summary>
+    static bool Is64(string exe) { try { using (var f = new BinaryReader(File.Open(exe, FileMode.Open, FileAccess.Read, FileShare.ReadWrite))) { f.BaseStream.Position = 0x3C; f.BaseStream.Position = f.ReadInt32() + 4; return f.ReadUInt16() == 0x8664; } } catch { return false; } }
+    static void Put(RegistryKey root, string path, params object[] kv) { using (var k = root.CreateSubKey(path)) for (int i = 0; i < kv.Length; i += 2) k.SetValue((string)kv[i], kv[i + 1]); }
+    static void Drop(RegistryKey root, string path) { try { root.DeleteSubKeyTree(path, false); } catch { } }
+
+    static List<string> Running() { var r = new List<string>(); foreach (var a in Apps) if (Process.GetProcessesByName(a[3]).Length > 0) r.Add(a[2]); if (Process.GetProcessesByName("Hwp").Length > 0) r.Add("한글"); return r; }
+    static void StopOurs() { foreach (var p in Process.GetProcessesByName("HwpCoach")) try { if (!p.CloseMainWindow() || !p.WaitForExit(2000)) p.Kill(); p.WaitForExit(2000); } catch { } }
+
+    const string Mods = @"Software\HNC\HwpUserAction\Modules", Gone = @"Software\Microsoft\Windows\CurrentVersion\Uninstall\OfficeCoach";
+    /// <summary>이 컴퓨터에 있는 프로그램. Excel, Word, PowerPoint, Hwp</summary>
+    static List<string> Found() { var f = Apps.Where(a => AppPath(a[1]) != null).Select(a => a[0]).ToList(); if (HwpPath() != null) f.Add("Hwp"); return f; }
+    public static string Name(string id) { return id == "Hwp" ? "한글" : Apps.First(a => a[0] == id)[2]; }
+    /// <summary>윈도우의 regsvr32 로 추가 기능 파일이 스스로 등록하게 한다. 지금 사용자에게만 적용된다</summary>
+    static int Reg(string id, bool add)
+    {
+        int bad = 0; var win = Environment.GetFolderPath(Environment.SpecialFolder.Windows); bool x64 = Environment.Is64BitOperatingSystem;
+        // 설치된 오피스와 비트 수가 같은 것을 마지막에 등록해 그것이 남게 한다
+        var exe = AppPath(Apps.First(a => a[0] == id)[1]); bool off32 = exe != null && File.Exists(exe) && !Is64(exe);
+        foreach (var bit in !x64 ? new[] { "32" } : off32 ? new[] { "64", "32" } : new[] { "32", "64" })
+        {
+            var dll = Path.Combine(Dir, id, id + "Coach" + bit + ".dll"); if (!File.Exists(dll)) { if (add) bad++; continue; }
+            var sys = !x64 ? "System32" : bit == "32" ? "SysWOW64" : Environment.Is64BitProcess ? "System32" : "Sysnative";
+            using (var p = Process.Start(new ProcessStartInfo(Path.Combine(win, sys, "regsvr32.exe"), (add ? "" : "/u ") + "/s \"" + dll + "\"") { UseShellExecute = false })) { p.WaitForExit(); if (p.ExitCode != 0) bad++; }
+        }
+        return bad;
+    }
+    public static void Install(ICollection<string> want)
+    {
+        StopOurs(); Directory.CreateDirectory(Dir); var hwp = HwpPath(); bool hwp64 = hwp != null && Is64(hwp); foreach (var id in Apps.Select(a => a[0])) if (!want.Contains(id)) Reg(id, false);
+        // 예전 묶음판이 남긴 파일
+        foreach (var f in new[] { "OfficeCoach.dll", "HwpCoach.exe", "HwpCoachAddon.dll" }) try { File.Delete(Path.Combine(Dir, f)); } catch { }
+        using (var s = Assembly.GetExecutingAssembly().GetManifestResourceStream("payload.zip")) using (var z = new ZipArchive(s, ZipArchiveMode.Read, false, Encoding.UTF8))
+            foreach (var e in z.Entries)
+            {
+                if (e.FullName.EndsWith("/") || !want.Contains(e.FullName.Split('/')[0])) continue; var name = e.FullName; if (name.Contains("HwpCoachAddon")) { if (name.Contains("64") != hwp64) continue; name = "Hwp/HwpCoachAddon.dll"; }
+                var to = Path.Combine(Dir, name.Replace('/', Path.DirectorySeparatorChar)); Directory.CreateDirectory(Path.GetDirectoryName(to)); using (var i = e.Open()) using (var o = File.Create(to)) i.CopyTo(o);
+            }
+        var me = Assembly.GetExecutingAssembly().Location; var un = Path.Combine(Dir, "OfficeCoachSetup.exe"); if (!string.Equals(me, un, StringComparison.OrdinalIgnoreCase)) File.Copy(me, un, true);
+        var u = Registry.CurrentUser; var fail = want.Where(id => id != "Hwp" && Reg(id, true) > 0).ToList();
+        if (want.Contains("Hwp")) Put(u, Mods, "OfficeCoach", Path.Combine(Dir, "Hwp", "HwpCoachAddon.dll")); else ForgetHwp();
+        Put(u, Gone, "DisplayName", "오피스 따라하기", "DisplayVersion", "3.0.0", "Publisher", "Pointspot101", "DisplayIcon", un, "UninstallString", "\"" + un + "\" /uninstall", "QuietUninstallString", "\"" + un + "\" /uninstall /quiet", "InstallLocation", Dir, "NoModify", 1, "NoRepair", 1);
+        if (fail.Count > 0) throw new Exception(string.Join(", ", fail.Select(x => Name(x)).ToArray()) + "에 등록하지 못했습니다. 나머지는 설치됐습니다.");
+    }
+    /// <summary>우리가 넣은 한글 등록만 지운다. 사용자가 다른 폴더의 것을 직접 추가했으면 그대로 둔다</summary>
+    static void ForgetHwp() { using (var k = Registry.CurrentUser.OpenSubKey(Mods, true)) if (k != null && (k.GetValue("OfficeCoach") as string ?? "").StartsWith(Dir, StringComparison.OrdinalIgnoreCase)) k.DeleteValue("OfficeCoach", false); }
+    public static void Uninstall()
+    {
+        StopOurs(); foreach (var a in Apps) Reg(a[0], false); ForgetHwp(); Drop(Registry.CurrentUser, Gone);
+        foreach (var id in Apps.Select(a => a[0]).Concat(new[] { "Hwp" })) try { Directory.Delete(Path.Combine(Dir, id), true); } catch { }
+        // 지금 실행 중인 이 파일은 창이 닫힌 뒤에 지운다. 폴더는 비어 있을 때만 지운다
+        if (string.Equals(Path.GetDirectoryName(Assembly.GetExecutingAssembly().Location), Dir, StringComparison.OrdinalIgnoreCase)) try { Process.Start(new ProcessStartInfo("cmd.exe", "/c ping -n 6 127.0.0.1 >nul & del /q \"" + Path.Combine(Dir, "OfficeCoachSetup.exe") + "\" & rmdir \"" + Dir + "\"") { CreateNoWindow = true, UseShellExecute = false, WorkingDirectory = Path.GetTempPath() }); } catch { }
+        else { try { File.Delete(Path.Combine(Dir, "OfficeCoachSetup.exe")); Directory.Delete(Dir, false); } catch { } }
+    }
+
+    class Win : Form
+    {
+        void Plain() { foreach (var c in picks) c.Visible = false; note.Visible = false; text.Height = S(270); }
+        readonly Label head = new Label(), text = new Label(); readonly Button go = new Button(), other = new Button(); readonly List<CheckBox> picks = new List<CheckBox>(); readonly bool un; bool done; readonly float k;
+        int S(int v) { return (int)(v * k); }
+        public Win(bool uninstall)
+        {
+            un = uninstall; using (var g = Graphics.FromHwnd(IntPtr.Zero)) k = g.DpiX / 96f; Text = un ? "오피스 따라하기 제거" : "오피스 따라하기 설치"; FormBorderStyle = FormBorderStyle.FixedDialog; MaximizeBox = false; StartPosition = FormStartPosition.CenterScreen; BackColor = Color.White; ClientSize = new Size(S(620), S(430)); Font = new Font("Malgun Gothic", 10.5f); try { Icon = Icon.ExtractAssociatedIcon(Assembly.GetExecutingAssembly().Location); } catch { }
+            head.Font = new Font("Malgun Gothic", 18f, FontStyle.Bold); head.SetBounds(S(28), S(24), S(564), S(44)); text.SetBounds(S(28), S(76), S(564), S(270)); text.UseMnemonic = false;
+            foreach (var b in new[] { go, other }) { b.FlatStyle = FlatStyle.Flat; b.Font = new Font("Malgun Gothic", 11f, FontStyle.Bold); Controls.Add(b); } go.BackColor = Color.FromArgb(0x0A, 0x5C, 0xFF); go.ForeColor = Color.White; go.FlatAppearance.BorderSize = 0; go.SetBounds(S(28), S(362), S(200), S(46)); other.SetBounds(S(240), S(362), S(120), S(46)); Controls.Add(head); Controls.Add(text); other.Text = "닫기"; other.Click += (s, e) => Close(); go.Click += (s, e) => Run(); First();
+        }
+        void First()
+        {
+            if (un) { head.Text = "오피스 따라하기를 제거할까요?"; text.Text = "엑셀, 워드, 파워포인트, 한글에서 [따라하기] 메뉴가 사라집니다. 학습 기록은 남겨 두므로 다시 설치하면 이어서 할 수 있습니다.\n\n직접 만든 문서는 그대로 남습니다."; go.Text = "제거하기"; return; }
+            var f = Found(); go.Text = "설치하기";
+            if (f.Count == 0) { head.Text = "설치할 프로그램이 없습니다"; text.Text = "이 컴퓨터에서 엑셀, 워드, 파워포인트, 한글을 찾지 못했습니다.\n\n컴퓨터에 설치하는 오피스나 한글이 있어야 합니다. 웹에서 쓰는 오피스에는 넣을 수 없습니다."; go.Visible = false; other.Left = S(28); return; }
+            head.Text = "[설치하기]를 누르세요"; text.Text = "아래 프로그램에 [따라하기] 탭을 한 번에 넣습니다."; text.Height = S(30); int y = 118;
+            foreach (var id in f) { var c = new CheckBox { Text = Setup.Name(id), Tag = id, Checked = true, Font = new Font("Malgun Gothic", 12f, FontStyle.Bold) }; c.SetBounds(S(32), S(y), S(300), S(32)); Controls.Add(c); picks.Add(c); y += 36; }
+            note.Text = "관리자 권한은 필요 없고, 지금 로그인한 사용자에게만 설치됩니다.\n지울 때는 윈도우 [설정] > [앱]에서 [오피스 따라하기]를 제거하세요."; note.SetBounds(S(28), S(y + 14), S(564), S(60)); note.ForeColor = Color.FromArgb(0x55, 0x55, 0x55); Controls.Add(note);
+        }
+        readonly Label note = new Label();
+        void Run()
+        {
+            if (done) { Close(); return; } var want = picks.Where(c => c.Checked).Select(c => (string)c.Tag).ToList(); if (!un && want.Count == 0) { text.Text = "설치할 프로그램을 하나 이상 골라 주세요."; return; } var r = Running(); if (r.Count > 0) { Plain(); head.Text = "먼저 프로그램을 닫아 주세요"; text.Text = "지금 열려 있는 프로그램: " + string.Join(", ", r.ToArray()) + "\n\n작업하던 문서를 저장하고 모두 닫은 뒤, 아래 [다시 시도]를 누르세요.\n\n창이 보이지 않는데도 이 안내가 나오면 컴퓨터를 다시 시작한 뒤 설치해 주세요."; go.Text = "다시 시도"; return; }
+            Plain(); head.Text = un ? "제거하는 중입니다" : "설치하는 중입니다"; text.Text = "잠시만 기다려 주세요."; Cursor = Cursors.WaitCursor; go.Enabled = false; Application.DoEvents();
+            try
+            {
+                if (un) { Uninstall(); head.Text = "제거했습니다"; text.Text = "이 창을 닫으면 끝입니다."; }
+                else { Install(want); head.Text = "설치가 끝났습니다"; var names = string.Join(", ", want.Select(x => Setup.Name(x)).ToArray()); text.Text = names + "에 들어갔습니다.\n\n이제 할 일\n\n1. 프로그램을 열고 새 문서를 만드세요.\n2. 위쪽 메뉴 오른쪽 끝의 [따라하기] 탭을 누르세요.\n3. [사용법 배우기]나 [서류 양식 만들기]를 누르면 안내 창이 열립니다."; }
+                done = true; go.Text = "완료"; other.Visible = false;
+            }
+            catch (Exception e) { head.Text = un ? "제거하지 못했습니다" : "설치하지 못했습니다"; text.Text = e.Message + "\n\n이 화면을 사진으로 찍어 보내 주시면 원인을 찾겠습니다.\n\n" + e.GetType().Name; go.Text = "다시 시도"; }
+            Cursor = Cursors.Default; go.Enabled = true;
+        }
+    }
+    [System.Runtime.InteropServices.DllImport("user32.dll")] static extern bool SetProcessDPIAware();
+    [STAThread] static int Main(string[] a)
+    {
+        bool un = a.Contains("/uninstall"); if (a.Contains("/quiet")) { try { if (un) Uninstall(); else { var f = Found(); if (f.Count == 0) return 2; Install(f); } return 0; } catch (Exception e) { File.WriteAllText(Path.Combine(Path.GetTempPath(), "OfficeCoachSetup.log"), e.ToString()); return 1; } }
+        try { SetProcessDPIAware(); } catch { } Application.EnableVisualStyles(); Application.SetCompatibleTextRenderingDefault(false); Application.Run(new Win(un)); return 0;
+    }
+}
