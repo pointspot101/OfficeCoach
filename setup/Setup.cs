@@ -1,6 +1,6 @@
 using System; using System.Collections.Generic; using System.Diagnostics; using System.Drawing; using System.IO; using System.IO.Compression; using System.Linq; using System.Reflection; using System.Text; using System.Windows.Forms; using Microsoft.Win32;
-[assembly: AssemblyTitle("오피스 따라하기 설치")]
-[assembly: AssemblyVersion("3.0.0.0")]
+[assembly: AssemblyTitle("정보원·안보원의 문서 교실 설치")]
+[assembly: AssemblyVersion("3.1.0.0")]
 static class Setup
 {
     static readonly string Dir = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "OfficeCoach"), Data = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.ApplicationData), "OfficeCoach");
@@ -64,7 +64,7 @@ static class Setup
         var me = Assembly.GetExecutingAssembly().Location; var un = Path.Combine(Dir, "OfficeCoachSetup.exe"); if (!string.Equals(me, un, StringComparison.OrdinalIgnoreCase)) File.Copy(me, un, true);
         var u = Registry.CurrentUser; var fail = want.Where(id => id != "Hwp" && Reg(id, true) > 0).ToList();
         if (want.Contains("Hwp")) Put(u, Mods, "OfficeCoach", Path.Combine(Dir, "Hwp", "HwpCoachAddon.dll")); else ForgetHwp();
-        Put(u, Gone, "DisplayName", "오피스 따라하기", "DisplayVersion", "3.0.0", "Publisher", "Pointspot101", "DisplayIcon", un, "UninstallString", "\"" + un + "\" /uninstall", "QuietUninstallString", "\"" + un + "\" /uninstall /quiet", "InstallLocation", Dir, "NoModify", 1, "NoRepair", 1);
+        Put(u, Gone, "DisplayName", "정보원·안보원의 문서 교실", "DisplayVersion", "3.1.0", "Publisher", "Pointspot101", "DisplayIcon", un, "UninstallString", "\"" + un + "\" /uninstall", "QuietUninstallString", "\"" + un + "\" /uninstall /quiet", "InstallLocation", Dir, "NoModify", 1, "NoRepair", 1);
         if (fail.Count > 0) throw new Exception(string.Join(", ", fail.Select(x => Name(x)).ToArray()) + "에 등록하지 못했습니다. 나머지는 설치됐습니다.");
     }
     /// <summary>우리가 넣은 한글 등록만 지운다. 사용자가 다른 폴더의 것을 직접 추가했으면 그대로 둔다</summary>
@@ -85,18 +85,18 @@ static class Setup
         int S(int v) { return (int)(v * k); }
         public Win(bool uninstall)
         {
-            un = uninstall; using (var g = Graphics.FromHwnd(IntPtr.Zero)) k = g.DpiX / 96f; Text = un ? "오피스 따라하기 제거" : "오피스 따라하기 설치"; FormBorderStyle = FormBorderStyle.FixedDialog; MaximizeBox = false; StartPosition = FormStartPosition.CenterScreen; BackColor = Color.White; ClientSize = new Size(S(620), S(430)); Font = new Font("Malgun Gothic", 10.5f); try { Icon = Icon.ExtractAssociatedIcon(Assembly.GetExecutingAssembly().Location); } catch { }
+            un = uninstall; using (var g = Graphics.FromHwnd(IntPtr.Zero)) k = g.DpiX / 96f; Text = un ? "정보원·안보원의 문서 교실 제거" : "정보원·안보원의 문서 교실 설치"; FormBorderStyle = FormBorderStyle.FixedDialog; MaximizeBox = false; StartPosition = FormStartPosition.CenterScreen; BackColor = Color.White; ClientSize = new Size(S(620), S(430)); Font = new Font("Malgun Gothic", 10.5f); try { Icon = Icon.ExtractAssociatedIcon(Assembly.GetExecutingAssembly().Location); } catch { }
             head.Font = new Font("Malgun Gothic", 18f, FontStyle.Bold); head.SetBounds(S(28), S(24), S(564), S(44)); text.SetBounds(S(28), S(76), S(564), S(270)); text.UseMnemonic = false;
             foreach (var b in new[] { go, other }) { b.FlatStyle = FlatStyle.Flat; b.Font = new Font("Malgun Gothic", 11f, FontStyle.Bold); Controls.Add(b); } go.BackColor = Color.FromArgb(0x0A, 0x5C, 0xFF); go.ForeColor = Color.White; go.FlatAppearance.BorderSize = 0; go.SetBounds(S(28), S(362), S(200), S(46)); other.SetBounds(S(240), S(362), S(120), S(46)); Controls.Add(head); Controls.Add(text); other.Text = "닫기"; other.Click += (s, e) => Close(); go.Click += (s, e) => Run(); First();
         }
         void First()
         {
-            if (un) { head.Text = "오피스 따라하기를 제거할까요?"; text.Text = "엑셀, 워드, 파워포인트, 한글에서 [따라하기] 메뉴가 사라집니다. 학습 기록은 남겨 두므로 다시 설치하면 이어서 할 수 있습니다.\n\n직접 만든 문서는 그대로 남습니다."; go.Text = "제거하기"; return; }
+            if (un) { head.Text = "정보원·안보원의 문서 교실을 제거할까요?"; text.Text = "엑셀, 워드, 파워포인트, 한글에서 [따라하기] 메뉴가 사라집니다. 학습 기록은 남겨 두므로 다시 설치하면 이어서 할 수 있습니다.\n\n직접 만든 문서는 그대로 남습니다."; go.Text = "제거하기"; return; }
             var f = Found(); go.Text = "설치하기";
             if (f.Count == 0) { head.Text = "설치할 프로그램이 없습니다"; text.Text = "이 컴퓨터에서 엑셀, 워드, 파워포인트, 한글을 찾지 못했습니다.\n\n컴퓨터에 설치하는 오피스나 한글이 있어야 합니다. 웹에서 쓰는 오피스에는 넣을 수 없습니다."; go.Visible = false; other.Left = S(28); return; }
             head.Text = "[설치하기]를 누르세요"; text.Text = "아래 프로그램에 [따라하기] 탭을 한 번에 넣습니다."; text.Height = S(30); int y = 118;
             foreach (var id in f) { var c = new CheckBox { Text = Setup.Name(id), Tag = id, Checked = true, Font = new Font("Malgun Gothic", 12f, FontStyle.Bold) }; c.SetBounds(S(32), S(y), S(300), S(32)); Controls.Add(c); picks.Add(c); y += 36; }
-            note.Text = "관리자 권한은 필요 없고, 지금 로그인한 사용자에게만 설치됩니다.\n지울 때는 윈도우 [설정] > [앱]에서 [오피스 따라하기]를 제거하세요."; note.SetBounds(S(28), S(y + 14), S(564), S(60)); note.ForeColor = Color.FromArgb(0x55, 0x55, 0x55); Controls.Add(note);
+            note.Text = "관리자 권한은 필요 없고, 지금 로그인한 사용자에게만 설치됩니다.\n지울 때는 윈도우 [설정] > [앱]에서 [정보원·안보원의 문서 교실]를 제거하세요."; note.SetBounds(S(28), S(y + 14), S(564), S(60)); note.ForeColor = Color.FromArgb(0x55, 0x55, 0x55); Controls.Add(note);
         }
         readonly Label note = new Label();
         void Run()

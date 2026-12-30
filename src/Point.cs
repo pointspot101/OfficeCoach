@@ -82,7 +82,13 @@ namespace OfficeCoach
 
         // ---- 찾을 곳을 위쪽 메뉴와 열린 메뉴 창으로 좁힌다. 문서 내용은 보지 않는다
         delegate bool Enum(IntPtr h, IntPtr l); [DllImport("user32.dll")] static extern bool EnumChildWindows(IntPtr p, Enum e, IntPtr l); [DllImport("user32.dll")] static extern bool EnumWindows(Enum e, IntPtr l); [DllImport("user32.dll")] static extern bool IsWindowVisible(IntPtr h); [DllImport("user32.dll", CharSet = CharSet.Unicode)] static extern int GetClassName(IntPtr h, StringBuilder b, int n); [DllImport("user32.dll")] static extern uint GetWindowThreadProcessId(IntPtr h, out uint p); [DllImport("user32.dll")] static extern bool GetWindowRect(IntPtr h, out RC r); [StructLayout(LayoutKind.Sequential)] struct RC { public int L, T, R, B; }
+        [StructLayout(LayoutKind.Sequential)] struct GTI { public int cb, flags; public IntPtr active, focus, capture, menu, move, caret; public RC rc; }
+        [DllImport("user32.dll")] static extern bool GetGUIThreadInfo(uint t, ref GTI g);
+        /// <summary>다른 프로그램 창에서 지금 입력을 받는 곳</summary>
+        public static IntPtr FocusOf(IntPtr main) { if (main == IntPtr.Zero) return main; uint p; var g = new GTI(); g.cb = Marshal.SizeOf(typeof(GTI)); return GetGUIThreadInfo(GetWindowThreadProcessId(main, out p), ref g) ? g.focus : IntPtr.Zero; }
         public static string Class(IntPtr h) { var b = new StringBuilder(64); GetClassName(h, b, 64); return b.ToString(); }
+        /// <summary>이 종류의 보이는 창 가운데 가장 앞에 있는 것</summary>
+        public static IntPtr Top(string cls) { var r = IntPtr.Zero; EnumWindows((h, l) => { if (!IsWindowVisible(h) || Class(h) != cls) return true; r = h; return false; }, IntPtr.Zero); return r; }
         public static uint Pid(IntPtr h) { uint p; GetWindowThreadProcessId(h, out p); return p; }
         static IEnumerable<IntPtr> Ribbon(IntPtr main)
         {

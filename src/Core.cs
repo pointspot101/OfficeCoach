@@ -214,15 +214,18 @@ namespace OfficeCoach
     public static class Com
     {
         static readonly CultureInfo En = new CultureInfo("en-US");
+        /// <summary>옆에 붙는 방식에서 문서를 읽는 도중 사용자가 누르기 시작하면 바로 그만둔다. 계속 읽으면 워드가 메뉴 칸의 입력을 본문으로 되돌린다</summary>
+        public static Func<bool> Guard; public static bool Cut;
+        static void Go() { if (Guard == null) return; if (Cut || Guard()) { Cut = true; throw new System.Runtime.InteropServices.COMException("읽기를 멈춤", unchecked((int)0x80010001)); } }
         const BindingFlags GetF = BindingFlags.GetProperty | BindingFlags.InvokeMethod | BindingFlags.Public | BindingFlags.Instance;
         public static object Get(object o, string name, params object[] a)
         {
-            try { return o.GetType().InvokeMember(name, GetF, null, o, a, En); }
+            Go(); try { return o.GetType().InvokeMember(name, GetF, null, o, a, En); }
             catch (TargetInvocationException e) { throw e.InnerException ?? e; }
         }
         public static object Prop(object o, string name, params object[] a)
         {
-            try { return o.GetType().InvokeMember(name, BindingFlags.GetProperty | BindingFlags.Public | BindingFlags.Instance, null, o, a, En); }
+            Go(); try { return o.GetType().InvokeMember(name, BindingFlags.GetProperty | BindingFlags.Public | BindingFlags.Instance, null, o, a, En); }
             catch (TargetInvocationException e) { throw e.InnerException ?? e; }
         }
         public static void Set(object o, string name, object val)
@@ -296,7 +299,15 @@ namespace OfficeCoach
         public static string Sample(string kind, Lesson l)
         {
             var ext = kind == "Excel" ? ".xlsx" : kind == "Word" ? ".docx" : kind == "PowerPoint" ? ".pptx" : ".hwpx";
-            return System.IO.Path.Combine(System.IO.Path.Combine(System.IO.Path.Combine(AppDir, "forms"), kind), l.N + ext);
+            return System.IO.Path.Combine(System.IO.Path.Combine(System.IO.Path.Combine(AppDir, "forms"), kind), (Ed.Side ? Speech.Key(l.N) : l.N) + ext);
+        }
+        /// <summary>문서 폴더 안의 이 프로그램 폴더. 완성본과 학습 기록을 사용자가 눌렀을 때만 만든다</summary>
+        public static string Mine { get { return Ed.Side ? "문서 교실" : "오피스 따라하기"; } }
+        /// <summary>스토어로 설치한 파일은 다른 프로그램이 열지 못할 수 있어 문서 폴더에 복사해서 연다</summary>
+        public static string Lend(string p, Lesson l)
+        {
+            if (!Ed.Side) return p; var dir = System.IO.Path.Combine(System.IO.Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.MyDocuments), Mine), "완성본"); Directory.CreateDirectory(dir);
+            var to = System.IO.Path.Combine(dir, l.N + System.IO.Path.GetExtension(p)); if (!File.Exists(to)) File.Copy(p, to); return to;
         }
     }
 }

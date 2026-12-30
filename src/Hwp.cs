@@ -82,7 +82,8 @@ namespace OfficeCoach
         /// <summary>완성본은 문서 폴더에 복사해서 연다. 원본은 그대로 둔다</summary>
         public void OpenSample(string p)
         {
-            var dir = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.MyDocuments), "오피스 따라하기"); Directory.CreateDirectory(dir);
+            if (Ed.Side) { Process.Start(p); return; }      // 이미 문서 폴더에 복사된 것이다
+            var dir = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.MyDocuments), Store.Mine); Directory.CreateDirectory(dir);
             string n = Path.GetFileNameWithoutExtension(p), to = Path.Combine(dir, n + ".hwpx"); for (int i = 2; File.Exists(to); i++) to = Path.Combine(dir, n + " (" + i + ").hwpx");
             File.Copy(p, to); Process.Start(to);
         }
@@ -131,12 +132,14 @@ namespace OfficeCoach
         [DllImport("user32.dll")] static extern bool SetWindowPos(IntPtr h, IntPtr after, int x, int y, int w, int hh, uint f);
         [DllImport("user32.dll")] static extern IntPtr GetForegroundWindow();
         [DllImport("user32.dll")] static extern uint GetWindowThreadProcessId(IntPtr h, out uint pid);
-        readonly CoachView view = new CoachView(); readonly HwpHost host; readonly System.Windows.Forms.Timer follow = new System.Windows.Forms.Timer(); IntPtr hwnd; int wide; bool snapped, top; int lost; float k;
+        readonly CoachView view = new CoachView(); readonly IHost host; readonly System.Windows.Forms.Timer follow = new System.Windows.Forms.Timer(); IntPtr hwnd; int wide; bool snapped, top, seen; int lost; float k;
         public EventWaitHandle SigUse, SigForm;
-        public DockForm(object hwp, bool form)
+        public CoachView View { get { return view; } }
+        public DockForm(object hwp, bool form) : this(new HwpHost(hwp), form) { }
+        public DockForm(IHost h, bool form)
         {
             using (var g = Graphics.FromHwnd(IntPtr.Zero)) k = g.DpiX / 96f; wide = (int)(390 * k);
-            host = new HwpHost(hwp); Text = "한글 따라하기"; FormBorderStyle = FormBorderStyle.SizableToolWindow; ShowInTaskbar = false; StartPosition = FormStartPosition.Manual; BackColor = Color.White; Size = new Size(wide, 700);
+            host = h; Text = h.Name + " 따라하기"; FormBorderStyle = FormBorderStyle.SizableToolWindow; ShowInTaskbar = false; StartPosition = FormStartPosition.Manual; BackColor = Color.White; Size = new Size(wide, 700);
             view.Dock = DockStyle.Fill; Controls.Add(view); view.Attach(host); view.Open(form); view.Widen = z => Fit(); Fit(); follow.Interval = 200; follow.Tick += (s, e) => Follow(); Load += (s, e) => { Follow(); follow.Start(); };
         }
         /// <summary>글자를 키우면 안내 창도 넓히되 화면의 절반은 문서에 남긴다</summary>
@@ -144,15 +147,17 @@ namespace OfficeCoach
         void Follow()
         {
             if (SigUse != null && SigUse.WaitOne(0)) { Show(); view.Open(false); Activate(); } if (SigForm != null && SigForm.WaitOne(0)) { Show(); view.Open(true); Activate(); }
-            if (hwnd == IntPtr.Zero || !IsWindow(hwnd) || lost > 0) hwnd = host.Window;
-            if (hwnd == IntPtr.Zero || !IsWindow(hwnd) || !IsWindowVisible(hwnd)) { if (++lost > 15) Close(); return; }
-            lost = 0; if (IsIconic(hwnd)) { if (Visible && Opacity > 0) Opacity = 0; return; }
+            if (hwnd == IntPtr.Zero || !IsWindow(hwnd) || lost > 0) hwnd = host.Main;
+            if (hwnd == IntPtr.Zero || !IsWindow(hwnd) || !IsWindowVisible(hwnd)) { if (seen && Ed.Side) Opacity = 0; if (++lost > (seen ? Ed.Side ? 5 : 15 : 60)) Close(); return; }
+            // 새 통합 문서처럼 창이 따로 뜨면 그 창으로 옮겨 붙는다
+            if (Ed.Side && !(host is HwpHost)) { var f = GetForegroundWindow(); if (f != hwnd && Finder.Pid(f) == Finder.Pid(hwnd) && Finder.Class(f) == Finder.Class(hwnd) && IsWindowVisible(f)) { hwnd = f; snapped = false; } }
+            lost = 0; seen = true; if (IsIconic(hwnd)) { if (Visible && Opacity > 0) Opacity = 0; return; }
             if (Opacity < 1) Opacity = 1;
             RECT r; GetWindowRect(hwnd, out r);
             if (!snapped)
             {
                 // 처음 한 번만 한글 창을 왼쪽으로 줄여 나란히 놓는다
-                snapped = true; Remember(r); var a = Screen.FromHandle(hwnd).WorkingArea; ShowWindow(hwnd, 9); SetWindowPos(hwnd, IntPtr.Zero, a.Left, a.Top, a.Width - wide, a.Height, 0x0014); GetWindowRect(hwnd, out r); Store.Set("hwp.snap", r.L + "," + r.T + "," + r.R + "," + r.B);
+                snapped = true; Remember(r); var a = Screen.FromHandle(hwnd).WorkingArea; ShowWindow(hwnd, 9); SetWindowPos(hwnd, IntPtr.Zero, a.Left, a.Top, a.Width - wide, a.Height, 0x0014); GetWindowRect(hwnd, out r); Store.Set("hwp.snap", r.L + "," + r.T + "," + r.R + "," + r.B); if (Ed.Side) SetForegroundWindow(hwnd);
             }
             var area = Screen.FromHandle(hwnd).WorkingArea; int x = Math.Min(r.R, area.Right - Width), y = Math.Max(area.Top, r.T), hh = Math.Min(r.B, area.Bottom) - y;
             if (Left != x || Top != y || Height != hh) SetBounds(x, y, Width, Math.Max((int)(420 * k), hh));
@@ -161,7 +166,7 @@ namespace OfficeCoach
         }
         /// <summary>줄이기 전 한글 창의 크기. 지난번에 되돌리지 못하고 끝났으면 그때 적어 둔 값을 그대로 쓴다</summary>
         void Remember(RECT r) { if (Store.Get("hwp.was") != "" && Store.Get("hwp.snap") == r.L + "," + r.T + "," + r.R + "," + r.B) return; if (snappedOnce) return; snappedOnce = true; Store.Set("hwp.was", (IsZoomed(hwnd) ? "1" : "0") + "," + r.L + "," + r.T + "," + (r.R - r.L) + "," + (r.B - r.T)); }
-        bool snappedOnce; [DllImport("user32.dll")] static extern bool IsZoomed(IntPtr h);
+        [DllImport("user32.dll")] static extern bool SetForegroundWindow(IntPtr h); bool snappedOnce; [DllImport("user32.dll")] static extern bool IsZoomed(IntPtr h);
         /// <summary>안내 창을 닫으면 한글 창을 원래 크기로 돌려놓는다. 그사이 사용자가 크기를 바꿨으면 건드리지 않는다</summary>
         protected override void OnFormClosing(FormClosingEventArgs e)
         {
@@ -172,6 +177,7 @@ namespace OfficeCoach
         protected override bool ShowWithoutActivation { get { return true; } }
     }
 
+#if !STORE
     public static class Program
     {
         [DllImport("user32.dll")] static extern bool SetProcessDPIAware();
@@ -190,4 +196,5 @@ namespace OfficeCoach
             return 0;
         }
     }
+#endif
 }

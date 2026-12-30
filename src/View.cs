@@ -214,7 +214,7 @@ namespace OfficeCoach
         string told2 = "";
         void Export()
         {
-            try { var dir = System.IO.Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.MyDocuments), "오피스 따라하기"); System.IO.Directory.CreateDirectory(dir); var p = System.IO.Path.Combine(dir, "학습 기록 " + DateTime.Now.ToString("yyyy-MM-dd HHmm") + ".csv"); System.IO.File.WriteAllText(p, Rec.Csv(Finals, Results), new System.Text.UTF8Encoding(true)); told2 = "문서 폴더의 [오피스 따라하기]에 [" + System.IO.Path.GetFileName(p) + "]" + "로 저장했습니다. 이름이나 문서 내용은 들어 있지 않습니다."; }
+            try { var dir = System.IO.Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.MyDocuments), Store.Mine); System.IO.Directory.CreateDirectory(dir); var p = System.IO.Path.Combine(dir, "학습 기록 " + DateTime.Now.ToString("yyyy-MM-dd HHmm") + ".csv"); System.IO.File.WriteAllText(p, Rec.Csv(Finals, Results), new System.Text.UTF8Encoding(true)); told2 = "문서 폴더의 [오피스 따라하기]에 [" + System.IO.Path.GetFileName(p) + "]" + "로 저장했습니다. 이름이나 문서 내용은 들어 있지 않습니다."; }
             catch (Exception e) { Store.Log("export", e); told2 = "저장하지 못했습니다. " + e.Message; }
             int top = list.TopIndex; Fill(); list.TopIndex = Math.Max(top, list.Items.Count - 1);
         }
@@ -246,7 +246,7 @@ namespace OfficeCoach
         void OpenSample()
         {
             var p = Store.Sample(host.Kind, LS[L]);
-            try { if (!System.IO.File.Exists(p)) throw new Exception("완성본 파일이 없습니다. 압축을 다시 풀어 주세요."); host.OpenSample(p); }
+            try { if (!System.IO.File.Exists(p)) throw new Exception("완성본 파일이 없습니다. 압축을 다시 풀어 주세요."); host.OpenSample(Store.Lend(p, LS[L])); }
             catch (Exception e) { Store.Log("sample", e); bad = "완성본을 열지 못했습니다. " + e.Message; Act(); Arrange(); Invalidate(true); }
         }
 
@@ -339,7 +339,8 @@ namespace OfficeCoach
             busy = true; int mine = ver; var was = step + "|" + bad + soft + hold;
             try
             {
-                var x = host.Read(LS[L]);
+                if (Far && host.Kind != "Excel" && !stir[0] && (DateTime.Now - readAt).TotalSeconds < 4) return;      // 손댄 것이 없으면 다시 읽지 않는다
+                stir[0] = false; readAt = DateTime.Now; object x; bool cut; x = Look2(() => host.Read(LS[L]), out cut); if (cut) { stir[0] = true; return; }
                 if (x == null || mine != ver) return;
                 if (fresh && !(x is string)) { fresh = false; Enter(x); }
                 doc = x; if (hold && Cur != null && !Cur.Manual && !(x is string) && !Holds(Cur.C, x, mark)) hold = false;      // 되돌리거나 고치기 시작하면 다시 확인한다
@@ -363,6 +364,15 @@ namespace OfficeCoach
             }
             catch (Exception e) { if (++fails == 15) { Store.Log("read", e); bad = "문서를 읽지 못하고 있습니다. 입력 중이면 Enter를 누르고, 열린 창이 있으면 닫아 주세요."; } }
             finally { if (mine == ver) busy = false; if (mine == ver) { if (was != step + "|" + bad + soft + hold) Refresh2(); else GuideNow(); } }
+        }
+        // ---- 옆에 붙는 방식(스토어판): 손댄 때를 알아내고, 누르는 순간 읽기를 끊는다
+        bool Far { get { return Ed.Side && host != null && host.Kind != "Hwp"; } }
+        readonly bool[] stir = { true, true }; DateTime readAt, stirAt; uint lastIn; Point lastPos;
+        void Watch(bool click) { var i = new LII { cb = 8 }; GetLastInputInfo(ref i); var p = MousePosition; if (click || i.t != lastIn && p == lastPos) { stir[0] = stir[1] = true; stirAt = DateTime.Now; } lastIn = i.t; lastPos = p; }
+        object Look2(Func<object> f, out bool cut)
+        {
+            cut = false; if (!Far) return f(); Com.Cut = false; Com.Guard = () => GetAsyncKeyState(1) < 0 || InMenu();
+            try { var r = f(); cut = Com.Cut; return r; } catch (Exception) { if (!Com.Cut) throw; cut = true; return null; } finally { Com.Guard = null; Com.Cut = false; }
         }
         string shown = ""; int typing; object doc;
         /// <summary>칸에 오래 머물러 있으면 Enter 를 눌러야 확인된다고 알려 준다</summary>
@@ -609,12 +619,14 @@ namespace OfficeCoach
         Finder finder; Mark2 aim, spot; readonly Timer point = new Timer(); string tap = "", aimText = "", tapLine = "", hereWas = null; bool tapOk; DateTime spotUntil; IntPtr hook; Hook proc; bool pressed; int beat; Spot goal; Step goalOf; DateTime clickAt; readonly Dictionary<string, DateTime> paths = new Dictionary<string, DateTime>(); IntPtr mainH;
         delegate IntPtr Hook(int c, IntPtr w, IntPtr l);
         [DllImport("user32.dll")] static extern IntPtr SetWindowsHookEx(int id, Hook p, IntPtr m, uint t); [DllImport("user32.dll")] static extern bool UnhookWindowsHookEx(IntPtr h); [DllImport("user32.dll")] static extern IntPtr CallNextHookEx(IntPtr h, int c, IntPtr w, IntPtr l); [DllImport("kernel32.dll")] static extern uint GetCurrentThreadId(); [DllImport("user32.dll")] static extern IntPtr GetForegroundWindow(); [DllImport("user32.dll")] static extern short GetAsyncKeyState(int k); [DllImport("user32.dll")] static extern IntPtr WindowFromPoint(PT p);
+        /// <summary>안내 창이 프로그램 안이 아니라 옆에 붙은 별도 창인지. 한글판과 스토어판이 그렇다</summary>
+        bool Out { get { return Ed.Side || host.Kind == "Hwp"; } }
         void StartPointing()
         {
             if (finder != null) return; finder = new Finder(); aim = new Mark2(Color.FromArgb(0x0A, 0x5C, 0xFF), false); spot = new Mark2(Color.FromArgb(0xD3, 0x20, 0x1A), true);
             // 이 프로그램 창에서 누른 것만 본다. 다른 프로그램의 마우스는 보지 않는다
-            if (host.Kind != "Hwp") { proc = (c, w, l) => { if (c == 0 && (w.ToInt64() == 0x201 || w.ToInt64() == 0x203)) try { var q = (PT)Marshal.PtrToStructure(l, typeof(PT)); if (Locked(new Point(q.X, q.Y))) { eat = true; return new IntPtr(1); } } catch { } if (c == 0 && w.ToInt64() == 0x202 && eat) { eat = false; return new IntPtr(1); } if (c == 0 && w.ToInt64() == 0x201) clickAt = DateTime.Now; if (c == 0 && w.ToInt64() == 0x201) try { var p = (PT)Marshal.PtrToStructure(l, typeof(PT)); var h = WindowFromPoint(p); if (on && page == "lesson" && Finder.Class(h).StartsWith("NetUI")) finder.Clicked(new Point(p.X, p.Y)); } catch { } return CallNextHookEx(hook, c, w, l); }; hook = SetWindowsHookEx(7, proc, IntPtr.Zero, GetCurrentThreadId()); }
-            else Finder.Areas = Finder.Whole;
+            if (!Out) { proc = (c, w, l) => { if (c == 0 && (w.ToInt64() == 0x201 || w.ToInt64() == 0x203)) try { var q = (PT)Marshal.PtrToStructure(l, typeof(PT)); if (Locked(new Point(q.X, q.Y))) { eat = true; return new IntPtr(1); } } catch { } if (c == 0 && w.ToInt64() == 0x202 && eat) { eat = false; return new IntPtr(1); } if (c == 0 && w.ToInt64() == 0x201) clickAt = DateTime.Now; if (c == 0 && w.ToInt64() == 0x201) try { var p = (PT)Marshal.PtrToStructure(l, typeof(PT)); var h = WindowFromPoint(p); if (on && page == "lesson" && Finder.Class(h).StartsWith("NetUI")) finder.Clicked(new Point(p.X, p.Y)); } catch { } return CallNextHookEx(hook, c, w, l); }; hook = SetWindowsHookEx(7, proc, IntPtr.Zero, GetCurrentThreadId()); }
+            else if (host.Kind == "Hwp") Finder.Areas = Finder.Whole;
             point.Interval = 120; point.Tick += (s, e) => { try { Aim(); } catch (Exception x) { Store.Log("aim", x); point.Stop(); aim.Hide(); spot.Hide(); } }; point.Start();
         }
         [DllImport("user32.dll")] static extern IntPtr GetAncestor(IntPtr h, uint k);
@@ -631,16 +643,16 @@ namespace OfficeCoach
         bool Shown { get { return Visible && IsHandleCreated && IsWindowVisible(Handle); } }
         [DllImport("user32.dll")] static extern bool IsWindowVisible(IntPtr h);
         /// <summary>위쪽 메뉴의 칸(글꼴 크기 등)에 입력하거나 메뉴를 펼친 동안. 이때 문서를 읽으면 워드가 입력 위치를 본문으로 되돌려, 치던 글자가 본문에 들어간다</summary>
-        bool InMenu() { var f = GetFocus(); if (f == IntPtr.Zero || Mine(f)) return false; for (int i = 0; i < 8 && f != IntPtr.Zero; i++, f = GetParent(f)) { var c = Finder.Class(f); if (c.StartsWith("NetUI") || c.StartsWith("Net UI") || c == "MsoCommandBar") return true; } return false; }
+        bool InMenu() { var f = Ed.Side && host.Kind != "Hwp" ? Finder.FocusOf(mainH) : GetFocus(); if (f == IntPtr.Zero || Mine(f)) return false; for (int i = 0; i < 8 && f != IntPtr.Zero; i++, f = GetParent(f)) { var c = Finder.Class(f); if (c.StartsWith("NetUI") || c.StartsWith("Net UI") || c == "MsoCommandBar") return true; } return false; }
         void StopPointing() { point.Dispose(); if (hook != IntPtr.Zero) UnhookWindowsHookEx(hook); if (finder != null) finder.Stop(); if (aim != null) aim.Dispose(); if (spot != null) spot.Dispose(); }
         void Aim()
         {
-            if (host.Kind == "Hwp") { bool d = GetAsyncKeyState(1) < 0; if (d && !pressed) { var p = MousePosition; if (Finder.Pid(WindowFromPoint(new PT { X = p.X, Y = p.Y })) == Finder.Pid(mainH)) finder.Clicked(p); } pressed = d; }
+            if (Out) { short ks = GetAsyncKeyState(1); bool d = ks < 0 || (ks & 1) != 0 && !pressed; if (d && !pressed) clickAt = DateTime.Now; Watch(d); if (d && !pressed) { var p = MousePosition; if (Finder.Pid(WindowFromPoint(new PT { X = p.X, Y = p.Y })) == Finder.Pid(mainH)) finder.Clicked(p); } pressed = d; }
             var s = on && page == "lesson" ? Cur : null; if (spot.Visible && DateTime.Now > spotUntil) spot.Hide();
-            bool menu = InMenu(); if (++beat % 4 == 0 && s != null && !menu) mainH = host.Kind == "Hwp" ? host.Main : GetAncestor(Handle, 3); var fg = GetForegroundWindow(); bool front = mainH != IntPtr.Zero && (fg == mainH || Mine(fg) || (host.Kind == "Hwp" ? Finder.Pid(fg) == Finder.Pid(mainH) : GetAncestor(fg, 3) == mainH));
+            bool menu = InMenu(); bool quiet = Far && ((DateTime.Now - stirAt).TotalMilliseconds < 350 || host.Kind != "Excel" && !stir[1] && beat % 32 != 31); if (++beat % 4 == 0 && s != null && !menu && !quiet) { if (!Out) mainH = GetAncestor(Handle, 3); else { bool c0; var m0 = Look2(() => host.Main, out c0); if (!c0) mainH = (IntPtr)m0; } } var fg = GetForegroundWindow(); bool front = mainH != IntPtr.Zero && (fg == mainH || Mine(fg) || (Out ? Finder.Pid(fg) == Finder.Pid(mainH) : GetAncestor(fg, 3) == mainH));
             if (s == null || !Pointing || !Shown || Hide || hold || !front || !IsWindowEnabled(mainH) || s.Manual && s.P == null) { aim.Hide(); if (hold || Hide || s != null && s.Manual) Say2("", "", true); if (s == null || !Pointing) { goal = null; finder.Look(IntPtr.Zero, null); Say2("", "", true); } return; }
-            if (goalOf != s) { goal = null; aim.Hide(); } if (beat % 4 != 0 || MouseButtons != MouseButtons.None) return;
-                        if (!menu && !host.Editing && !busy) { try { goal = host.Where(s, doc); goalOf = s; } catch (Exception) { goal = null; } var here = host.Here; if (here != hereWas) { if (hereWas != null && here != "" && (hook == IntPtr.Zero || (DateTime.Now - clickAt).TotalSeconds < 1.5)) Tapped(here, goal == null || goal.Rect.IsEmpty && goal.Text == null || goal.Label.Contains("입력") || goal.Label.Contains("끌기")); hereWas = here; } }
+            if (goalOf != s) { goal = null; aim.Hide(); stir[1] = true; } if (beat % 4 != 0 || MouseButtons != MouseButtons.None) return;
+                        if (!menu && !quiet && !host.Editing && !busy) { try { bool c1; var g1 = (Spot)Look2(() => host.Where(s, doc), out c1); if (c1) return; goal = g1; goalOf = s; if (host.Kind != "Excel") stir[1] = false; } catch (Exception) { goal = null; } var here = host.Here; if (here != hereWas) { if (hereWas != null && here != "" && (hook == IntPtr.Zero || (DateTime.Now - clickAt).TotalSeconds < 1.5)) Tapped(here, goal == null || goal.Rect.IsEmpty && goal.Text == null || goal.Label.Contains("입력") || goal.Label.Contains("끌기")); hereWas = here; } }
             aim.Avoid = RectangleToScreen(ClientRectangle); var g = goal; if (g != null && g.Path != null) paths[string.Join("|", g.Path)] = DateTime.Now; if (g == null) { aim.Hide(); finder.Look(IntPtr.Zero, null); Say2("", tap, tapOk); return; }
             var last = finder.Last; if (last != null) { finder.Last = null; if (last.Name != "") { // 누르자마자 다음 단추로 안내가 넘어가므로, 조금 전까지 가리키던 것도 맞게 누른 것으로 친다
                 var ok = paths.Where(x => (DateTime.Now - x.Value).TotalSeconds < 4).SelectMany(x => x.Key.Split('|')).ToArray(); bool arrow = last.Name == "추가 옵션" || last.Name == "More Options"; var want = arrow ? (ok.Length > 1 ? "" : null) : ok.FirstOrDefault(x => Finder.Same(x, last.Name)); Tapped(arrow ? "▼" : last.Name.TrimEnd('.', '…'), want != null); if (want == null) { spotUntil = DateTime.Now.AddSeconds(2.2); int q = S(30 / Zoom); spot.Point(new Rectangle(last.At.X - q / 2, last.At.Y - q / 2, q, q), "방금 누른 곳"); } } }
@@ -653,7 +665,8 @@ namespace OfficeCoach
         string CapText { get { return page == "lesson" && tapLine != "" ? cap + "\n" + tapLine : cap; } }
 
         // ------------------------------------------------ 입력 초점. 단추를 누른 뒤에는 바로 문서에 이어서 칠 수 있게 돌려준다
-        void Back() { try { if (!Mine(GetFocus()) && host.Kind != "Hwp") return; if (lastFocus != IntPtr.Zero && IsWindow(lastFocus) && host.Kind != "Hwp" && host.Kind != "Excel") SetFocus(lastFocus); else host.FocusDoc(); } catch { } }
+        void Back() { try { if (!Mine(GetFocus()) && !Out) return; if (Out) { SetForegroundWindow(host.Main); return; } if (lastFocus != IntPtr.Zero && IsWindow(lastFocus) && host.Kind != "Excel") SetFocus(lastFocus); else host.FocusDoc(); } catch { } }
+        [DllImport("user32.dll")] static extern bool SetForegroundWindow(IntPtr h);
         bool Mine(IntPtr h) { return h == Handle || IsChild(Handle, h); }
         [DllImport("user32.dll")] static extern IntPtr GetFocus();
         [DllImport("user32.dll")] static extern IntPtr SetFocus(IntPtr h);

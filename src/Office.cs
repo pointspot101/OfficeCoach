@@ -62,7 +62,7 @@ namespace OfficeCoach
         static void Fit(object ctp, CoachView view) { using (var g = view.CreateGraphics()) Com.Set(ctp, "Width", (int)Math.Min(370 * g.DpiX / 96 * CoachView.WideBy, Math.Max(370 * g.DpiX / 96, System.Windows.Forms.Screen.PrimaryScreen.WorkingArea.Width * 0.45))); }
         /// <summary>지금 보고 있는 문서 창의 안내 창. 없으면 만든다 (오피스 2013부터는 문서 창마다 따로 있어야 한다)</summary>
         long ids;
-        public CoachView PaneForActive()
+        public virtual CoachView PaneForActive()
         {
             object win = Com.Prop(app, "ActiveWindow"); long key = (long)Com.Num(Com.Try(() => Com.Prop(win, "Hwnd")) ?? Com.Try(() => Com.Prop(win, "HWND")));
             Entry e; object pres = null;
@@ -90,13 +90,13 @@ namespace OfficeCoach
         public bool Blank() { return Com.Str(Com.Prop(Com.Prop(app, "ActiveWorkbook"), "Path")) == ""; }
         public CoachView NewDoc(CoachView from) { Com.Get(Com.Prop(app, "Workbooks"), "Add"); return con.PaneForActive(); }
         /// <summary>입력 초점을 시트로 돌린다. 칸 안의 편집 창(EXCEL6)에 직접 주면 엑셀이 입력 상태로 굳으므로 시트 창(EXCEL7)만 고른다</summary>
-        public void FocusDoc() { if (Editing) return; var h = Grid(Main); if (h != IntPtr.Zero) SetFocus(h); }
+        public void FocusDoc() { if (Editing || Ed.Side) return; var h = Grid(Main); if (h != IntPtr.Zero) SetFocus(h); }
         public IntPtr Main { get { return new IntPtr((long)Com.Num(Com.Try(() => Com.Prop(app, "Hwnd")))); } }
         [DllImport("user32.dll")] static extern IntPtr SetFocus(IntPtr h); [DllImport("user32.dll")] static extern IntPtr GetFocus(); [DllImport("user32.dll")] static extern bool PostMessage(IntPtr h, int m, IntPtr w, IntPtr l); [DllImport("user32.dll", CharSet = CharSet.Unicode)] static extern IntPtr FindWindowEx(IntPtr p, IntPtr a, string c, string n);
         static IntPtr Grid(IntPtr main) { var d = FindWindowEx(main, IntPtr.Zero, "XLDESK", null); return d == IntPtr.Zero ? d : FindWindowEx(d, IntPtr.Zero, "EXCEL7", null); }
         /// <summary>칸을 고치는 동안에는 [새로 만들기]도 잠기는 것을 이용해 알아낸다</summary>
         public bool Editing { get { try { return !Com.Yes(Com.Prop(app, "Ready")) || !Com.Yes(Com.Get(Com.Prop(app, "CommandBars"), "GetEnabledMso", "FileNewDefault")); } catch { return true; } } }
-        public void CancelEdit() { var h = GetFocus(); var c = Finder.Class(h); if (!c.StartsWith("EXCEL")) { h = Grid(Main); SetFocus(h); } foreach (var m in new[] { 0x100, 0x101 }) PostMessage(h, m, new IntPtr(27), new IntPtr(m == 0x100 ? 0x00010001 : unchecked((int)0xC0010001))); }
+        public void CancelEdit() { var h = Ed.Side ? Finder.FocusOf(Main) : GetFocus(); var c = Finder.Class(h); if (!c.StartsWith("EXCEL")) { h = Grid(Main); SetFocus(h); } foreach (var m in new[] { 0x100, 0x101 }) PostMessage(h, m, new IntPtr(27), new IntPtr(m == 0x100 ? 0x00010001 : unchecked((int)0xC0010001))); }
         /// <summary>같은 과정을 다시 할 때는 시트를 새로 늘리지 않고, 이 연습이 만든 시트만 비워서 다시 쓴다</summary>
         public bool Reset(Lesson l)
         {
@@ -355,7 +355,7 @@ namespace OfficeCoach
         public void Begin(Lesson l) { pres = Active; start = Scan(pres); }
         public void FocusDoc() { }
         public bool Editing { get { return false; } } public void CancelEdit() { } public bool Reset(Lesson l) { return false; } public string Here { get { return ""; } }
-        public IntPtr Main { get { return new IntPtr((long)Com.Num(Com.Try(() => Com.Path(app, "ActiveWindow.HWND")) ?? Com.Try(() => Com.Prop(app, "HWND")))); } }
+        public IntPtr Main { get { if (Ed.Side) return Finder.Top("PPTFrameClass"); return new IntPtr((long)Com.Num(Com.Try(() => Com.Path(app, "ActiveWindow.HWND")) ?? Com.Try(() => Com.Prop(app, "HWND")))); } }
         /// <summary>글을 넣거나 고를 도형이 정해진 단계에서는 슬라이드 위의 그 자리를 먼저 가리킨다</summary>
         public Spot Where(Step s, object doc) { var path = s.P == null ? null : new Spot { Path = s.P }; try { return OnSlide(s) ?? path; } catch (Exception) { return path; } }
         Spot OnSlide(Step s)
