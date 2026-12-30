@@ -1,0 +1,34 @@
+:root{--ink:#111;--soft:#555b66;--line:#dde0e5;--edge:#7d8592;--blue:#0a5cff;--paper:#fff;--red:#a8130d}
+:root.hc{--ink:#fff;--soft:#fff;--line:#808080;--edge:#ffe800;--blue:#ffe800;--paper:#000;--red:#a8130d}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+body{margin:0;background:var(--paper);color:var(--ink);font:.9375rem/1.55 "Malgun Gothic","Apple SD Gothic Neo","Noto Sans KR",sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+button{font:inherit;color:inherit;cursor:pointer;border-radius:0}a{color:var(--blue)}
+:focus-visible{outline:3px solid #e6261f;outline-offset:2px}
+h1,h2,p{margin:0}h1{font-size:1.2rem;line-height:1.3}
+.b{min-height:2.75rem;padding:.2rem .8rem;border:2px solid var(--edge);background:var(--paper);font-weight:700}.b.on{background:var(--ink);color:var(--paper);border-color:var(--ink)}.hc .b.on{background:#ffe800;color:#000}
+.top{display:flex;align-items:center;justify-content:space-between;gap:.5rem;padding:.6rem .75rem .4rem}
+.tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:.25rem;padding:.2rem .75rem .5rem}.tabs .b{padding:.2rem;border-color:var(--ink)}
+.pad{padding:.4rem .75rem 1rem;display:grid;gap:.6rem}.foot{color:var(--soft);font-size:.875rem}
+.cast{display:grid;grid-template-columns:1fr 1fr;gap:.6rem}.cast button{border:2px solid var(--ink);background:var(--paper);padding:.6rem .25rem .75rem;display:grid;justify-items:center;gap:.15rem}.cast strong{font-size:1.1rem}
+.who{width:120px;height:170px;background:#fff 0 0/960px 340px no-repeat;flex:none}
+.jung{background-image:url(img/jung.webp)}.an{background-image:url(img/an.webp)}
+h2{font-size:.95rem;color:var(--blue);padding:.6rem .1rem .2rem}
+.row{display:flex;gap:.7rem;width:100%;min-height:2.75rem;align-items:center;text-align:start;border:0;border-bottom:1px solid var(--line);background:none;padding:.35rem .1rem;font-weight:700}.row:hover{background:color-mix(in srgb,var(--blue) 9%,transparent)}.row i{font-style:normal;font-weight:400;color:var(--soft);flex:none;min-width:1.4em}.row span{flex:1}
+#card{position:relative;background:var(--c);color:var(--t);padding:.9rem .85rem;display:grid;gap:.6rem}.hc #card{--c:#000!important;--t:#ffe800!important;border-block:2px solid #ffe800}
+#card::after{content:"";position:absolute;left:50px;bottom:-15px;border:8px solid transparent;border-top-color:var(--c);border-left-color:var(--c)}
+.prog{display:flex;gap:4px}.prog i{flex:1;height:6px;background:currentColor;opacity:.3}.prog i.d{opacity:1}
+.good{border-bottom:1px solid;padding-bottom:.5rem}.say{font-size:1.2rem;font-weight:700;line-height:1.45}
+.chip{background:#fff;color:#111;border:1px solid #b4bac4;padding:0 .3em;font-weight:700}.chip.s{white-space:nowrap}
+.bad{background:#fff;color:var(--red);font-weight:700;padding:.45rem .6rem}
+.acts{display:flex;flex-wrap:wrap;gap:.4rem}.acts .b{background:none;border-color:currentColor;color:inherit}.acts .b.m{background:#fff;color:#111;border-color:#fff}
+.coach{display:grid;grid-template-columns:120px minmax(0,1fr);gap:.5rem;align-items:center;padding:1rem .75rem 0 .25rem}.side{display:grid;gap:.5rem}.side>p{font-weight:700}
+.type{border:2px solid var(--ink);background:#fff;color:#111;padding:.5rem .6rem;font:700 1.05rem/1.5 Consolas,Menlo,"Malgun Gothic",monospace;white-space:pre-wrap;word-break:break-all}.type s{text-decoration:none;color:#6b727d}.type u{text-decoration:none;box-shadow:2px 0 0 #e6261f}
+.path{display:flex;flex-wrap:wrap;align-items:center;gap:.3rem}.path span{display:inline-flex;align-items:center;gap:.35rem;background:#fff;color:#111;border:2px solid #111;padding:.15rem .5rem;font-weight:700}
+.ic{width:24px;height:24px;flex:none;background:url(img/icons.png) 0 0/1200% auto;display:inline-block}
+.now{border-top:1px solid var(--line);margin:.8rem .75rem 0;padding-top:.6rem;display:grid;gap:.4rem;justify-items:start}
+.tools{display:flex;flex-wrap:wrap;gap:.4rem}.tools .b{font-weight:400;border-width:1px}
+.set{display:grid;gap:.35rem}.set div{display:flex;flex-wrap:wrap;gap:.35rem}
+dl{margin:0}dl div{display:flex;justify-content:space-between;gap:.6rem;border-bottom:1px solid var(--line);padding:.4rem 0}dt{font-weight:700}dd{margin:0;text-align:end}
+.wait,.doc{padding:1rem}.doc{max-width:44rem;margin:auto;display:grid;gap:.9rem}.doc h1{font-size:1.7rem}.doc ul{margin:0;padding-inline-start:1.2rem}
+@media(prefers-reduced-motion:no-preference){.hop{animation:hop .35s ease-out}@keyframes hop{45%{transform:translateY(-8px)}}}
+@media(max-width:260px){.coach{grid-template-columns:1fr}}
