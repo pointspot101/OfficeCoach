@@ -19,7 +19,13 @@ namespace OfficeCoach
         public string SHello, SMenu, SWatch, SSlow, SWrong, SLost, SEnd, STypeAt, SType;
         public string[] SCheer;
         Bitmap pic;
-        public Bitmap Pic { get { if (pic == null) using (var s = Assembly.GetExecutingAssembly().GetManifestResourceStream(Img)) using (var b = new Bitmap(s)) pic = new Bitmap(b); return pic; } }
+#if STORE
+        // 스토어판은 세 언어가 그림 하나를 같이 쓴다
+        static System.IO.Stream Open(string n) { return System.IO.File.OpenRead(System.IO.Path.Combine(System.IO.Path.Combine(System.IO.Path.GetDirectoryName(Program.Exe("ko")), "Assets"), n)); }
+#else
+        static System.IO.Stream Open(string n) { return Assembly.GetExecutingAssembly().GetManifestResourceStream(n); }
+#endif
+        public Bitmap Pic { get { if (pic == null) using (var s = Open(Img)) using (var b = new Bitmap(s)) pic = new Bitmap(b); return pic; } }
         public static readonly Guide[] All = {
             new Guide { Id = "jung", Name = "정보원", Img = "guide-jung.png", Intro = "친절하게 알려드려요.",
                 Pitch = 1, Hello = 1, End = 3, Cheer = 4, Slow = 5, Wrong = 6, Error = 7, Watch = 8, Lost = 9, Menu = 10, Type = 11,
