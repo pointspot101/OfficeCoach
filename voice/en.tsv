@@ -1,0 +1,1037 @@
+Excel	*	de70085a66e3021e	Type and move.
+Excel	*	59971a52d97e18dc	Click cell B2.
+Excel	*	748ec89c332a5741	Columns have letters and rows have numbers. The box where they meet is a cell.
+Excel	*	033c129e35ba5804	Type 12 and press Enter.
+Excel	*	3fbd60562b265aad	With the cell selected, just start typing.
+Excel	*	e0d4dbd4e509cf93	Pressing Enter moves you to the cell below.
+Excel	*	be0cf61d141745a0	Now type 8 in B3.
+Excel	*	11992336b97b7018	Press Tab instead of Enter to move to the right.
+Excel	*	b4b96866130edc5f	Click B2 again and change it to 15.
+Excel	*	ab890ead21c56b3f	Typing replaces the whole cell. To change only part of it, double-click.
+Excel	*	8470a577af6a5662	Click C2 and press the Delete key.
+Excel	*	d61a6e86da6237c1	The cell is now empty.
+Excel	*	f6a7f0522aaf08d2	Press Control Z to bring back what you just deleted.
+Excel	*	49e3c908fa6655f6	You can always undo, so feel free to try things.
+Excel	*	7b9d643ed2e8930f	Sum and average.
+Excel	*	74bdc1fea652837e	In B7, type the formula on the screen, then drag from B2 to B6 with the mouse and press Enter.
+Excel	*	bfdc1277fffe73fe	Dragging fills in the range B2:B6 for you. A formula always starts with equals.
+Excel	*	b194ffe9fef38d0c	The cell shows the result. The formula bar above the sheet shows the formula.
+Excel	*	02956c1db390edf8	In B8, type the formula on the screen.
+Excel	*	63f0453372447812	Be careful not to include the total in B7 in the range.
+Excel	*	9c4c77dcb56707b3	Click C7, click AutoSum, then press Enter.
+Excel	*	78bc647138567509	It finds the numbers above and writes SUM for you.
+Excel	*	af52ca90581f2819	Fill a formula down.
+Excel	*	f27683c6b8ce1e65	In D2, type the formula on the screen.
+Excel	*	79b9fa953a9397b1	Use star to multiply and / to divide.
+Excel	*	5d3c4ddc08075655	Click D2, then drag the small square at its bottom right down to D6.
+Excel	*	12060de08aa063c5	This is called the fill handle. Drag when the pointer turns into a +.
+Excel	*	c863734fa3b9d1b5	Click D4 and look at the formula bar.
+Excel	*	85608e50aa372444	It now says equalsB4 starC4. When you fill down, the row numbers change with each row.
+Excel	*	319ee6990da11db5	Make it easy to read.
+Excel	*	5765a212b5769c27	Drag from A1 to C1 to select the cells.
+Excel	*	bc5b05f62da41c9e	With the cells selected, press Control B to make them bold.
+Excel	*	536f15f2dcdac580	Add a fill color to the same cells. Any color is fine.
+Excel	*	7e17335e96290e38	Select B2 to C5 and add thousands separators.
+Excel	*	4c51752cc7f68861	Do not type the commas yourself. Use the number format. Control Shift 1 works, too.
+Excel	*	c8837af56ee55d66	Only the look changes. The value stays the same.
+Excel	*	529de90eddf910a1	Add and delete rows.
+Excel	*	442bd2097d54015f	Right-click row number 4 on the left and insert a row.
+Excel	*	e8dca554099c2cf4	An empty row appears above the row you chose.
+Excel	*	66139040a3c7dd0a	Everything below moved down by one row.
+Excel	*	0a91a79007843a31	In the new cell B4, type Check numbers.
+Excel	*	91838f1cad3dc5ed	Delete the whole of row 6, which says Delete this row.
+Excel	*	919daad1385ca9ff	The Delete key only clears the contents. Deleting a row removes the row itself.
+Excel	*	a06d631ecd251877	Move and select fast.
+Excel	*	56bc13a87f707b25	Click A1 and press Control down arrow.
+Excel	*	73d0aeded7a55d8a	You jump straight to the last row of data.
+Excel	*	ca455278b623dfab	Even in a table with a thousand rows, once is enough.
+Excel	*	e6e96e7239c86101	Press Control Home to go back to the first cell.
+Excel	*	2e7b3d99be73e338	On a laptop you may also need Function.
+Excel	*	34f4ee82611d6eba	Press Control Shift down arrow to select column A down to the end.
+Excel	*	d5324631c8c9069a	Control jumps to the end and Shift selects. This does both at once.
+Excel	*	4daaa576ae5d2549	Click one cell in the table and press Control A.
+Excel	*	cb8b63d1d456b3cf	This selects the whole table or the whole sheet.
+Excel	*	a4e5112af6c144cc	Type faster.
+Excel	*	f27683c6b8ce1e65	In D2, type the formula on the screen.
+Excel	*	08f498f4745e60cc	Select D2 to D4 and press Control D.
+Excel	*	3fe80ece044382cd	This copies the top cell down. Dragging the fill handle gives the same result.
+Excel	*	80fe315d8fc60a38	Click D5, press Alt equals, then press Enter.
+Excel	*	f0d66548c646e1ac	This key writes SUM for you in one go.
+Excel	*	49959c3bb84413c2	Click B7, press Control semicolon, then press Enter.
+Excel	*	cb7e6f24b4e84e75	This enters today's date.
+Excel	*	3dfec53196f33301	It is a fixed date. It will still be the same tomorrow.
+Excel	*	355c29136062582a	In B8, type Urgent, press Alt Enter, type Please check and press Enter.
+Excel	*	414419dbcadbefed	This key starts a new line inside the same cell.
+Excel	*	d308521391266435	Format with shortcuts.
+Excel	*	2293eb3a5765f43f	Select A1 to D1 and press Control B.
+Excel	*	f34ab1e7386088cf	Select B2 to C4 and press Control Shift 1.
+Excel	*	f4fdfb50839fdd5b	This adds thousands separators.
+Excel	*	228ca045388e68b4	Select D2 to D4 and press Control Shift 5.
+Excel	*	b1ad9eaa14c53f05	1.04 now shows as 104%. The real value has not changed.
+Excel	*	f610e8dc1e7d699b	Select A1 to D4 and press Control Shift 7.
+Excel	*	0f19ae9de249df5b	Replace and move.
+Excel	*	ea1156e1336d4bec	Press Control H and change every Sales 1 to Field Sales.
+Excel	*	9b10ddd80a303dc0	Enter what to find and what to replace it with, then click Replace All.
+Excel	*	f127d6cc8052e3c4	Three cells changed at once.
+Excel	*	9b5625c463b9909d	Click C2 and press Control X, then click C5 and press Control V.
+Excel	*	40163a4e783ac9fd	This cuts and moves it. Control C copies and keeps the original.
+Excel	*	236154fffb65817a	Click inside the table and press Control Shift L to turn on the filter.
+Excel	*	40573487724facf3	Press the same keys again to turn the filter off.
+Excel	*	138cbb92102d7435	Max, min and rounding.
+Excel	*	70bcea1db7c5fef7	In E2, type the formula on the screen.
+Excel	*	0431e204187ce281	In E3, type the formula on the screen.
+Excel	*	2d9ac3cbeb7b7023	In E4, type the formula on the screen.
+Excel	*	e29dafd2b4acd31b	COUNT counts cells with numbers. COUNTA counts cells that are not empty.
+Excel	*	c8c4dcc763ab0265	In E5, type the formula on the screen.
+Excel	*	f782328f9da75cf5	In E6, type the formula on the screen.
+Excel	*	de82bbbf68a061bb	The last number is how many decimals to keep. 1 gives 83.2 and 0 gives 83.
+Excel	*	14016998a691c2c9	Lock a cell with dollar sign.
+Excel	*	c432522b459e91c0	In C4, type the formula on the screen. Before pressing Enter, press F4 to make it the formula on the screen, then press Enter.
+Excel	*	cb95f5d7e22a9b13	dollar sign means locked. On a laptop it may be Function F4. You can also type dollar sign yourself.
+Excel	*	0a5c97d48eb44a67	Use the fill handle to fill C4 down to C7.
+Excel	*	5b7bf4fd786b4259	The price changes on each row, but the discount stays locked on B1.
+Excel	*	4ca77c72fa259806	Change B1 to 20%.
+Excel	*	51b480a54597848d	You changed one cell and every saving was recalculated.
+Excel	*	11f4f5cca5c705ca	The IF function.
+Excel	*	dec8344e68431ee8	In C2, type the formula on the screen.
+Excel	*	ae3aabc7a9a5a4fe	The order is IF test, if true, if false. Put text in double quotes.
+Excel	*	0358e9f1d4bdf446	Fill C2 down to C6.
+Excel	*	deeceba1ea548ab1	Cara has exactly 60 and still passes, because greater than or equal to means at least.
+Excel	*	ae792938f66aae01	Change Ben's score in B3 to 70.
+Excel	*	7700b899672e878e	The result changed to Pass by itself.
+Excel	*	6e15cc300ec8efe4	Several conditions.
+Excel	*	f27683c6b8ce1e65	In D2, type the formula on the screen.
+Excel	*	2d4a43072ad4b334	90 or more is A. If not, it checks for 80 or more. This is an IF inside an IF.
+Excel	*	92ceebe8dfc78cc9	Fill D2 down to D5.
+Excel	*	70bcea1db7c5fef7	In E2, type the formula on the screen.
+Excel	*	32b9f0fa07ec6413	AND is true when everything is true. OR is true when at least one is.
+Excel	*	f6c6783e7b50af25	Fill E2 down to E5.
+Excel	*	772ea74758598fa5	Ben's practical score and Cara's written score are below 80, so both must retake.
+Excel	*	9e96819cfe35445e	Count and add by condition.
+Excel	*	70bcea1db7c5fef7	In E2, type the formula on the screen.
+Excel	*	2ad58cc794e50efa	COUNTIF range, condition counts the cells that match.
+Excel	*	0431e204187ce281	In E3, type the formula on the screen.
+Excel	*	98935183914240ef	The order is the range to check, the condition, then the range to add.
+Excel	*	db0cc083e626392e	420 380 700 equals 1500.
+Excel	*	2d9ac3cbeb7b7023	In E4, type the formula on the screen.
+Excel	*	c8c4dcc763ab0265	In E5, type the formula on the screen.
+Excel	*	0f53b1cfd9f1faf8	1500 divided by 3 is 500.
+Excel	*	b5c37210c42ac837	VLOOKUP.
+Excel	*	6da35482a06d7116	In F2, type the formula on the screen.
+Excel	*	af8e116b20e7ba5a	The order is what to find, the table, which column to return, and FALSE for an exact match.
+Excel	*	4c165517fff3a03b	Change E2 to P05.
+Excel	*	284a8df4264cafd8	The price changed, too.
+Excel	*	6ec33807eb3c05a0	Try P09, which is not in the table.
+Excel	*	525785311f575d05	#N/A means the value is not in the table.
+Excel	*	a1af87c16f22af9b	Change F2 to the formula on the screen.
+Excel	*	45d80db56c6e81df	Text functions.
+Excel	*	f27683c6b8ce1e65	In D2, type the formula on the screen.
+Excel	*	ebc4125472d002d3	This takes 2 letters from the left. RIGHT takes them from the right.
+Excel	*	70bcea1db7c5fef7	In E2, type the formula on the screen.
+Excel	*	9eaea190761bc908	This takes 4 letters starting from the 4th.
+Excel	*	6da35482a06d7116	In F2, type the formula on the screen.
+Excel	*	e3e329ca530e7e77	and sign joins text together. The in the middle is one space.
+Excel	*	5984e3efb19b47ba	Select D2 to F2 and fill down to row 4 in one go.
+Excel	*	8ae41be135422171	Date functions.
+Excel	*	3525d5fafdd2f6a0	In B1, type the formula on the screen.
+Excel	*	2291f0d371112faa	It changes to the current date whenever you open the file. Leave the brackets empty.
+Excel	*	1236dd2801cb977e	In D4, type the formula on the screen.
+Excel	*	1aa9d9c16410d8ce	Subtracting dates gives the number of days. Add 1 to count the first day as well.
+Excel	*	6e841e32a17bf375	March 2 to March 20 is 19 days. If you see a date instead, change the number format to General.
+Excel	*	2d9ac3cbeb7b7023	In E4, type the formula on the screen.
+Excel	*	ed1fb071c4e80603	Use YEAR for the year and DAY for the day.
+Excel	*	6925d7b1968498d7	In F4, type the formula on the screen.
+Excel	*	ddaa62ac54c5d195	Seeing only a number is normal. Excel stores dates as numbers. Change the number format on the Home tab to Short Date to see the date.
+Excel	*	5254f138c30fe124	Sort and filter.
+Excel	*	302b186de0c4abfa	Click one number in the Sales column, for example C3.
+Excel	*	77ef8279cbb4a6c5	Click only one cell, so that whole rows are sorted together.
+Excel	*	88f4a513820a4faa	Sort from the largest sales to the smallest.
+Excel	*	248e1b17b9a013ef	The region and person moved along, too.
+Excel	*	1c917ba804cca294	Turn on the filter.
+Excel	*	9c7ecb2c6afc2e2c	the arrow button buttons appear in the heading row.
+Excel	*	f002371916fa1ac2	Click the arrow button next to Region and keep only North.
+Excel	*	a29827e9e20a2e4d	Clear Select All, check only North, then click OK.
+Excel	*	e3553d6a4af2b078	The other rows are hidden, not deleted.
+Excel	*	c20f21422f8e782c	Click Filter again to show everything.
+Excel	*	3caae044bf7accdf	Lists and highlights.
+Excel	*	8ebd5e938c81ad81	Select C2 to C6 and create a list to choose from.
+Excel	*	1555ada9d694548f	In the Source box, type the items below separated by commas, then click OK.
+Excel	*	bd38a9d4d34dca4a	Now a the arrow button appears when you click the cell.
+Excel	*	28a420595d40c9ed	Use the arrow button to choose a status for C2 to C6. Choose Done at least once.
+Excel	*	cbf7bbf3087b7c3e	There are fewer mistakes than when you type.
+Excel	*	94169a88b4370f2c	Select C2 to C6 and give the Done cells a color.
+Excel	*	c3854f0366b68cac	Change a status and the color changes, too.
+Excel	*	08ea95c63efe64f1	Freeze the top row so the headings stay when you scroll.
+Excel	*	fb45957847387287	Chart.
+Excel	*	076017c28dce413f	Select A1 to B6.
+Excel	*	1fece3b0f9894e85	Include the heading row so the chart gets its names.
+Excel	*	39b2c9e839cf00e4	Insert a column chart.
+Excel	*	085177051faf5c4b	Change B3 to 600 and watch the February column.
+Excel	*	2a1a5320302fc693	When you edit the table, the chart changes, too.
+Excel	*	2241ea6ccb06def6	All together.
+Excel	*	4ba29c78a4889164	Work out the amounts in D2 to D5 as price times quantity.
+Excel	*	9a7dcb2c8aa74ce3	Work out the total amount in D6.
+Excel	*	4a177cb479581352	Fill E2 to E5 so they show Key if the amount is 500000 or more, and Normal if not.
+Excel	*	4f47e14b9b4d20af	Add thousands separators to D2 to D6.
+Excel	*	a4508b9b6a0fae27	Record Macro.
+Excel	*	602cc78e28d38a24	Select A1 to C1.
+Excel	*	26c0e41a318c64f0	A macro records the steps you repeat and plays them back with one shortcut. It is important to select the cells before you start recording.
+Excel	*	ebd4f34e8b6dca9e	Start recording a macro. Name it HeadingStyle, press Shift Q in the shortcut key box, and click OK.
+Excel	*	b591eff653c47803	Names cannot contain spaces. The shortcut will be Control Shift Q. When you have started, click the button below.
+Excel	*	dad736d53092fd2f	With the same cells selected, press Control B.
+Excel	*	9d7c9cc5ebf8d3af	Everything you press from now on is recorded. Do not click other cells.
+Excel	*	f433da2581b2fe7d	Now add a fill color.
+Excel	*	ded55f9c4ea8f5cf	Stop recording.
+Excel	*	3058046d96ddffa3	You can also click the square at the bottom left. When it has stopped, click the button below.
+Excel	*	040b7db937e4dfb1	Select A5 to C5 and press Control Shift Q.
+Excel	*	c7aff44202a942c3	If it does not work, go to View, Macros, View Macros, choose HeadingStyle and click Run.
+Excel	*	9fca56faae9305a6	Two jobs done in one go. You cannot undo a macro with Control Z, so save important files first.
+Excel	*	22a2294f2bf78482	Write a macro and add a button.
+Excel	*	45944181d7f575bd	Press Alt F11 to open the editor and insert a new module.
+Excel	*	dc5f8e77ed24e928	When a white window opens, you are ready. On a laptop it may be Alt Function F11. Then click the button below.
+Excel	*	dcdcf146cef25dbf	Type these four lines exactly in the white window.
+Excel	*	52767055f95a6214	It starts with Sub name and ends with End Sub. End Sub may appear by itself. When you have typed it, click the button below.
+Excel	*	7875b0fd6e2baab7	Click inside the code and press F5 to run it.
+Excel	*	f35a8abe16e0f037	Then press Alt F11 to return to Excel. B7 and B8 are filled in. If it will not run, check the macro settings in File, Options, Trust Center.
+Excel	*	6ecd1b07da1ffe35	Formulas you did not type are now in place.
+Excel	*	6520aa4d364b912b	Select B7 and B8 and press Delete to clear them.
+Excel	*	b210fd2e7fdf436f	You will fill them again with a button.
+Excel	*	683aa8dd5aa504be	Draw a shape, right-click it, choose Assign Macro and pick AddTotals.
+Excel	*	83202eceaaf99f4a	The shape works as a button now.
+Excel	*	4f12462f867aea9e	Click an empty cell once, then click your shape.
+Excel	*	db18d0f0f40e2335	One button filled in both the total and the average.
+Excel	*	9a6fc00ddcffa570	Quotation.
+Excel	*	d7ba5296d162fd7b	In A1, type the title Quotation.
+Excel	*	b62ab01b8e3114cc	Select A1 to D1, then merge and center it.
+Excel	*	07ea16b3ebb39280	Set the title to font size 20 and make it bold.
+Excel	*	fc8f79eb2fe98c09	Type 20 in the Font Size box and press Enter, then press Control B.
+Excel	*	abb52644149f05d6	Enter today's date in B3. Control semicolon
+Excel	*	55c7aae76429c7b2	Work out the amount in D7 and fill it down to D9.
+Excel	*	8e419e73e04f3947	Multiply the quantity by the price.
+Excel	*	0b534834f54f1e54	Work out the subtotal in D10 with the formula on the screen.
+Excel	*	d9baadacd03e1371	Work out the tax in D11 with the formula on the screen.
+Excel	*	d580d8531f29af52	8% is only an example. Use the rate for your area.
+Excel	*	6b5d72f5e524a1d7	Work out the total in D12 with the formula on the screen.
+Excel	*	fea166b3d54dcad7	Select C7 to D12 and add thousands separators.
+Excel	*	e0e00618d12964a0	Make the heading row A6 to D6 bold, filled with a color, and centered.
+Excel	*	88d1f1145a81de34	Select the cells once, then click the three buttons one after another.
+Excel	*	7a977ca016f61a32	Select A6 to D12 and add all borders.
+Excel	*	57c542b783401152	Press Control P to see how it will print.
+Excel	*	0545114bf0575374	In the settings, check the page orientation and Fit Sheet on One Page. Press Escape to come back. When you have looked, click the button below.
+Excel	*	5c724b76e58cacfa	Invoice.
+Excel	*	01b2ca3513e7662a	In A1, type the title Invoice.
+Excel	*	b62ab01b8e3114cc	Select A1 to D1, then merge and center it.
+Excel	*	07ea16b3ebb39280	Set the title to font size 20 and make it bold.
+Excel	*	fc8f79eb2fe98c09	Type 20 in the Font Size box and press Enter, then press Control B.
+Excel	*	96617c616603d75b	Enter today's date as the invoice date in B4. Control semicolon
+Excel	*	43b7b603011e7a05	Work out the due date in B5, 30 days later, with the formula on the screen.
+Excel	*	21516ca7f1453b22	Dates are numbers, so adding 30 gives the date 30 days later. If you see a number, change the number format to Short Date.
+Excel	*	7aae2ce5f1c83001	Work out the amount in D9 and fill it down to D11.
+Excel	*	1f59d39f5242951e	Multiply the hours by the rate.
+Excel	*	f35eee4f5d8fc8ca	Work out the subtotal in D12 with the formula on the screen.
+Excel	*	6e15902075d376a6	Work out the amount due in B14 with the formula on the screen.
+Excel	*	42467928a9f02280	Subtract the deposit that was already paid.
+Excel	*	27e14b0c1a409c07	Select C9 to D12 and add thousands separators.
+Excel	*	5b7cbc68acf5c214	Select B13 to B14 and add thousands separators.
+Excel	*	4700e0fef0973e11	Make the heading row A8 to D8 bold, filled with a color, and centered.
+Excel	*	88d1f1145a81de34	Select the cells once, then click the three buttons one after another.
+Excel	*	defa7b6ec668b7b2	Select A8 to D12 and add all borders.
+Excel	*	57c542b783401152	Press Control P to see how it will print.
+Excel	*	0545114bf0575374	In the settings, check the page orientation and Fit Sheet on One Page. Press Escape to come back. When you have looked, click the button below.
+Excel	*	dc86253612f68175	Expense report.
+Excel	*	6a166892a8a5b890	In A1, type the title Expense report.
+Excel	*	b62ab01b8e3114cc	Select A1 to D1, then merge and center it.
+Excel	*	07ea16b3ebb39280	Set the title to font size 20 and make it bold.
+Excel	*	fc8f79eb2fe98c09	Type 20 in the Font Size box and press Enter, then press Control B.
+Excel	*	4f0a5e3506a33b9d	Enter today's date in B4. Control semicolon
+Excel	*	c26b68b3f44cf5a3	Select B7 to B10 and create a list to choose from.
+Excel	*	f609e20ed4c771f8	Use the arrow button to choose the type that matches each line.
+Excel	*	4f5baee27b550299	The taxi and the bus are Travel, lunch is Meals and paper is Supplies.
+Excel	*	e8782897fbc711af	Work out the total in D11 with the formula on the screen.
+Excel	*	8f69d18709553dec	Add up Travel in B14 and fill it down to B16.
+Excel	*	2f6e2d1ca708f1b2	Add dollar sign to the ranges so they do not move when you fill down.
+Excel	*	d6d182768f60b06f	The three amounts add up to the total above. Checking like this helps you find mistakes.
+Excel	*	4dab0b3f58fb6a21	Select D7 to D11 and add thousands separators.
+Excel	*	138292aa15ff41e9	Select B14 to B16 and add thousands separators.
+Excel	*	e0e00618d12964a0	Make the heading row A6 to D6 bold, filled with a color, and centered.
+Excel	*	88d1f1145a81de34	Select the cells once, then click the three buttons one after another.
+Excel	*	a7fdf4e2f69d26fc	Select A6 to D11 and add all borders.
+Excel	*	57c542b783401152	Press Control P to see how it will print.
+Excel	*	0545114bf0575374	In the settings, check the page orientation and Fit Sheet on One Page. Press Escape to come back. When you have looked, click the button below.
+Excel	*	714ae4f692546ae0	Timesheet.
+Excel	*	8bbe9d12f0733398	Select A1 to E1, then merge and center it.
+Excel	*	07ea16b3ebb39280	Set the title to font size 20 and make it bold.
+Excel	*	fc8f79eb2fe98c09	Type 20 in the Font Size box and press Enter, then press Control B.
+Excel	*	7be1a994ebb9fbd0	Select D4 to D9 and show one decimal first.
+Excel	*	aba03f7fb60c14e7	Click Increase Decimal once. The cells are empty, so nothing seems to change. If you enter the formula first, Excel treats the result as a time of day and shows 0:00.
+Excel	*	603e5cf8500e8844	Now the hours will appear as a number.
+Excel	*	4e016e76ada50386	Work out the hours in D4 and fill them down to D8.
+Excel	*	97c3f40360401760	Excel stores one day as 1, so multiply by 24 to get hours. The last 1 is the lunch hour.
+Excel	*	07b5bb83e5f89854	9:00 to 18:00 minus lunch is 8 hours.
+Excel	*	0bfeddab052f129a	Mark late arrivals in E4 and fill down to E8.
+Excel	*	b92013a17ba21591	TIME 9,0,0 is 9:00 a.m. leaves the cell blank.
+Excel	*	b70050a7a75d5935	Work out the total hours in D9 with the formula on the screen.
+Excel	*	6fc8696b26503b49	Count the late days in E9 with the formula on the screen.
+Excel	*	bc983b0c86d0dcec	Make the heading row A3 to E3 bold, filled with a color, and centered.
+Excel	*	88d1f1145a81de34	Select the cells once, then click the three buttons one after another.
+Excel	*	3395636defd3318c	Select A3 to E9 and add all borders.
+Excel	*	57c542b783401152	Press Control P to see how it will print.
+Excel	*	0545114bf0575374	In the settings, check the page orientation and Fit Sheet on One Page. Press Escape to come back. When you have looked, click the button below.
+Excel	*	96ee3592bea7c92f	Inventory list.
+Excel	*	b4f9dfe6e23cbf36	Work out the stock in E2 and fill it down to E5.
+Excel	*	86da26554ef315e4	Start In - Out.
+Excel	*	8f7be53c87dd27b4	Show in G2 whether to order more, and fill down to G5.
+Excel	*	fed5b94ccd02f230	If the stock is below the minimum, it is time to order.
+Excel	*	9734c3bf9c7f9091	Select G2 to G5 and give the Order cells a color.
+Excel	*	702ae2a4f5309bf3	Count the items to order in B6 with the formula on the screen.
+Excel	*	b1867c230a666158	Make the heading row A1 to G1 bold, filled with a color, and centered.
+Excel	*	88d1f1145a81de34	Select the cells once, then click the three buttons one after another.
+Excel	*	09a72ac169783eda	Select A1 to G5 and add all borders.
+Excel	*	ca6e5206c6d51c5b	Change the pens that went out in D4 to 130.
+Excel	*	b9ca04a9461dfabe	The stock, the status, the color and the count all changed by themselves.
+Excel	*	6a85df6f4204e66b	Freeze the top row.
+Excel	*	e85a5b522be1c1ac	The headings stay in view however long the list gets.
+Excel	*	621310024ecfd037	Project schedule.
+Excel	*	d03c03c7b700febe	Select D2 to D6 and create a list to choose from.
+Excel	*	182d62b067aa7b44	Use the arrow button to set the status: the first two Done, then Active, Waiting, Waiting.
+Excel	*	3bc079005a9d22a1	Work out the days left in E2 and fill down to E6.
+Excel	*	9bcfade3a64f98f2	A negative number means the date has passed. If you see a date, select E2 to E6 and change the number format to General.
+Excel	*	0d71ba2e8a82f3ba	Work out how much is done in B8 with the formula on the screen.
+Excel	*	528a599a166b8b13	Divide the finished tasks by all tasks.
+Excel	*	046979db0bf6cf39	Show B8 as a percentage.
+Excel	*	89153a73c307e287	Select D2 to D6 and give the Done cells a color.
+Excel	*	4aac6b925a3b7eb2	Make the heading row A1 to E1 bold, filled with a color, and centered.
+Excel	*	88d1f1145a81de34	Select the cells once, then click the three buttons one after another.
+Excel	*	21301a1ac3b76a5c	Select A1 to E6 and add all borders.
+Excel	*	27fb36f346ba4e16	Travel expense claim.
+Excel	*	bb01412fcaa7162b	In A1, type the title Travel expense claim.
+Excel	*	8bbe9d12f0733398	Select A1 to E1, then merge and center it.
+Excel	*	07ea16b3ebb39280	Set the title to font size 20 and make it bold.
+Excel	*	fc8f79eb2fe98c09	Type 20 in the Font Size box and press Enter, then press Control B.
+Excel	*	6b5d72f5e524a1d7	Work out the total in D12 with the formula on the screen.
+Excel	*	7ddf806ab8204688	Work out the difference in B15 with the formula on the screen.
+Excel	*	e2557a5364421687	Above zero means the company owes you. Below zero means you pay it back.
+Excel	*	d2ac106f2e297476	Make B16 show what to do by itself.
+Excel	*	88ecf335fa0090d4	Putting IF inside IF gives you three possible results.
+Excel	*	ac762d4e830619fb	Count the lines without a receipt in B17 with the formula on the screen.
+Excel	*	64355bcdc500e8f3	Select E7 to E11 and give the X cells a color.
+Excel	*	b104dc6fbf32811c	You can see at once which line needs an explanation.
+Excel	*	8301a42d64eadf82	Select D7 to D12 and add thousands separators.
+Excel	*	e6ff292b9482d91d	Make the heading row A6 to E6 bold, filled with a color, and centered.
+Excel	*	88d1f1145a81de34	Select the cells once, then click the three buttons one after another.
+Excel	*	375b08840c92b060	Select A6 to E12 and add all borders.
+Excel	*	57c542b783401152	Press Control P to see how it will print.
+Excel	*	0545114bf0575374	In the settings, check the page orientation and Fit Sheet on One Page. Press Escape to come back. When you have looked, click the button below.
+Excel	*	55a9ea715567ef7d	Budget vs actual.
+Excel	*	1b2946d4cc9cb9e8	Work out the difference in D2 and fill it down to D6.
+Excel	*	a56a121cb50b08c3	Budget minus actual. A negative number means you went over.
+Excel	*	cf9391224fa552e4	Work out the share used in E2 and fill it down to E6.
+Excel	*	74d2dcb930afe364	Put the result in F2 and fill it down to F6.
+Excel	*	682dcfcb76f03572	More than 1 means more than 100%, so it is over.
+Excel	*	4f97b83d00fb922b	Work out the total in B7 and fill it right to D7.
+Excel	*	864edc347f72be7a	Work out the share used overall in E7 with the formula on the screen.
+Excel	*	5bce4abd3df29037	Do not add or average the percentages. Divide the totals again.
+Excel	*	4376eec625d14e4f	Show E2 to E7 as percentages with one decimal.
+Excel	*	3e31da1681715e02	Select B2 to D7 and add thousands separators.
+Excel	*	c4c47f295ca4d03f	Select F2 to F6 and give the Over cells a color.
+Excel	*	1d1a68c1e654fada	Make the heading row A1 to F1 bold, filled with a color, and centered.
+Excel	*	88d1f1145a81de34	Select the cells once, then click the three buttons one after another.
+Excel	*	d9c7ea0564c223e5	Select A1 to F7 and add all borders.
+Excel	*	e052447da6cf3613	Select A1 to C6 and insert a column chart.
+Excel	*	a07c15062beecbdd	Leave out the total row, or the other columns will look tiny.
+Excel	*	11a6eb3fb97b4060	Budget and actual stand side by side.
+Excel	*	9d617247adc17e34	Customer list.
+Excel	*	40e2e7dc4050eebd	Put the level in E2 and fill it down to E7.
+Excel	*	6cde10294d76a57a	50,000 or more is Gold, 10,000 or more is Silver, the rest is Basic. Test the largest number first.
+Excel	*	b3d392338406bbed	Count the customers at each level in I2 and fill down to I4.
+Excel	*	8ca6bee4e3581610	Add dollar sign to the range so it does not move when you fill down.
+Excel	*	717b117d322774db	The three levels add up to all 6 customers.
+Excel	*	f6a1c0e953b36496	Select F2 to F7 and add thousands separators.
+Excel	*	1d1a68c1e654fada	Make the heading row A1 to F1 bold, filled with a color, and centered.
+Excel	*	88d1f1145a81de34	Select the cells once, then click the three buttons one after another.
+Excel	*	d9c7ea0564c223e5	Select A1 to F7 and add all borders.
+Excel	*	5bc2f6b268b0cf50	Click F3 and sort from the largest total spent.
+Excel	*	be00fd0bfcf1556f	Click only one cell, so that whole rows move together.
+Excel	*	6a85df6f4204e66b	Freeze the top row.
+Excel	*	e85a5b522be1c1ac	The headings stay in view however long the list gets.
+Excel	*	236154fffb65817a	Click inside the table and press Control Shift L to turn on the filter.
+Excel	*	dc63a4070c93705c	Use the arrow button to show one contact or one level.
+Excel	*	4473b160a4e9dc57	Weekly shifts.
+Excel	*	34f2423326156e3c	Select A1 to H1, then merge and center it.
+Excel	*	07ea16b3ebb39280	Set the title to font size 20 and make it bold.
+Excel	*	fc8f79eb2fe98c09	Type 20 in the Font Size box and press Enter, then press Control B.
+Excel	*	36b82e18319b3f0e	Select B4 to F8 and create a list to choose from.
+Excel	*	6564b73c4778ed11	For Ava Hill, choose Monday to Friday: Day, Day, Day, Night, Off.
+Excel	*	f20a042eff7bc346	Count the working days in G4 and fill down to G8.
+Excel	*	c58af726295a26f1	not equal means not equal. It counts the cells that are not Off.
+Excel	*	37593c562b2852c3	Count the nights in H4 and fill down to H8.
+Excel	*	f47afaf407dfc068	Count the night staff for each day in B9 and fill right to F9.
+Excel	*	018f92a5a4ab1e41	Only Thursday has two people at night. Uneven days are easy to spot.
+Excel	*	f790681c929945b0	Select B4 to F8 and give the Off cells a color.
+Excel	*	0029f1582ac4069d	Make the heading row A3 to H3 bold, filled with a color, and centered.
+Excel	*	88d1f1145a81de34	Select the cells once, then click the three buttons one after another.
+Excel	*	6f77adc5ac452551	Select A3 to H9 and add all borders.
+Excel	*	57c542b783401152	Press Control P to see how it will print.
+Excel	*	0545114bf0575374	In the settings, check the page orientation and Fit Sheet on One Page. Press Escape to come back. When you have looked, click the button below.
+Excel	*	dab91ff96b815022	Quarterly profit and loss.
+Excel	*	5127bccff234216c	Work out the gross profit in B4 and fill right to E4.
+Excel	*	043e9fcb18d7bd92	Sales minus cost of sales.
+Excel	*	4c05f64b4d661da1	Work out the operating profit in B6 and fill right to E6.
+Excel	*	4f86ab9f0cfc0c48	Gross profit minus expenses.
+Excel	*	f55221d5cde20bfe	Work out the yearly total in F2 and fill down to F6.
+Excel	*	88fa7047fbfa3751	72,500 minus 48,400 is 24,100. Check that the sums agree both across and down.
+Excel	*	df83abe1fbe679c7	Work out the profit margin in B7 and fill right to F7.
+Excel	*	0a0980d164e872b8	Divide the operating profit by sales.
+Excel	*	05bd6740370a9740	Show B7 to F7 as percentages with one decimal.
+Excel	*	cde8978398d3d3b5	Select B2 to F6 and add thousands separators.
+Excel	*	1d1a68c1e654fada	Make the heading row A1 to F1 bold, filled with a color, and centered.
+Excel	*	88d1f1145a81de34	Select the cells once, then click the three buttons one after another.
+Excel	*	d9c7ea0564c223e5	Select A1 to F7 and add all borders.
+Excel	*	7d051b26417c8600	Select A1 to E2 and insert a column chart.
+Excel	*	b27176718363be5f	Household budget.
+Excel	*	61cab6668afc06b1	Type the groceries amount 97 in C6 and press Enter.
+Excel	*	822ad1cb7f6dbaf2	Do not type a currency sign. You can change how it looks later.
+Excel	*	c09965de9714b5a4	Type the total the formula on the screen in C7.
+Excel	*	0795e1597af8ff3b	SUM means add. C2:C6 means from C2 to C6.
+Excel	*	7f7078bef77bf73e	Type the average the formula on the screen in C8.
+Excel	*	486c9cfb2896e692	Be careful not to include the total in C7.
+Excel	*	f798d6cd7bc21096	Change the pharmacy amount in C4 to 22 and watch the total and average.
+Excel	*	f71204816994f52a	You changed one number and both results changed. That is why we use formulas.
+Excel	*	60089d8a41d33a00	Select C2 to C8 and add thousands separators.
+Excel	*	789a1212214f5512	Make the heading row A1 to C1 bold, filled with a color, and centered.
+Excel	*	88d1f1145a81de34	Select the cells once, then click the three buttons one after another.
+Excel	*	72f7fec8c1af9eb1	Select A1 to C8 and add all borders.
+Excel	*	e5f527e09be40770	Meeting budget.
+Excel	*	9cd90f7da334ace8	Work out the amount in D2 and fill it down to D4.
+Excel	*	8e419e73e04f3947	Multiply the quantity by the price.
+Excel	*	73c49dca3a6c9767	Work out the total in D5 with the formula on the screen.
+Excel	*	e06045da229712e1	More people are coming. Change the snacks in B2 to 15.
+Excel	*	e70ac0f1c8d0baf9	The total changed by itself.
+Excel	*	243bb5d39e3a9293	Select C2 to D5 and add thousands separators.
+Excel	*	4173d6fa1aa69894	Make the heading row A1 to D1 bold, filled with a color, and centered.
+Excel	*	88d1f1145a81de34	Select the cells once, then click the three buttons one after another.
+Excel	*	557c620b95e508da	Select A1 to D5 and add all borders.
+Excel	*	57c542b783401152	Press Control P to see how it will print.
+Excel	*	0545114bf0575374	In the settings, check the page orientation and Fit Sheet on One Page. Press Escape to come back. When you have looked, click the button below.
+Excel	*	239a6639a8e3cc6e	Event budget on your own.
+Excel	*	d0ef0d9b7be5468d	Work out the amount for each item. D2 to D5
+Excel	*	39bab794b5513579	Quantity times price, then fill down.
+Excel	*	58fed8894fa65900	Work out the total. D6
+Excel	*	bc4c41ae01074625	Work out the cost per person. D7
+Excel	*	9fcfb8d52435dbc9	Divide the total by the number of people.
+Excel	*	d6c21b6a46dcc8cb	Select C2 to D7 and add thousands separators.
+Excel	*	4173d6fa1aa69894	Make the heading row A1 to D1 bold, filled with a color, and centered.
+Excel	*	88d1f1145a81de34	Select the cells once, then click the three buttons one after another.
+Excel	*	01cc22ae741ffe87	Select A1 to D7 and add all borders.
+Excel	*	b72751f5d57f9fe8	The snacks now cost 5 each. Update the table. C4
+Excel	*	7c323f660bc4dd63	The total and the cost per person changed, too.
+Word	*	5d3d40e55e2a6c95	Write a line and save.
+Word	*	f8c7c8119fb972a2	Type the text below exactly as shown, then press Enter.
+Word	*	06555b04ae9162e7	The blinking bar that shows where text will go is called the cursor. Click the blank page once, then type.
+Word	*	f8c7c8119fb972a2	Type the text below exactly as shown, then press Enter.
+Word	*	55b5b7a887ca3d77	Hold Shift while you type the first letter to get a capital H.
+Word	*	3170d17f44ea1dfa	Select the line Nice to meet you., copy it with Control C, then paste it on the empty line at the bottom with Control V.
+Word	*	80232c1c8263a00d	Triple-click the line to select the whole paragraph. Hold Control and press C once to copy. Nothing changes on the screen.
+Word	*	180351d2c12e9430	Select Hello and press Control B to make it bold.
+Word	*	22719288b9291e13	Press Control S to save the document.
+Word	*	dee3ec7066a5fa56	Putting the date and title in the file name makes it easy to find later. Note which folder you save it in.
+Word	*	3895703b157bee73	Close the document, then find the saved file and open it again.
+Word	*	f2596bccc5863509	Look in your Documents folder or the recent files in the File menu. If the guide window closes, open it again and come back to the last step of this lesson. When you have found the file, click the button below.
+Word	*	5617aae68a288878	Type and format text.
+Word	*	f8c7c8119fb972a2	Type the text below exactly as shown, then press Enter.
+Word	*	f4bea804b19ad636	Start with the title. You will change the size and alignment later, so just type for now.
+Word	*	a508af4d1140ba15	Now type three more lines.
+Word	*	284179da8a16427d	Press Enter at the end of each line.
+Word	*	3c61ed0d30dad992	Put the cursor in Equipment Check and press Control E to center it.
+Word	*	48325235fe5eba4b	Alignment applies to the whole paragraph, so you do not need to select the text.
+Word	*	4591e549d145569c	Select the line Equipment Check and set the font size to 20.
+Word	*	02abb9cfa762af98	Triple-click the line to select the whole paragraph.
+Word	*	7ee2dee49bf5f020	Select Equipment Check and press Control B to make it bold.
+Word	*	766329c1e62d6468	Select Please leave your desk clear during the and press Control U to underline it.
+Word	*	0ad2ab476df867b6	Tidy up paragraphs.
+Word	*	f8c7c8119fb972a2	Type the text below exactly as shown, then press Enter.
+Word	*	701d699f2addf30b	Type three things to bring, one per line.
+Word	*	ece4db4675e53d65	Select from Photo ID to Three copies of the handout and add bullets.
+Word	*	81d8938d14993c67	Drag from the start of the first line to the end of the last line to select several paragraphs.
+Word	*	dc020cec9595a38e	Select the line What to bring and set the font size to 16.
+Word	*	02abb9cfa762af98	Triple-click the line to select the whole paragraph.
+Word	*	1e87342a036860ed	Select What to bring and press Control B to make it bold.
+Word	*	7d59ec4d97a646b2	Put the cursor in What to bring and press Control 2 to change the line spacing to 2.0.
+Word	*	3a5bec25bacb91b8	Make a table.
+Word	*	f8c7c8119fb972a2	Type the text below exactly as shown, then press Enter.
+Word	*	9be2245620603449	On the empty line at the bottom, insert a table with 3 rows and 3 columns.
+Word	*	12dcb56030e619f1	If the grid is too small, use Insert, Table, Insert Table and enter 3 columns and 3 rows.
+Word	*	f7dd8d0017583c09	Type the headings in the first row.
+Word	*	53d1c81e4b786e5e	At each vertical line press Tab to move to the next cell.
+Word	*	aab218fd82d565f2	Fill in the next two rows.
+Word	*	53d1c81e4b786e5e	At each vertical line press Tab to move to the next cell.
+Word	*	0a4604c79196488e	Add one more row to the table.
+Word	*	35e1e11773b76001	Pressing Tab in the last cell also adds a row.
+Word	*	86e36532b6b6372e	Fill in the new row.
+Word	*	53d1c81e4b786e5e	At each vertical line press Tab to move to the next cell.
+Word	*	f9d9ba1f0e824039	Make the heading cells Item, Qty, Reason bold and centered.
+Word	*	b64375df101ec295	Drag across the cells to select several at once.
+Word	*	4175ff5584e0313c	Give the same heading cells a light background color.
+Word	*	57142f2545a73bed	Any color is fine. Pick a light one so the text is easy to read.
+Word	*	644571f7a387e3a8	Merge cells and add a total.
+Word	*	5d0d0aa256ece3b2	On the empty line at the bottom, insert a table with 4 rows and 3 columns.
+Word	*	d4eca77562f022ee	If the grid is too small, use Insert, Table, Insert Table and enter 3 columns and 4 rows.
+Word	*	7c68537298831e62	Fill in the table.
+Word	*	53d1c81e4b786e5e	At each vertical line press Tab to move to the next cell.
+Word	*	7f53813fd29cb08b	Click the last cell of the Total row cell and add the total with a table formula.
+Word	*	7eb9bb3f94fd55b8	This adds up all the numbers above. If you change a number later, click the result and press F9 to recalculate.
+Word	*	3e297e6dfcf789a2	Merge the Total cell with the empty cell to its right.
+Word	*	2b328f0426c7d06e	Drag to select the cells you want to merge, then click the button.
+Word	*	f88bedc681a7e795	Make the heading cells Item, Qty, Amount bold and centered.
+Word	*	b64375df101ec295	Drag across the cells to select several at once.
+Word	*	e12dc910781ad883	Headers and page numbers.
+Word	*	8ef0835802b55fbd	Type two lines.
+Word	*	ed31ed66c9b222fd	Click just before Part 2 Plan and press Control Enter.
+Word	*	339322e384ee6a28	This is more reliable than pressing Enter many times. The text always starts on a new page, even if the part before it grows.
+Word	*	4285123b30356205	Add page numbers.
+Word	*	7c68a10baa8c1197	Then click Close Header and Footer, or double-click the body text to go back.
+Word	*	3412b86812c9fcaa	In the Header, type the text below.
+Word	*	06143761cf2ebba1	You can also double-click the very top of the page. When you finish, double-click the body text to leave.
+Word	*	c04a1f16c231cec7	Set the left margin to 25mm. Make the right margin the same.
+Word	*	feee85ecf7785fa0	Fix text fast.
+Word	*	4812bd0a6ba65015	Type three lines.
+Word	*	334d6cacee32a3ff	Press Control H and replace every Sales Team 1 with Field Sales.
+Word	*	78b848ae040e9a10	Every match changed at once.
+Word	*	51c2d81d079cbb65	Select The Office Team meets on Tuesday. and press Control B to make it bold.
+Word	*	6e8fcc45d4277e55	Put the cursor in The Office Team meets on Tuesday. and press Control R to align it to the right.
+Word	*	48325235fe5eba4b	Alignment applies to the whole paragraph, so you do not need to select the text.
+Word	*	22719288b9291e13	Press Control S to save the document.
+Word	*	dee3ec7066a5fa56	Putting the date and title in the file name makes it easy to find later. Note which folder you save it in.
+Word	*	fe8f56bd750098d4	Business report.
+Word	*	f8c7c8119fb972a2	Type the text below exactly as shown, then press Enter.
+Word	*	66bf6576d8f6bec9	The title alone should tell the reader what the results are about.
+Word	*	6a227323108f54fd	Type the report details.
+Word	*	09c59494879e2d0b	Type the first section.
+Word	*	6a2890d9aebf7692	Put the most important result first.
+Word	*	8c83e4d9e23db70e	Type the heading of the second section.
+Word	*	cb8a32f25cd61f7c	If numbers appear by themselves, leave them.
+Word	*	ab4946aed875fd81	On the empty line at the bottom, insert a table with 3 rows and 4 columns.
+Word	*	b25607ca595dfb6c	If the grid is too small, use Insert, Table, Insert Table and enter 4 columns and 3 rows.
+Word	*	c45114c858d04386	Fill in the results table.
+Word	*	53d1c81e4b786e5e	At each vertical line press Tab to move to the next cell.
+Word	*	43eedb1ac97eff01	Type the third section below the table.
+Word	*	766a39344fe86bd6	Click the empty line below the table and type. Control End takes you to the end of the document.
+Word	*	977de5b71dc2e4d3	Put the cursor in Online Support: Results and press Control E to center it.
+Word	*	48325235fe5eba4b	Alignment applies to the whole paragraph, so you do not need to select the text.
+Word	*	bbbc82552e7c0077	Select the line Online Support: Results and set the font size to 20.
+Word	*	02abb9cfa762af98	Triple-click the line to select the whole paragraph.
+Word	*	ce4919d9136ecad4	Select Online Support: Results, 1. Summary, 2. Results, 3. Next steps and press Control B to make it bold.
+Word	*	91d4fd3256f72d9f	You can do one line at a time.
+Word	*	00dfd91acbcc89ec	Put the cursor in From: Customer Support, Date: December 22, 2026 and press Control R to align it to the right.
+Word	*	7fddcbff4de9f59c	You can also select several lines and do them all at once.
+Word	*	64e2a04b6a26ef03	Make the heading cells Measure, October, November, Change bold and centered.
+Word	*	b64375df101ec295	Drag across the cells to select several at once.
+Word	*	4175ff5584e0313c	Give the same heading cells a light background color.
+Word	*	57142f2545a73bed	Any color is fine. Pick a light one so the text is easy to read.
+Word	*	4285123b30356205	Add page numbers.
+Word	*	7c68a10baa8c1197	Then click Close Header and Footer, or double-click the body text to go back.
+Word	*	6bfd730e426a5a98	Press Control P to check how it will print.
+Word	*	29b3dfd3c27b5755	Check that it fits on the page and no table is cut off. Press Escape to come back, then click the button below.
+Word	*	ee413dc6e1e47b6c	Meeting minutes.
+Word	*	f8c7c8119fb972a2	Type the text below exactly as shown, then press Enter.
+Word	*	ab4946aed875fd81	On the empty line at the bottom, insert a table with 3 rows and 4 columns.
+Word	*	b25607ca595dfb6c	If the grid is too small, use Insert, Table, Insert Table and enter 4 columns and 3 rows.
+Word	*	ba93f52bd7cc1508	Fill in the meeting details.
+Word	*	53d1c81e4b786e5e	At each vertical line press Tab to move to the next cell.
+Word	*	01318a02a4fd5073	Merge the cells from Launch date for the new product to the right end.
+Word	*	2b328f0426c7d06e	Drag to select the cells you want to merge, then click the button.
+Word	*	fb607b62a0174e89	Type what was discussed below the table.
+Word	*	766a39344fe86bd6	Click the empty line below the table and type. Control End takes you to the end of the document.
+Word	*	9be2245620603449	On the empty line at the bottom, insert a table with 3 rows and 3 columns.
+Word	*	12dcb56030e619f1	If the grid is too small, use Insert, Table, Insert Table and enter 3 columns and 3 rows.
+Word	*	fb18ca16b3f1c3a9	Fill in the owners table.
+Word	*	53d1c81e4b786e5e	At each vertical line press Tab to move to the next cell.
+Word	*	57d0e30cd6f666bf	Put the cursor in Weekly Meeting Minutes and press Control E to center it.
+Word	*	48325235fe5eba4b	Alignment applies to the whole paragraph, so you do not need to select the text.
+Word	*	61a362b86e1d5e13	Select the line Weekly Meeting Minutes and set the font size to 20.
+Word	*	02abb9cfa762af98	Triple-click the line to select the whole paragraph.
+Word	*	42b79791199850e6	Select Weekly Meeting Minutes, Discussion, Decisions and owners and press Control B to make it bold.
+Word	*	91d4fd3256f72d9f	You can do one line at a time.
+Word	*	19c48007b4e8424e	Select from The second package design was chosen to The launch date is February 3 and add bullets.
+Word	*	81d8938d14993c67	Drag from the start of the first line to the end of the last line to select several paragraphs.
+Word	*	89aae9be85d3e43f	Make the heading cells Task, Owner, Due bold and centered.
+Word	*	b64375df101ec295	Drag across the cells to select several at once.
+Word	*	4175ff5584e0313c	Give the same heading cells a light background color.
+Word	*	57142f2545a73bed	Any color is fine. Pick a light one so the text is easy to read.
+Word	*	22719288b9291e13	Press Control S to save the document.
+Word	*	dee3ec7066a5fa56	Putting the date and title in the file name makes it easy to find later. Note which folder you save it in.
+Word	*	5f719ffa16ccb703	Company memo.
+Word	*	f8c7c8119fb972a2	Type the text below exactly as shown, then press Enter.
+Word	*	21b14bd0f3369067	Type the message.
+Word	*	fdda591a873f9899	Type the details.
+Word	*	007f3086955053fe	Type the date and the sender.
+Word	*	6cd2dbc48f6f57d1	These go at the bottom.
+Word	*	87eb8e4b56b00c71	Put the cursor in Electrical Inspection and press Control E to center it.
+Word	*	48325235fe5eba4b	Alignment applies to the whole paragraph, so you do not need to select the text.
+Word	*	22b055ee19fd9de8	Select the line Electrical Inspection and set the font size to 24.
+Word	*	02abb9cfa762af98	Triple-click the line to select the whole paragraph.
+Word	*	8a2c562170040300	Select Electrical Inspection and press Control B to make it bold.
+Word	*	b1c0994d3b3f8e4c	Select from When: Saturday, December 26, 2026, 9:00 to Questions: Office Team, extension 201 and add bullets.
+Word	*	81d8938d14993c67	Drag from the start of the first line to the end of the last line to select several paragraphs.
+Word	*	c8ff6a7abeb6bfcd	Select Please turn off your computer before you and press Control U to underline it.
+Word	*	a59b8c874c3965b8	Put the cursor in December 22, 2026, Office Manager and press Control R to align it to the right.
+Word	*	7fddcbff4de9f59c	You can also select several lines and do them all at once.
+Word	*	ed3ae85d3e53c50d	Put the cursor in The power will be off for a short time and press Control 5 to change the line spacing to 1.5.
+Word	*	6bfd730e426a5a98	Press Control P to check how it will print.
+Word	*	29b3dfd3c27b5755	Check that it fits on the page and no table is cut off. Press Escape to come back, then click the button below.
+Word	*	9fc86580e0afb94b	Purchase request.
+Word	*	f8c7c8119fb972a2	Type the text below exactly as shown, then press Enter.
+Word	*	c4872f5dea635060	Type the basic details.
+Word	*	14bad9e1a3f6fefa	On the empty line at the bottom, insert a table with 4 rows and 4 columns.
+Word	*	fb7e541590202dd6	If the grid is too small, use Insert, Table, Insert Table and enter 4 columns and 4 rows.
+Word	*	2774c4030b6e9328	Fill in what you want to buy.
+Word	*	53d1c81e4b786e5e	At each vertical line press Tab to move to the next cell.
+Word	*	7f53813fd29cb08b	Click the last cell of the Total row cell and add the total with a table formula.
+Word	*	7eb9bb3f94fd55b8	This adds up all the numbers above. If you change a number later, click the result and press F9 to recalculate.
+Word	*	6626a6289bc07761	Merge three cells, from Total to the cell below Price.
+Word	*	2b328f0426c7d06e	Drag to select the cells you want to merge, then click the button.
+Word	*	0a17e4d5fb7e260d	Keep typing below the table.
+Word	*	766a39344fe86bd6	Click the empty line below the table and type. Control End takes you to the end of the document.
+Word	*	7d26ed2873f1be80	Put the cursor in Purchase Request and press Control E to center it.
+Word	*	48325235fe5eba4b	Alignment applies to the whole paragraph, so you do not need to select the text.
+Word	*	90c085bec65de771	Select the line Purchase Request and set the font size to 22.
+Word	*	02abb9cfa762af98	Triple-click the line to select the whole paragraph.
+Word	*	1b3b3f2fe3c11f92	Select Purchase Request and press Control B to make it bold.
+Word	*	a4aa3a9ad56f38b8	Make the heading cells Item, Qty, Price, Amount bold and centered.
+Word	*	b64375df101ec295	Drag across the cells to select several at once.
+Word	*	4175ff5584e0313c	Give the same heading cells a light background color.
+Word	*	57142f2545a73bed	Any color is fine. Pick a light one so the text is easy to read.
+Word	*	6bfd730e426a5a98	Press Control P to check how it will print.
+Word	*	29b3dfd3c27b5755	Check that it fits on the page and no table is cut off. Press Escape to come back, then click the button below.
+Word	*	b6f19f5f2bb29d29	Employment verification letter.
+Word	*	f8c7c8119fb972a2	Type the text below exactly as shown, then press Enter.
+Word	*	14bad9e1a3f6fefa	On the empty line at the bottom, insert a table with 4 rows and 4 columns.
+Word	*	fb7e541590202dd6	If the grid is too small, use Insert, Table, Insert Table and enter 4 columns and 4 rows.
+Word	*	2696de400872e18e	Fill in the employee's details.
+Word	*	53d1c81e4b786e5e	At each vertical line press Tab to move to the next cell.
+Word	*	97997406dcfab325	Merge the cells from For the bank to the right end.
+Word	*	2b328f0426c7d06e	Drag to select the cells you want to merge, then click the button.
+Word	*	05feb55a5a19c081	Type the statement below the table.
+Word	*	766a39344fe86bd6	Click the empty line below the table and type. Control End takes you to the end of the document.
+Word	*	972c232244d7d5bc	Select the line Employment Verification and set the font size to 26.
+Word	*	02abb9cfa762af98	Triple-click the line to select the whole paragraph.
+Word	*	5953ecfeadef73dc	Put the cursor in Employment Verification, This letter confirms that the person, December 22, 2026, Ava Hill, Director, Harbor Trading and press Control E to center it.
+Word	*	7fddcbff4de9f59c	You can also select several lines and do them all at once.
+Word	*	427684443ca66263	Select Employment Verification, Ava Hill, Director, Harbor Trading and press Control B to make it bold.
+Word	*	91d4fd3256f72d9f	You can do one line at a time.
+Word	*	41b81cd005a9fc0b	Put the cursor in This letter confirms that the person and press Control 2 to change the line spacing to 2.0.
+Word	*	83004e5c8bb3ddc9	Make the heading cells Name, Department, Start date, Purpose bold and centered.
+Word	*	b64375df101ec295	Drag across the cells to select several at once.
+Word	*	4175ff5584e0313c	Give the same heading cells a light background color.
+Word	*	57142f2545a73bed	Any color is fine. Pick a light one so the text is easy to read.
+Word	*	6bfd730e426a5a98	Press Control P to check how it will print.
+Word	*	29b3dfd3c27b5755	Check that it fits on the page and no table is cut off. Press Escape to come back, then click the button below.
+Word	*	7eced2257f86471a	Handover notes.
+Word	*	f8c7c8119fb972a2	Type the text below exactly as shown, then press Enter.
+Word	*	1baa86be25a6a5bd	Type who is handing over to whom.
+Word	*	14bad9e1a3f6fefa	On the empty line at the bottom, insert a table with 4 rows and 4 columns.
+Word	*	fb7e541590202dd6	If the grid is too small, use Insert, Table, Insert Table and enter 4 columns and 4 rows.
+Word	*	c52ae06d525ec036	Fill in the table of regular work.
+Word	*	53d1c81e4b786e5e	At each vertical line press Tab to move to the next cell.
+Word	*	dcc57bd40e79b82d	Type the work in progress below the table.
+Word	*	766a39344fe86bd6	Click the empty line below the table and type. Control End takes you to the end of the document.
+Word	*	deb7d321f73dddad	Put the cursor in Handover Notes and press Control E to center it.
+Word	*	48325235fe5eba4b	Alignment applies to the whole paragraph, so you do not need to select the text.
+Word	*	2d4b876c94ae665c	Select the line Handover Notes and set the font size to 20.
+Word	*	02abb9cfa762af98	Triple-click the line to select the whole paragraph.
+Word	*	988ffc293fb1a9f3	Select Handover Notes, 1. Regular work, 2. In progress and press Control B to make it bold.
+Word	*	91d4fd3256f72d9f	You can do one line at a time.
+Word	*	5e096f712b698dd9	Select from Copier contract: compare prices by to New employee's desk: ready by January 4 and add bullets.
+Word	*	81d8938d14993c67	Drag from the start of the first line to the end of the last line to select several paragraphs.
+Word	*	ab0238ad75f195c6	Make the heading cells Work, When, How, Files bold and centered.
+Word	*	b64375df101ec295	Drag across the cells to select several at once.
+Word	*	4175ff5584e0313c	Give the same heading cells a light background color.
+Word	*	57142f2545a73bed	Any color is fine. Pick a light one so the text is easy to read.
+Word	*	4285123b30356205	Add page numbers.
+Word	*	7c68a10baa8c1197	Then click Close Header and Footer, or double-click the body text to go back.
+Word	*	69f790fa607ec16c	Resume.
+Word	*	f8c7c8119fb972a2	Type the text below exactly as shown, then press Enter.
+Word	*	87db999cf159f8b3	Type your contact details.
+Word	*	9be2245620603449	On the empty line at the bottom, insert a table with 3 rows and 3 columns.
+Word	*	12dcb56030e619f1	If the grid is too small, use Insert, Table, Insert Table and enter 3 columns and 3 rows.
+Word	*	0518318f90e6e40b	Fill in the experience table.
+Word	*	53d1c81e4b786e5e	At each vertical line press Tab to move to the next cell.
+Word	*	472e8c8942873848	Type your skills below the table.
+Word	*	766a39344fe86bd6	Click the empty line below the table and type. Control End takes you to the end of the document.
+Word	*	acb3bfc872ab7fb5	Put the cursor in Resume and press Control E to center it.
+Word	*	48325235fe5eba4b	Alignment applies to the whole paragraph, so you do not need to select the text.
+Word	*	6fc4e597abc124c7	Select the line Resume and set the font size to 24.
+Word	*	02abb9cfa762af98	Triple-click the line to select the whole paragraph.
+Word	*	c8e43ff100d4ca32	Select Resume, Liam Reed, Experience, Skills and press Control B to make it bold.
+Word	*	91d4fd3256f72d9f	You can do one line at a time.
+Word	*	4ac887f9dd37723d	Select the line Liam Reed and set the font size to 16.
+Word	*	02abb9cfa762af98	Triple-click the line to select the whole paragraph.
+Word	*	2ceef3b465f63412	Select from Excel: reports with VLOOKUP and to Languages: English and Spanish and add bullets.
+Word	*	81d8938d14993c67	Drag from the start of the first line to the end of the last line to select several paragraphs.
+Word	*	da0a9ed883be67b2	Make the heading cells Dates, Company and title, What I did bold and centered.
+Word	*	b64375df101ec295	Drag across the cells to select several at once.
+Word	*	4175ff5584e0313c	Give the same heading cells a light background color.
+Word	*	57142f2545a73bed	Any color is fine. Pick a light one so the text is easy to read.
+Word	*	7682ab3ddb3ce010	Set the left margin to 20mm. Make the right margin the same.
+Word	*	22719288b9291e13	Press Control S to save the document.
+Word	*	dee3ec7066a5fa56	Putting the date and title in the file name makes it easy to find later. Note which folder you save it in.
+Word	*	f1d714238d0ae275	Cover letter.
+Word	*	f8c7c8119fb972a2	Type the text below exactly as shown, then press Enter.
+Word	*	56b0903415f33a0f	Type the opening.
+Word	*	9aa78871b7288c20	Two short sentences are enough.
+Word	*	cfbc85813d31df67	Type the rest.
+Word	*	c9782f7bc3b4741b	Put the cursor in Cover Letter and press Control E to center it.
+Word	*	48325235fe5eba4b	Alignment applies to the whole paragraph, so you do not need to select the text.
+Word	*	6228346b926c0749	Select the line Cover Letter and set the font size to 20.
+Word	*	02abb9cfa762af98	Triple-click the line to select the whole paragraph.
+Word	*	a8ef7183e04a9d18	Select Cover Letter and press Control B to make it bold.
+Word	*	369ce1e3664a520c	Put the cursor in December 22, 2026 and press Control R to align it to the right.
+Word	*	48325235fe5eba4b	Alignment applies to the whole paragraph, so you do not need to select the text.
+Word	*	38c6d77e7d58052b	Put the cursor in At my last job I cut stock errors from and press Control 5 to change the line spacing to 1.5.
+Word	*	6bfd730e426a5a98	Press Control P to check how it will print.
+Word	*	29b3dfd3c27b5755	Check that it fits on the page and no table is cut off. Press Escape to come back, then click the button below.
+Word	*	22719288b9291e13	Press Control S to save the document.
+Word	*	dee3ec7066a5fa56	Putting the date and title in the file name makes it easy to find later. Note which folder you save it in.
+Word	*	fc3a8c4a13180451	Service agreement.
+Word	*	f8c7c8119fb972a2	Type the text below exactly as shown, then press Enter.
+Word	*	f8c7c8119fb972a2	Type the text below exactly as shown, then press Enter.
+Word	*	d1af68009602463f	Write the full names once at the start, then use the short names.
+Word	*	bcf860938197b58f	Type section 1.
+Word	*	bde83d8637e4e301	Type sections 2 and 3.
+Word	*	0df4d34760944c20	Write dates and amounts clearly in numbers.
+Word	*	9be2245620603449	On the empty line at the bottom, insert a table with 3 rows and 3 columns.
+Word	*	12dcb56030e619f1	If the grid is too small, use Insert, Table, Insert Table and enter 3 columns and 3 rows.
+Word	*	c29a153d30e083a7	Fill in the payment table.
+Word	*	53d1c81e4b786e5e	At each vertical line press Tab to move to the next cell.
+Word	*	3bdf210800e60d69	Type the closing below the table.
+Word	*	766a39344fe86bd6	Click the empty line below the table and type. Control End takes you to the end of the document.
+Word	*	d68ec4fdadc29463	Put the cursor in Service Agreement, December 22, 2026 and press Control E to center it.
+Word	*	7fddcbff4de9f59c	You can also select several lines and do them all at once.
+Word	*	d6079a2ff47c33d9	Select the line Service Agreement and set the font size to 22.
+Word	*	02abb9cfa762af98	Triple-click the line to select the whole paragraph.
+Word	*	d85224038859d86b	Select Service Agreement and press Control B to make it bold.
+Word	*	903d5874b3a8cb5f	Put the cursor in Client: Ava Hill, Harbor Trading, Contractor: Noah Wood, Birch Studio and press Control R to align it to the right.
+Word	*	7fddcbff4de9f59c	You can also select several lines and do them all at once.
+Word	*	ee69af226cdb7e6c	Make the heading cells Payment, Amount, Due bold and centered.
+Word	*	b64375df101ec295	Drag across the cells to select several at once.
+Word	*	4175ff5584e0313c	Give the same heading cells a light background color.
+Word	*	57142f2545a73bed	Any color is fine. Pick a light one so the text is easy to read.
+Word	*	3412b86812c9fcaa	In the Header, type the text below.
+Word	*	06143761cf2ebba1	You can also double-click the very top of the page. When you finish, double-click the body text to leave.
+Word	*	4285123b30356205	Add page numbers.
+Word	*	7c68a10baa8c1197	Then click Close Header and Footer, or double-click the body text to go back.
+Word	*	657148b33ea7793d	Trip report.
+Word	*	f8c7c8119fb972a2	Type the text below exactly as shown, then press Enter.
+Word	*	ab4946aed875fd81	On the empty line at the bottom, insert a table with 3 rows and 4 columns.
+Word	*	b25607ca595dfb6c	If the grid is too small, use Insert, Table, Insert Table and enter 4 columns and 3 rows.
+Word	*	32a550240e3f12be	Fill in the trip details.
+Word	*	53d1c81e4b786e5e	At each vertical line press Tab to move to the next cell.
+Word	*	704a1c24b079ace9	Merge the cells from Check delivery dates and packaging to the right end.
+Word	*	2b328f0426c7d06e	Drag to select the cells you want to merge, then click the button.
+Word	*	84f1abed37f3c084	Type the results below the table.
+Word	*	766a39344fe86bd6	Click the empty line below the table and type. Control End takes you to the end of the document.
+Word	*	fae531505682292a	Put the cursor in Trip Report and press Control E to center it.
+Word	*	48325235fe5eba4b	Alignment applies to the whole paragraph, so you do not need to select the text.
+Word	*	3953442af42cb67b	Select the line Trip Report and set the font size to 20.
+Word	*	02abb9cfa762af98	Triple-click the line to select the whole paragraph.
+Word	*	9cd7e7b205af95f6	Select Trip Report, Main results, Next steps and press Control B to make it bold.
+Word	*	91d4fd3256f72d9f	You can do one line at a time.
+Word	*	1a93342c06abc53d	Select from All 1,200 boxes for December arrived to 14 boxes had crushed corners and need and add bullets.
+Word	*	81d8938d14993c67	Drag from the start of the first line to the end of the last line to select several paragraphs.
+Word	*	8f0791cab3c68be3	Make the heading cells Name, Team, Dates, Place and more bold and centered.
+Word	*	b64375df101ec295	Drag across the cells to select several at once.
+Word	*	4175ff5584e0313c	Give the same heading cells a light background color.
+Word	*	57142f2545a73bed	Any color is fine. Pick a light one so the text is easy to read.
+Word	*	6bfd730e426a5a98	Press Control P to check how it will print.
+Word	*	29b3dfd3c27b5755	Check that it fits on the page and no table is cut off. Press Escape to come back, then click the button below.
+Word	*	a2aea1df283671f7	Event invitation.
+Word	*	dfc153485caf3748	Change the page to landscape.
+Word	*	f8c7c8119fb972a2	Type the text below exactly as shown, then press Enter.
+Word	*	b2e05e890235ab9e	Type the invitation.
+Word	*	9577acc4af6f1b3f	Type the date and place.
+Word	*	bc6ac09d27273fdb	Put the cursor in You Are Invited, Thank you for a wonderful year with us., Please join us for an evening of food, Friday, January 15, 2027, 6:00 p.m., Harbor Trading, Main Hall, Please reply by January 8: 555-0100 and press Control E to center it.
+Word	*	7fddcbff4de9f59c	You can also select several lines and do them all at once.
+Word	*	19e6ead3dbe72428	Select the line You Are Invited and set the font size to 36.
+Word	*	02abb9cfa762af98	Triple-click the line to select the whole paragraph.
+Word	*	217fcdeadeffe2bd	Select the line Friday, January 15, 2027, 6:00 p.m. and set the font size to 20.
+Word	*	02abb9cfa762af98	Triple-click the line to select the whole paragraph.
+Word	*	6d9c5f0d80c779c7	Select You Are Invited, Friday, January 15, 2027, 6:00 p.m. and press Control B to make it bold.
+Word	*	91d4fd3256f72d9f	You can do one line at a time.
+Word	*	7644b6a8a9ae3523	Put the cursor in Thank you for a wonderful year with us. and press Control 2 to change the line spacing to 2.0.
+Word	*	6bfd730e426a5a98	Press Control P to check how it will print.
+Word	*	29b3dfd3c27b5755	Check that it fits on the page and no table is cut off. Press Escape to come back, then click the button below.
+Word	*	404a12b5feb1947e	Meeting notice.
+Word	*	f8c7c8119fb972a2	Type the text below exactly as shown, then press Enter.
+Word	*	3c65f2ea81a8f586	Type the details of the meeting.
+Word	*	731301d4877e9136	Put the cursor in December Team Meeting and press Control E to center it.
+Word	*	48325235fe5eba4b	Alignment applies to the whole paragraph, so you do not need to select the text.
+Word	*	56567fbc58757cef	Select the line December Team Meeting and set the font size to 22.
+Word	*	02abb9cfa762af98	Triple-click the line to select the whole paragraph.
+Word	*	016933a5e08f798a	Select December Team Meeting and press Control B to make it bold.
+Word	*	f74ae988dfc579eb	Select from Date: Monday, December 28, 2026, 10:00 to Please bring: your department's budget and add bullets.
+Word	*	81d8938d14993c67	Drag from the start of the first line to the end of the last line to select several paragraphs.
+Word	*	85ceef992f6685b1	Change the line Place: Meeting Room, 3rd floor to the text below.
+Word	*	9ba5a518f61c97d3	You were told that the place has changed. Edit only that part.
+Word	*	9c0bb45ba48d8bac	Press F12 to save it under a new name.
+Word	*	5232bb43efd66f94	The original file stays as it was, and your edited document becomes a new file.
+Word	*	927ca6ce6852e0ef	Event notice on your own.
+Word	*	4916016395ae04f3	Type the title, date, place and what to bring, one per line.
+Word	*	cabc99fce89304e1	Put the cursor in Spring Walking Day and press Control E to center it.
+Word	*	48325235fe5eba4b	Alignment applies to the whole paragraph, so you do not need to select the text.
+Word	*	a2aea7ad8983d546	Select the line Spring Walking Day and set the font size to 24.
+Word	*	02abb9cfa762af98	Triple-click the line to select the whole paragraph.
+Word	*	d01ced60f33c1939	Select Spring Walking Day and press Control B to make it bold.
+Word	*	7ed342b7e89612be	Select from Date: Saturday, April 10, 2027, 9:00 a.m. to Place: Main gate, Green Park and add bullets.
+Word	*	81d8938d14993c67	Drag from the start of the first line to the end of the last line to select several paragraphs.
+Word	*	48fedad419e4e63f	On the empty line at the bottom, insert a table with 3 rows and 2 columns.
+Word	*	6af2ce9c092248be	If the grid is too small, use Insert, Table, Insert Table and enter 2 columns and 3 rows.
+Word	*	5083ac738f5d3b25	Write the schedule in the table.
+Word	*	53d1c81e4b786e5e	At each vertical line press Tab to move to the next cell.
+Word	*	44cbefaea48b993b	Make the heading cells Time, Activity bold and centered.
+Word	*	b64375df101ec295	Drag across the cells to select several at once.
+Word	*	22837b10b552e43d	Change the line Date: Saturday, April 10, 2027, 9:00 a.m. to the text below.
+Word	*	c918557c52307053	The event has moved back one week.
+Word	*	9c0bb45ba48d8bac	Press F12 to save it under a new name.
+Word	*	5232bb43efd66f94	The original file stays as it was, and your edited document becomes a new file.
+Word	*	3895703b157bee73	Close the document, then find the saved file and open it again.
+Word	*	f2596bccc5863509	Look in your Documents folder or the recent files in the File menu. If the guide window closes, open it again and come back to the last step of this lesson. When you have found the file, click the button below.
+Ppt	*	8f5e8b43eb0940f6	Slides and text.
+Ppt	*	796069d12982a0d5	Add slide 2.
+Ppt	*	88def8cbd8e162e8	You can also press Control M. Change the layout under Home, Layout.
+Ppt	*	2dcee9fc4d97fc1a	Slide 2: type the title.
+Ppt	*	354141dfd6b53efb	Select the text Our Corner Cafe and set its size to 54.
+Ppt	*	2544236b5e08a32b	Click the border of the text box to change all the text in it at once.
+Ppt	*	9f008b8e9052874e	Select the text Our Corner Cafe and press Control B to make it bold.
+Ppt	*	a3c911ed642f6dae	Shapes.
+Ppt	*	90df957e24522a10	Insert one rectangle.
+Ppt	*	508362ff6203009e	Drag diagonally where you want it.
+Ppt	*	f14055f34c365e23	With the shape selected, type Step 1.
+Ppt	*	6e35ab12ecf4bd2a	Click the shape and start typing to put text in it.
+Ppt	*	955123b24c536b2c	Change the shape to a different fill color.
+Ppt	*	c1353555e77eff94	Select the shape and press Control D to copy it.
+Ppt	*	a567f6e648493b31	A copy has exactly the same size and color, so you do not need to draw it again.
+Ppt	*	a7a7a3221ef7c8ca	Hold Shift and click both shapes to select them together, then use Align Top.
+Ppt	*	94cbc8b334692db2	If the shapes overlap, move one to the side first.
+Ppt	*	5d749f296f298a72	They are now at exactly the same height.
+Ppt	*	d271c98364fae9e7	Table.
+Ppt	*	bd27677a2fb284d5	Insert a table with 3 rows and 3 columns.
+Ppt	*	0d8afdffe15a2c00	You can also click the table icon in the middle of the content box.
+Ppt	*	88c89736523a5070	Fill in the first row of the table.
+Ppt	*	53d1c81e4b786e5e	At each vertical line press Tab to move to the next cell.
+Ppt	*	0a4604c79196488e	Add one more row to the table.
+Ppt	*	35e1e11773b76001	Pressing Tab in the last cell also adds a row.
+Ppt	*	6a13f995ad540575	Order and present.
+Ppt	*	8faca62380e5e0fd	Click a slide in the list on the left and press Control D to copy it.
+Ppt	*	303b88b692d81611	Drag a slide in the list on the left to change the order.
+Ppt	*	ba923b8462c65e7d	Click a slide you do not need and press Delete.
+Ppt	*	3d30e2f054af89a3	Press F5 to start the show, click through it, then press Escape to leave.
+Ppt	*	8ab9303d9ae86ddf	On a laptop it may be Function F5. When you have tried it, click the button below.
+Ppt	*	e5eb27a7a5576038	Business proposal.
+Ppt	*	4d71d4d32b2b01e1	On the first slide, type in the title and subtitle boxes.
+Ppt	*	3f01e1da601b1faf	Click a box and start typing. When you finish, click an empty area.
+Ppt	*	796069d12982a0d5	Add slide 2.
+Ppt	*	88def8cbd8e162e8	You can also press Control M. Change the layout under Home, Layout.
+Ppt	*	2dcee9fc4d97fc1a	Slide 2: type the title.
+Ppt	*	89d2aacaf75beff5	Type these in the content box, one per line.
+Ppt	*	1f5825b987e54cee	Press Enter and the next bullet appears by itself.
+Ppt	*	5d0145ba41eeac22	Add slide 3.
+Ppt	*	88def8cbd8e162e8	You can also press Control M. Change the layout under Home, Layout.
+Ppt	*	b30b3906d9e9bdcb	Slide 3: type the title.
+Ppt	*	bd27677a2fb284d5	Insert a table with 3 rows and 3 columns.
+Ppt	*	0d8afdffe15a2c00	You can also click the table icon in the middle of the content box.
+Ppt	*	a18a47140be7427a	Fill in the comparison table.
+Ppt	*	53d1c81e4b786e5e	At each vertical line press Tab to move to the next cell.
+Ppt	*	5c50e448be0ec51c	Add slide 4.
+Ppt	*	88def8cbd8e162e8	You can also press Control M. Change the layout under Home, Layout.
+Ppt	*	ebf26cd30146e595	Slide 4: type the title.
+Ppt	*	89d2aacaf75beff5	Type these in the content box, one per line.
+Ppt	*	1f5825b987e54cee	Press Enter and the next bullet appears by itself.
+Ppt	*	332b1f03339a9e28	Choose a theme you like.
+Ppt	*	bbd4940eef7b9bca	Colors and fonts change on every slide at once. For work, a white background is a safe choice.
+Ppt	*	47fb081cb040a6fb	Add slide numbers.
+Ppt	*	3d30e2f054af89a3	Press F5 to start the show, click through it, then press Escape to leave.
+Ppt	*	8ab9303d9ae86ddf	On a laptop it may be Function F5. When you have tried it, click the button below.
+Ppt	*	d109e81fd3900fda	Weekly report.
+Ppt	*	4d71d4d32b2b01e1	On the first slide, type in the title and subtitle boxes.
+Ppt	*	3f01e1da601b1faf	Click a box and start typing. When you finish, click an empty area.
+Ppt	*	796069d12982a0d5	Add slide 2.
+Ppt	*	88def8cbd8e162e8	You can also press Control M. Change the layout under Home, Layout.
+Ppt	*	2dcee9fc4d97fc1a	Slide 2: type the title.
+Ppt	*	d6a3093b94e75776	Insert a table with 4 rows and 3 columns.
+Ppt	*	0d8afdffe15a2c00	You can also click the table icon in the middle of the content box.
+Ppt	*	fc4e1c8e2bee5136	Fill in the heading row.
+Ppt	*	53d1c81e4b786e5e	At each vertical line press Tab to move to the next cell.
+Ppt	*	7174eca97d361e00	Fill in the other rows.
+Ppt	*	53d1c81e4b786e5e	At each vertical line press Tab to move to the next cell.
+Ppt	*	5d0145ba41eeac22	Add slide 3.
+Ppt	*	88def8cbd8e162e8	You can also press Control M. Change the layout under Home, Layout.
+Ppt	*	b30b3906d9e9bdcb	Slide 3: type the title.
+Ppt	*	89d2aacaf75beff5	Type these in the content box, one per line.
+Ppt	*	1f5825b987e54cee	Press Enter and the next bullet appears by itself.
+Ppt	*	47fb081cb040a6fb	Add slide numbers.
+Ppt	*	c69dbe341089a53d	Add the same transition to every slide.
+Ppt	*	0a6638ead8a99439	Using just one effect looks best.
+Ppt	*	51cc435fc52f3cd9	Organization chart.
+Ppt	*	796069d12982a0d5	Add slide 2.
+Ppt	*	88def8cbd8e162e8	You can also press Control M. Change the layout under Home, Layout.
+Ppt	*	2dcee9fc4d97fc1a	Slide 2: type the title.
+Ppt	*	9226105f0d4777c6	Draw one rectangle at the top.
+Ppt	*	70540043e1e668c3	This is the director. Put it at the top center.
+Ppt	*	dd6fa274b23f6a4c	Type this inside the shape.
+Ppt	*	6e35ab12ecf4bd2a	Click the shape and start typing to put text in it.
+Ppt	*	133aef28bfecb78d	Place three of the same shape side by side below it.
+Ppt	*	3bb7cf1a3f103350	Draw one, keep it selected and press Control D to make an exact copy.
+Ppt	*	475403e59b2a6d3a	Type one line in each of the three shapes.
+Ppt	*	6e35ab12ecf4bd2a	Click the shape and start typing to put text in it.
+Ppt	*	e4521b645c3f189f	Select the three lower shapes together and use Align Top.
+Ppt	*	226491f84f464e50	Hold Shift and click each shape, or drag around all of them. If they already line up, this step passes by itself.
+Ppt	*	8b10f5895cf6b741	Connect the director to each team with three connector lines.
+Ppt	*	4a44b8ad68d6dafb	Drag from a dot on the edge of one shape to a dot on another. The line then follows when you move a shape.
+Ppt	*	573216be42e70754	Give only the director's shape a different color.
+Ppt	*	30ac158ded4617c1	Use a strong color on just one shape and eyes go there first.
+Ppt	*	8abaaef3b30edc6f	Project timeline.
+Ppt	*	796069d12982a0d5	Add slide 2.
+Ppt	*	88def8cbd8e162e8	You can also press Control M. Change the layout under Home, Layout.
+Ppt	*	2dcee9fc4d97fc1a	Slide 2: type the title.
+Ppt	*	3de3d116b1c4c595	Draw one pentagon arrow.
+Ppt	*	90bedfd7aa7f0702	It is under Insert, Shapes, Block Arrows.
+Ppt	*	075cddedc6776b5f	Copy it so that four stand side by side.
+Ppt	*	3bb7cf1a3f103350	Draw one, keep it selected and press Control D to make an exact copy.
+Ppt	*	2e11f0a7711aeddc	Type one line in each shape.
+Ppt	*	6e35ab12ecf4bd2a	Click the shape and start typing to put text in it.
+Ppt	*	22d37fa8290e4751	Select the four shapes together and use Align Top.
+Ppt	*	226491f84f464e50	Hold Shift and click each shape, or drag around all of them. If they already line up, this step passes by itself.
+Ppt	*	6fa5822525c7daf1	Keep them selected and make the spaces between them equal.
+Ppt	*	ca92747eda9c7a8f	If the spaces are already equal, this step passes by itself.
+Ppt	*	067780ad5a3f37d9	Give only the current stage a strong color.
+Ppt	*	30ac158ded4617c1	Use a strong color on just one shape and eyes go there first.
+Ppt	*	f9ce004b3441a356	Insert a table with 2 rows and 4 columns.
+Ppt	*	0d8afdffe15a2c00	You can also click the table icon in the middle of the content box.
+Ppt	*	5421796a8765e0d9	Fill in the work for each stage in the table below.
+Ppt	*	53d1c81e4b786e5e	At each vertical line press Tab to move to the next cell.
+Ppt	*	192b80a740e2c0be	Sales results.
+Ppt	*	4d71d4d32b2b01e1	On the first slide, type in the title and subtitle boxes.
+Ppt	*	3f01e1da601b1faf	Click a box and start typing. When you finish, click an empty area.
+Ppt	*	796069d12982a0d5	Add slide 2.
+Ppt	*	88def8cbd8e162e8	You can also press Control M. Change the layout under Home, Layout.
+Ppt	*	2dcee9fc4d97fc1a	Slide 2: type the title.
+Ppt	*	5d7122a1769a5bb9	Insert a Clustered Column chart.
+Ppt	*	e224fbffbaf963e8	Change the numbers in the small Excel window and the chart changes, too. You can close that window and keep the chart.
+Ppt	*	5d0145ba41eeac22	Add slide 3.
+Ppt	*	88def8cbd8e162e8	You can also press Control M. Change the layout under Home, Layout.
+Ppt	*	b30b3906d9e9bdcb	Slide 3: type the title.
+Ppt	*	8bebdc15ad3d8dc8	Insert a Pie chart.
+Ppt	*	ea323781ac8815d1	Use a pie chart only when there are five slices or fewer.
+Ppt	*	5c50e448be0ec51c	Add slide 4.
+Ppt	*	88def8cbd8e162e8	You can also press Control M. Change the layout under Home, Layout.
+Ppt	*	ebf26cd30146e595	Slide 4: type the title.
+Ppt	*	89d2aacaf75beff5	Type these in the content box, one per line.
+Ppt	*	1f5825b987e54cee	Press Enter and the next bullet appears by itself.
+Ppt	*	47fb081cb040a6fb	Add slide numbers.
+Ppt	*	d8b02521b4c68497	In Notes at the bottom, write what you will say.
+Ppt	*	5911a522957b5e36	Only the presenter sees them. The audience does not.
+Ppt	*	3d30e2f054af89a3	Press F5 to start the show, click through it, then press Escape to leave.
+Ppt	*	8ab9303d9ae86ddf	On a laptop it may be Function F5. When you have tried it, click the button below.
+Ppt	*	2acf57459494d67e	Company profile.
+Ppt	*	4d71d4d32b2b01e1	On the first slide, type in the title and subtitle boxes.
+Ppt	*	3f01e1da601b1faf	Click a box and start typing. When you finish, click an empty area.
+Ppt	*	796069d12982a0d5	Add slide 2.
+Ppt	*	88def8cbd8e162e8	You can also press Control M. Change the layout under Home, Layout.
+Ppt	*	2dcee9fc4d97fc1a	Slide 2: type the title.
+Ppt	*	7d76490a8ba55b49	Place three rounded rectangles side by side.
+Ppt	*	3bb7cf1a3f103350	Draw one, keep it selected and press Control D to make an exact copy.
+Ppt	*	2e11f0a7711aeddc	Type one line in each shape.
+Ppt	*	6e35ab12ecf4bd2a	Click the shape and start typing to put text in it.
+Ppt	*	1e488181214b19e1	Select the three shapes together and use Align Top.
+Ppt	*	226491f84f464e50	Hold Shift and click each shape, or drag around all of them. If they already line up, this step passes by itself.
+Ppt	*	bfbb6848ce531ff8	Change the color of the one shape you want to stress.
+Ppt	*	30ac158ded4617c1	Use a strong color on just one shape and eyes go there first.
+Ppt	*	5d0145ba41eeac22	Add slide 3.
+Ppt	*	88def8cbd8e162e8	You can also press Control M. Change the layout under Home, Layout.
+Ppt	*	b30b3906d9e9bdcb	Slide 3: type the title.
+Ppt	*	89d2aacaf75beff5	Type these in the content box, one per line.
+Ppt	*	1f5825b987e54cee	Press Enter and the next bullet appears by itself.
+Ppt	*	332b1f03339a9e28	Choose a theme you like.
+Ppt	*	bbd4940eef7b9bca	Colors and fonts change on every slide at once. For work, a white background is a safe choice.
+Ppt	*	c69dbe341089a53d	Add the same transition to every slide.
+Ppt	*	0a6638ead8a99439	Using just one effect looks best.
+Ppt	*	95e75479fd1cb727	Training slides.
+Ppt	*	4d71d4d32b2b01e1	On the first slide, type in the title and subtitle boxes.
+Ppt	*	3f01e1da601b1faf	Click a box and start typing. When you finish, click an empty area.
+Ppt	*	796069d12982a0d5	Add slide 2.
+Ppt	*	88def8cbd8e162e8	You can also press Control M. Change the layout under Home, Layout.
+Ppt	*	2dcee9fc4d97fc1a	Slide 2: type the title.
+Ppt	*	89d2aacaf75beff5	Type these in the content box, one per line.
+Ppt	*	1f5825b987e54cee	Press Enter and the next bullet appears by itself.
+Ppt	*	5d0145ba41eeac22	Add slide 3.
+Ppt	*	88def8cbd8e162e8	You can also press Control M. Change the layout under Home, Layout.
+Ppt	*	b30b3906d9e9bdcb	Slide 3: type the title.
+Ppt	*	a2fc798e2c33627e	Insert a table with 4 rows and 2 columns.
+Ppt	*	0d8afdffe15a2c00	You can also click the table icon in the middle of the content box.
+Ppt	*	7c68537298831e62	Fill in the table.
+Ppt	*	53d1c81e4b786e5e	At each vertical line press Tab to move to the next cell.
+Ppt	*	d8b02521b4c68497	In Notes at the bottom, write what you will say.
+Ppt	*	5911a522957b5e36	Only the presenter sees them. The audience does not.
+Ppt	*	47fb081cb040a6fb	Add slide numbers.
+Ppt	*	c69dbe341089a53d	Add the same transition to every slide.
+Ppt	*	0a6638ead8a99439	Using just one effect looks best.
+Ppt	*	3d30e2f054af89a3	Press F5 to start the show, click through it, then press Escape to leave.
+Ppt	*	8ab9303d9ae86ddf	On a laptop it may be Function F5. When you have tried it, click the button below.
+Ppt	*	5c83857611720fc6	SWOT analysis.
+Ppt	*	796069d12982a0d5	Add slide 2.
+Ppt	*	88def8cbd8e162e8	You can also press Control M. Change the layout under Home, Layout.
+Ppt	*	2dcee9fc4d97fc1a	Slide 2: type the title.
+Ppt	*	1d35c6cd8a7cb136	Insert a table with 2 rows and 2 columns.
+Ppt	*	0d8afdffe15a2c00	You can also click the table icon in the middle of the content box.
+Ppt	*	8c74d68466b12a79	Fill in the four boxes.
+Ppt	*	53d1c81e4b786e5e	At each vertical line press Tab to move to the next cell.
+Ppt	*	5d0145ba41eeac22	Add slide 3.
+Ppt	*	88def8cbd8e162e8	You can also press Control M. Change the layout under Home, Layout.
+Ppt	*	b30b3906d9e9bdcb	Slide 3: type the title.
+Ppt	*	89d2aacaf75beff5	Type these in the content box, one per line.
+Ppt	*	1f5825b987e54cee	Press Enter and the next bullet appears by itself.
+Ppt	*	e8f6a7f8f4db1da8	Select the text So what will we do? and set its size to 40.
+Ppt	*	2544236b5e08a32b	Click the border of the text box to change all the text in it at once.
+Ppt	*	332b1f03339a9e28	Choose a theme you like.
+Ppt	*	bbd4940eef7b9bca	Colors and fonts change on every slide at once. For work, a white background is a safe choice.
+Ppt	*	47fb081cb040a6fb	Add slide numbers.
+Ppt	*	4e135582bb5f29a5	Three-slide talk.
+Ppt	*	4d71d4d32b2b01e1	On the first slide, type in the title and subtitle boxes.
+Ppt	*	3f01e1da601b1faf	Click a box and start typing. When you finish, click an empty area.
+Ppt	*	796069d12982a0d5	Add slide 2.
+Ppt	*	88def8cbd8e162e8	You can also press Control M. Change the layout under Home, Layout.
+Ppt	*	2dcee9fc4d97fc1a	Slide 2: type the title.
+Ppt	*	a2fc798e2c33627e	Insert a table with 4 rows and 2 columns.
+Ppt	*	0d8afdffe15a2c00	You can also click the table icon in the middle of the content box.
+Ppt	*	7c68537298831e62	Fill in the table.
+Ppt	*	53d1c81e4b786e5e	At each vertical line press Tab to move to the next cell.
+Ppt	*	5d0145ba41eeac22	Add slide 3.
+Ppt	*	88def8cbd8e162e8	You can also press Control M. Change the layout under Home, Layout.
+Ppt	*	b30b3906d9e9bdcb	Slide 3: type the title.
+Ppt	*	89d2aacaf75beff5	Type these in the content box, one per line.
+Ppt	*	1f5825b987e54cee	Press Enter and the next bullet appears by itself.
+Ppt	*	01a5057f8786ed4f	In the list on the left, swap slides 2 and 3.
+Ppt	*	7b2c2bf393225f22	Drag a slide to move it. Showing the summary first is also a good order.
+Ppt	*	3d30e2f054af89a3	Press F5 to start the show, click through it, then press Escape to leave.
+Ppt	*	8ab9303d9ae86ddf	On a laptop it may be Function F5. When you have tried it, click the button below.
+*	jung	647432a9d92b07d0	That's all right. Let's try again.
+*	jung	bf2cd0debd207eda	Shall we go back to your practice document?
+*	jung	97ce2ef776d12c52	You made it to the end!
+*	jung	12532d83ae476166	Well done!
+*	jung	ddafea3bba40dfb2	That's right!
+*	jung	54449bf4c82c232b	Great, on to the next one.
+*	an	4103ad99c2ee815b	No problem. Check it and go again.
+*	an	bf2cd0debd207eda	Shall we go back to your practice document?
+*	an	03606a3b497837a2	Mission complete. Good work.
+*	an	1919e7be217e0a6e	Correct.
+*	an	09d358069334f299	Confirmed.
+*	an	7a38b2683e0c354a	Good. Next one.
+*	*	c40c76efd4ceba4b	A new practice sheet is added when you start. If a saved file is open, practice starts in a new workbook. Your own work is not touched.
+*	*	097d7aae25ab900a	If the document is empty, practice starts here. Otherwise it starts in a new document. Your own work is not touched.
+*	*	382d9ec3bb7ecc96	You reached the end, but some steps were skipped.
+*	*	60c49fb498b9c806	If you get stuck, click Show hint.
+*	*	6ad57128c72c0c8b	I will read at this speed.
+*	*	2d1bb4977fcd9b91	This step was skipped. You can do it later.
+*	*	b5de5da30cd0965f	You are back at the previous step. Try it again, or click Next to leave it as it is.
+*	*	293084e51d56ff23	You have already done this step.
+*	*	d89fcbaf624e0d98	This is a step you skipped.

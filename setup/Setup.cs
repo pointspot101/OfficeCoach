@@ -1,6 +1,6 @@
 using System; using System.Collections.Generic; using System.Diagnostics; using System.Drawing; using System.IO; using System.IO.Compression; using System.Linq; using System.Reflection; using System.Text; using System.Windows.Forms; using Microsoft.Win32;
 [assembly: AssemblyTitle("정보원·안보원의 문서 교실 설치")]
-[assembly: AssemblyVersion("3.2.0.0")]
+[assembly: AssemblyVersion("3.3.0.0")]
 static class Setup
 {
     /// <summary>ko, en, ja. 명령줄 /lang:en, 지난번에 고른 것, 윈도우 표시 언어 차례로 정한다</summary>
@@ -60,7 +60,7 @@ static class Setup
     {
         StopOurs(); Directory.CreateDirectory(Dir); var hwp = HwpPath(); bool hwp64 = hwp != null && Is64(hwp); foreach (var id in Apps.Select(a => a[0])) if (!want.Contains(id)) Reg(id, false);
         // 다른 언어로 깔았던 완성본이 섞이지 않게 먼저 지운다
-        foreach (var id in want) try { Directory.Delete(Path.Combine(Dir, id, "forms"), true); } catch { }
+        foreach (var id in want) foreach (var sub in new[] { "forms", "voice" }) try { Directory.Delete(Path.Combine(Dir, id, sub), true); } catch { }
         // 예전 묶음판이 남긴 파일
         foreach (var f in new[] { "OfficeCoach.dll", "HwpCoach.exe", "HwpCoachAddon.dll" }) try { File.Delete(Path.Combine(Dir, f)); } catch { }
         using (var s = Assembly.GetExecutingAssembly().GetManifestResourceStream("payload.zip")) using (var z = new ZipArchive(s, ZipArchiveMode.Read, false, Encoding.UTF8))
@@ -72,7 +72,7 @@ static class Setup
         var me = Assembly.GetExecutingAssembly().Location; var un = Path.Combine(Dir, "OfficeCoachSetup.exe"); if (!string.Equals(me, un, StringComparison.OrdinalIgnoreCase)) File.Copy(me, un, true);
         var u = Registry.CurrentUser; var fail = want.Where(id => id != "Hwp" && Reg(id, true) > 0).ToList();
         if (want.Contains("Hwp")) Put(u, Mods, "OfficeCoach", Path.Combine(Dir, "Hwp", "HwpCoachAddon.dll")); else ForgetHwp();
-        Put(u, Gone, "DisplayName", Product, "DisplayVersion", "3.2.0", "Publisher", "Pointspot101", "DisplayIcon", un, "UninstallString", "\"" + un + "\" /uninstall", "QuietUninstallString", "\"" + un + "\" /uninstall /quiet", "InstallLocation", Dir, "NoModify", 1, "NoRepair", 1, "Lang", Lang);
+        Put(u, Gone, "DisplayName", Product, "DisplayVersion", "3.3.0", "Publisher", "Pointspot101", "DisplayIcon", un, "UninstallString", "\"" + un + "\" /uninstall", "QuietUninstallString", "\"" + un + "\" /uninstall /quiet", "InstallLocation", Dir, "NoModify", 1, "NoRepair", 1, "Lang", Lang);
         if (fail.Count > 0) throw new Exception(string.Join(", ", fail.Select(x => Name(x)).ToArray()) + X("에 등록하지 못했습니다. 나머지는 설치됐습니다.", ": could not be registered. The rest was installed.", " に登録できませんでした。残りはインストールされました。"));
     }
     /// <summary>우리가 넣은 한글 등록만 지운다. 사용자가 다른 폴더의 것을 직접 추가했으면 그대로 둔다</summary>

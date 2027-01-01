@@ -14,8 +14,8 @@ BEGIN
    VALUE "LegalCopyright", "Copyright 2026 Pointspot101"
    VALUE "FileDescription", "정보원·안보원의 문서 교실"
    VALUE "ProductName", "정보원·안보원의 문서 교실"
-   VALUE "FileVersion", "3.2.0"
-   VALUE "ProductVersion", "3.2.0"
+   VALUE "FileVersion", "3.3.0"
+   VALUE "ProductVersion", "3.3.0"
   END
  END
  BLOCK "VarFileInfo"

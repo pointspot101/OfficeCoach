@@ -77,7 +77,7 @@ namespace OfficeCoach
             }
             note.Text = Kinds.Any(Side.Installed) ? "연습하는 문서의 내용은 이 컴퓨터 안에서만 확인하며 밖으로 보내지 않습니다." : "이 앱을 쓰려면 엑셀, 워드, 파워포인트, 한글 가운데 하나가 컴퓨터에 설치되어 있어야 합니다."; note.Location = new Point(S(30), S(352)); note.Size = new Size(S(384), S(72)); Controls.Add(note);
             var small = new Font("Malgun Gothic", 9f); var link = new LinkLabel { Text = "개인정보처리방침", Font = small, LinkColor = Color.FromArgb(0x0A, 0x48, 0xC8), Location = new Point(S(28), S(430)), Size = new Size(S(384), S(22)) }; link.LinkClicked += (s, e) => { try { System.Diagnostics.Process.Start(Privacy); } catch (Exception x) { Store.Log("link", x); note.Text = "주소를 열지 못했습니다. " + Privacy; } }; Controls.Add(link);
-            Controls.Add(new Label { Text = "판 1.1.0. 정보원, 안보원 캐릭터와 그림 © 2026 Pointspot101\nMicrosoft, 한글과컴퓨터와 관련 없는 별도의 앱입니다. 제품 이름은 각 회사의 상표입니다.", Font = small, ForeColor = Color.FromArgb(0x50, 0x50, 0x50), Location = new Point(S(28), S(456)), Size = new Size(S(404), S(54)) });
+            Controls.Add(new Label { Text = "판 1.2.0. 정보원, 안보원 캐릭터와 그림 © 2026 Pointspot101\nMicrosoft, 한글과컴퓨터와 관련 없는 별도의 앱입니다. 제품 이름은 각 회사의 상표입니다.", Font = small, ForeColor = Color.FromArgb(0x50, 0x50, 0x50), Location = new Point(S(28), S(456)), Size = new Size(S(404), S(54)) });
         }
         /// <summary>화면 언어 단추. 누르면 기억해 두고 그 언어판으로 다시 연다</summary>
         void Tongues(Func<int, int> S)

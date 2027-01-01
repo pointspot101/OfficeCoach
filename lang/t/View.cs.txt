@@ -108,6 +108,7 @@ Try it on your own. If you get stuck, click [Show hint]. || ひとりでやっ�
 Guide: {0} || 案内役の{0}
 A new practice sheet is added when you start. If a saved file is open, practice starts in a new workbook. Your own work is not touched. || 始めると練習用の新しいシートができます。保存済みのファイルが開いているときは、新しいブックで始めます。作業中の内容には触れません。
 If the document is empty, practice starts here. Otherwise it starts in a new document. Your own work is not touched. || 白紙の文書ならここで始め、内容があれば新しい文書を作って始めます。作業中の文書には触れません。
+The guide voices are made with AI. || 案内の声はAIで作った音声です。
 You can change your guide at any time and keep your progress. || 案内役はいつでも変えられ、進み具合はそのまま続きます。
 @셀 입력은
 Press Enter after typing in a cell.  || セルの入力は Enter を押すと確認されます。

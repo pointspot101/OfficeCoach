@@ -438,7 +438,7 @@ namespace OfficeCoach
                 return NoteOther;
             }
         }
-        string Foot { get { return page == "choose" ? "안내자는 언제든 바꿀 수 있고 진도는 그대로 이어집니다." : "직접 하면 자동으로 확인하고 다음으로 넘어갑니다. " + (host != null && host.Kind == "Excel" ? "셀 입력은 Enter를 눌러야 확인됩니다. " : "입력을 잠깐 멈추면 확인합니다. ") + "문서 내용은 이 컴퓨터 안에서만 확인합니다."; } }
+        string Foot { get { return page == "set" ? "안내 목소리는 AI로 만든 음성입니다." : page == "choose" ? "안내자는 언제든 바꿀 수 있고 진도는 그대로 이어집니다." : "직접 하면 자동으로 확인하고 다음으로 넘어갑니다. " + (host != null && host.Kind == "Excel" ? "셀 입력은 Enter를 눌러야 확인됩니다. " : "입력을 잠깐 멈추면 확인합니다. ") + "문서 내용은 이 컴퓨터 안에서만 확인합니다."; } }
         void Act()
         {
             foreach (var b in acts) { card.Controls.Remove(b); b.Dispose(); } acts.Clear();
@@ -470,7 +470,7 @@ namespace OfficeCoach
                 { row.Key.Visible = true; row.Key.SetBounds(m, y, iw, fB.Height + S(4)); y += fB.Height + S(6); int x = m; foreach (var b in row.Value) { b.Visible = true; int bw = Rich.W(g, b.Text, fB) + S(22); if (x > m && x + bw > w - m) { x = m; y += BH(36) + S(6); } b.SetBounds(x, y, Math.Min(bw, iw), BH(36)); x += bw + S(6); } y += BH(36) + S(12); }
                 foreach (var b in cast) b.Visible = ch;
                 if (ch) { int cw = (iw - S(10)) / 2; for (int i = 0; i < cast.Count; i++) cast[i].SetBounds(m + i * (cw + S(10)), y, cw, S(262)); y += S(276); }
-                card.Visible = figure.Visible = capView.Visible = lesson; type.Visible = lesson && typed != ""; path.Visible = lesson && on && Cur != null && Cur.P != null && !Hide; keys.Visible = voice.Visible = lesson; recBtn.Visible = page == "list"; foot.Visible = !st; again.Visible = speed.Visible = lesson && Speech.On && Speech.Ready; list.Visible = li; sample.Visible = false;
+                card.Visible = figure.Visible = capView.Visible = lesson; type.Visible = lesson && typed != ""; path.Visible = lesson && on && Cur != null && Cur.P != null && !Hide; keys.Visible = voice.Visible = lesson; recBtn.Visible = page == "list"; foot.Visible = !st || Speech.Pack; again.Visible = speed.Visible = lesson && Speech.On && Speech.Ready; list.Visible = li; sample.Visible = false;
                 using (var g = CreateGraphics())
                 {
                     if (li) { int foth = Rich.Draw(g, Foot, fWhy, fChip, Soft, 0, 0, iw, 1.45, false); int rb = page == "list" ? BH(34) + S(8) : 0; list.SetBounds(m, y, iw, Math.Max(S(160), body.Height - y - foth - rb - S(24))); if (Math.Abs(wasW - list.Width) > 1) { int top = list.TopIndex; Fill(); if (top >= 0 && top < list.Items.Count) list.TopIndex = top; } y = list.Bottom + S(10); if (rb > 0) { recBtn.Font = fWhy; recBtn.SetBounds(m, y, Rich.W(g, recBtn.Text, fWhy) + S(24), BH(34)); y += rb; } }
@@ -491,7 +491,7 @@ namespace OfficeCoach
                         foreach (var b in new[] { voice, again, speed, keys }) { if (!b.Visible && b != voice && b != keys && !(Speech.On && Speech.Ready)) continue; b.Font = fWhy; int bw = Rich.W(g, b.Text, fWhy) + S(18); if (kx > m && kx + bw > w - m) { kx = m; y += BH(34) + S(6); } b.SetBounds(kx, y, bw, BH(34)); kx += bw + S(6); }
                         y += BH(34) + S(10);
                     }
-                    if (st) foot.SetBounds(m, y, iw, S(4)); else foot.SetBounds(m, y, iw, Rich.Draw(g, Foot, fWhy, fChip, Soft, 0, 0, iw, 1.45, false) + S(6));
+                    if (st && !Speech.Pack) foot.SetBounds(m, y, iw, S(4)); else foot.SetBounds(m, y, iw, Rich.Draw(g, Foot, fWhy, fChip, Soft, 0, 0, iw, 1.45, false) + S(6));
                 }
                 more = foot.Bottom - body.AutoScrollPosition.Y > body.Height;
             }

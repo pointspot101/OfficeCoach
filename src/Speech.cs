@@ -28,7 +28,7 @@ namespace OfficeCoach
             }
         }
         public static void Recheck() { if (ready == false) { ready = null; voice = null; } }
-        // ---- 캐릭터 목소리. voice\\안내자\\글의 지문.mp3 를 이어서 튼다. 없는 글이 하나라도 있으면 그 안내는 윈도우 음성으로 읽어 두 목소리가 섞이지 않게 한다
+        // ---- 캐릭터 목소리. voice\\안내자\\글의 지문.mp3 를 이어서 튼다. 읽을 글이 하나도 없을 때만 윈도우 음성으로 읽는다
         static string dir; static readonly Queue<string> queue = new Queue<string>(); static System.Windows.Forms.Timer next; static bool playing; static string backup = ""; static int backPitch;
         static string Folder { get { return dir ?? (dir = Path.Combine(Store.AppDir, "voice")); } }
         /// <summary>캐릭터 목소리 파일이 들어 있는지</summary>
@@ -43,6 +43,7 @@ namespace OfficeCoach
         public static void Say(string guide, int pitch, params string[] parts)
         {
             Stop(); var p = parts.Where(x => Spoken(x) != "").ToArray(); var f = p.Select(x => Clip(guide, x)).ToArray();
+            if (Pack && f.Any(File.Exists)) f = f.Where(File.Exists).ToArray();      // 목소리가 없는 글은 화면으로만 보여 준다. 다른 목소리를 섞지 않는다
             if (f.Length > 0 && f.All(File.Exists)) { if (Played != null) { Played(f); return; } backup = string.Join(" ", p); backPitch = pitch; foreach (var x in f) queue.Enqueue(x); if (next == null) { next = new System.Windows.Forms.Timer { Interval = 60 }; next.Tick += (s, e) => Step(); } next.Start(); Step(); return; }
             Say(string.Join(" ", p), pitch);
         }

@@ -2,7 +2,7 @@
 """추가 기능을 직접 등록하는 묶음(build/dist/OfficeCoachAddins.zip)을 만든다. build_setup.sh 다음에 실행한다"""
 import os, zipfile
 os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
-V = '3.2.0'; C = '© 2026 Pointspot101. '
+V = '3.3.0'; C = '© 2026 Pointspot101. '
 KO = {'Excel': ('엑셀', '를'), 'Word': ('워드', '를'), 'PowerPoint': ('파워포인트', '를')}
 G = {
  'ko': dict(dir='한국어', ed='build/ed/', fm='forms/', head='정보원·안보원의 문서 교실', file='%s 추가하는 방법.txt', sub='%s판', text='''{n}에만 들어가는 추가 기능입니다. 다른 프로그램에는 아무것도 넣지 않습니다.
@@ -86,7 +86,7 @@ R = 'OfficeCoach_Addins/'
 with zipfile.ZipFile('build/dist/OfficeCoachAddins.zip', 'w', zipfile.ZIP_DEFLATED) as z:
     z.writestr(R + 'README.txt', txt(first.format(v=V)))
     def put(src, dst):
-        for f in sorted(os.listdir(src)): z.write(os.path.join(src, f), dst + f)
+        [z.write(os.path.join(d, f), dst + os.path.relpath(os.path.join(d, f), src)) for d, _, fs in sorted(os.walk(src)) for f in sorted(fs)]
     for g, d in G.items():
         for k in ('Excel', 'Word', 'PowerPoint'):
             n, j = KO[k] if g == 'ko' else (k, ''); b = R + d['dir'] + '/' + d['sub'] % n + '/'

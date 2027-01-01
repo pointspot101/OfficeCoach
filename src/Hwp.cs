@@ -146,9 +146,10 @@ namespace OfficeCoach
         void Fit() { int w = (int)Math.Min(390 * k * CoachView.WideBy, Math.Max(390 * k, Screen.PrimaryScreen.WorkingArea.Width * 0.45)); if (w == wide) return; wide = w; Width = w; snapped = false; }
         void Follow()
         {
+            if (IsDisposed || Disposing) { follow.Stop(); return; }
             if (SigUse != null && SigUse.WaitOne(0)) { Show(); view.Open(false); Activate(); } if (SigForm != null && SigForm.WaitOne(0)) { Show(); view.Open(true); Activate(); }
             if (hwnd == IntPtr.Zero || !IsWindow(hwnd) || lost > 0) hwnd = host.Main;
-            if (hwnd == IntPtr.Zero || !IsWindow(hwnd) || !IsWindowVisible(hwnd)) { if (seen && Ed.Side) Opacity = 0; if (++lost > (seen ? Ed.Side ? 5 : 15 : 60)) Close(); return; }
+            if (hwnd == IntPtr.Zero || !IsWindow(hwnd) || !IsWindowVisible(hwnd)) { if (seen && Ed.Side) Opacity = 0; if (++lost > (seen ? Ed.Side ? 5 : 15 : 60)) { follow.Stop(); Close(); } return; }
             // 새 통합 문서처럼 창이 따로 뜨면 그 창으로 옮겨 붙는다
             if (Ed.Side && !(host is HwpHost)) { var f = GetForegroundWindow(); if (f != hwnd && Finder.Pid(f) == Finder.Pid(hwnd) && Finder.Class(f) == Finder.Class(hwnd) && IsWindowVisible(f)) { hwnd = f; snapped = false; } }
             lost = 0; seen = true; if (IsIconic(hwnd)) { if (Visible && Opacity > 0) Opacity = 0; return; }

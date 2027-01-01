@@ -37,6 +37,13 @@ Get-FileHash .\OfficeCoachSetup.exe
 
 Run the installer again, choose a language at the top and install. Your progress is kept. The on-screen pointer appears only when Office uses the same display language.
 
+## Voices
+
+The Info Agent and the Security Agent read the steps aloud in English, Japanese and Korean. The voices are built in, so you do not need to install a voice or connect to the internet. They are **AI-generated** and are not recordings of a real person.
+
+- English and Japanese: [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0)
+- Korean: [Supertonic 3](https://huggingface.co/Supertone/supertonic-3) (OpenRAIL-M)
+
 ## Uninstall
 
 - **Option 1**: Windows **Settings > Apps**, then uninstall **Agents' Document Class**.

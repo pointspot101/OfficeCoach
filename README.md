@@ -42,6 +42,13 @@ Get-FileHash .\OfficeCoachSetup.exe
 
 영어판과 일본어판은 엑셀, 워드, 파워포인트만 지원하고, 서류도 그 나라에서 쓰는 것으로 바뀝니다. 누를 곳 표시는 오피스의 표시 언어와 고른 언어가 같아야 나옵니다.
 
+## 안내 목소리
+
+정보원과 안보원이 한국어, 영어, 일본어로 안내를 읽어 줍니다. 목소리가 프로그램에 들어 있어 음성을 따로 설치하거나 인터넷에 연결하지 않아도 됩니다. **AI로 만든 음성**이며 실제 사람의 목소리가 아닙니다.
+
+- 한국어: [Supertonic 3](https://huggingface.co/Supertone/supertonic-3) (OpenRAIL-M)
+- 영어, 일본어: [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0)
+
 ## 지우기
 
 - **방법 1**: 윈도우 **설정 > 앱**에서 **정보원·안보원의 문서 교실**을 제거합니다.
@@ -69,6 +76,8 @@ Get-FileHash .\OfficeCoachSetup.exe
 sudo apt-get install -y mono-complete mingw-w64 python3
 bash build_setup.sh
 ```
+
+목소리 파일은 용량이 커서 저장소에 없고 릴리스 파일에만 있습니다. 없이 만들면 윈도우에 설치된 음성으로 읽습니다. 만드는 도구는 `voice` 폴더에 있습니다.
 
 ## 저작권
 

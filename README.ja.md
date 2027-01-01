@@ -37,6 +37,13 @@ Get-FileHash .\OfficeCoachSetup.exe
 
 インストーラーをもう一度実行し、上で言語を選んでインストールします。学習記録は残ります。押す場所の表示は、Office の表示言語が同じときだけ出ます。
 
+## 案内の声
+
+情報員と保安員が、日本語、英語、韓国語で案内を読み上げます。声はソフトに入っているので、音声の追加もインターネット接続も不要です。**AIで作った音声**で、実在の人の録音ではありません。
+
+- 日本語、英語: [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0)
+- 韓国語: [Supertonic 3](https://huggingface.co/Supertone/supertonic-3) (OpenRAIL-M)
+
 ## 削除
 
 - **方法1**: Windows の **設定 > アプリ** から **情報員と保安員の文書教室** を削除します。
