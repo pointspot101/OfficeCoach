@@ -1,0 +1,31 @@
+@{0}부터
+{0} to {1} || {0} から {1}
+You typed the result into [{0}]. Use a formula that starts with = instead, so the result changes when the numbers change. || [{0}] に計算結果を直接入れています。= で始まる数式に変えてください。そうすれば、元の数字が変わったときに結果も変わります。
+The formula in [{0}] has no cell addresses. Use [{1}] instead of numbers. || [{0}] の数式にセル番地がありません。数字の代わりに [{1}] を入れてください。
+Use the [{1}] function in [{0}]. Even if the answer is the same, this lesson practices that function. || [{0}] では [{1}] 関数を使ってください。答えが同じでも、このコースではこの関数を練習します。
+@이
+ || 
+ || 
+ Add $ to cells that must not move. || 動いてはいけないセルには $ を付けてください。
+[{1}] is missing from the formula in [{0}]. The cells you need are [{3}].{4} || [{0}] の数式に [{1}] が抜けています。必要なセルは [{3}] です。{4}
+@[{0}]의 수식에 필요
+The formula in [{0}] also includes [{1}], which is not needed. The cells you need are [{2}]. || [{0}] の数式に、必要のない [{1}] まで入っています。必要なセルは [{2}] です。
+The formula in [{0}] contains the result as a number. Calculate with cell addresses only. || [{0}] の数式に、計算結果の数字がそのまま入っています。セル番地だけで計算してください。
+] to [ || ] から [
+@규칙이 다른
+The rule is on other cells or uses other text. Select [{0}] and enter "{1}". You can see the range in Manage Rules under Conditional Formatting. || ルールが別のセルか別の文字に付いています。[{0}] までを選択して "{1}" を入れてください。条件付き書式のルールの管理で範囲を確認できます。
+The list items are different. Select [{0}] and enter "{1}" in the Source box. || リストの項目が違います。[{0}] までを選択して、元の値の欄に "{1}" を入れてください。
+A different place is frozen. Click Unfreeze Panes, then choose [Freeze Top Row]. || 別の場所が固定されています。ウィンドウ枠固定の解除を押してから、[先頭行の固定] を選んでください。
+The chart was made from other cells. Delete it, select [{0}] and insert it again. || 別のセルからグラフが作られました。グラフを消して、[{0}] までを選択してから入れ直してください。
+@합계넣기
+AddTotals || 合計を入れる
+The shape is linked to another macro, [{0}]. In Assign Macro, choose [AddTotals]. || 図形に別のマクロ [{0}] が登録されています。マクロの登録で [合計を入れる] を選んでください。
+[{0}] is not bold yet. Select [{2}]. || [{0}] がまだ太字になっていません。[{2}] までを選択してください。
+[{0}] has no fill color yet. Select [{1}]. || [{0}] にまだ塗りつぶしの色がありません。[{1}] までを選択してください。
+[{0}] is not centered yet. || [{0}] がまだ中央揃えになっていません。
+@[{0}]에 테두리가
+[{0}] has no border. Select [{1}] and add all borders. || [{0}] に罫線がありません。[{1}] までを選択して、格子の罫線を付けてください。
+The number format of [{0}] has not changed yet. Select [{1}]. || [{0}] の表示形式がまだ変わっていません。[{1}] までを選択してください。
+[{1}] is missing or different in the formula in [{0}]. Compare it with the example one letter at a time. || [{0}] の数式で [{1}] が抜けているか違っています。見本の数式と1文字ずつ見比べてください。
+The signs + - * / in the formula in [{0}] are different from the example. Compare them one letter at a time. || [{0}] の数式の計算記号 + - * / が見本と違います。1文字ずつ見比べてください。
+The formula is right, but it is in [{0}]. Delete it there and put it in [{1}]. || 数式は合っていますが、[{0}] に入っています。そのセルは消して [{1}] に入れてください。

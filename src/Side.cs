@@ -67,8 +67,9 @@ namespace OfficeCoach
         {
             float k; using (var g = Graphics.FromHwnd(IntPtr.Zero)) k = g.DpiX / 96f; Func<int, int> S = x => (int)(x * k);
             Text = Ed.Title; Icon = Icon.ExtractAssociatedIcon(Application.ExecutablePath); BackColor = Color.White; ForeColor = Color.Black; FormBorderStyle = FormBorderStyle.FixedSingle; MaximizeBox = false; StartPosition = FormStartPosition.CenterScreen; ClientSize = new Size(S(440), S(520)); Font = new Font("Malgun Gothic", 10.5f);
-            Controls.Add(new Label { Text = "무엇을 배울까요?", Font = new Font("Malgun Gothic", 17f, FontStyle.Bold), Location = new Point(S(28), S(24)), Size = new Size(S(384), S(42)) });
-            Controls.Add(new Label { Text = "고른 프로그램이 열리고, 그 옆에 안내 창이 붙습니다.", Location = new Point(S(30), S(68)), Size = new Size(S(384), S(28)) });
+            Controls.Add(new Label { Text = "무엇을 배울까요?", Font = new Font("Malgun Gothic", 17f, FontStyle.Bold), Location = new Point(S(28), S(40)), Size = new Size(S(384), S(36)) });
+            Controls.Add(new Label { Text = "고른 프로그램이 열리고, 그 옆에 안내 창이 붙습니다.", Location = new Point(S(30), S(77)), Size = new Size(S(384), S(26)) });
+            Tongues(S);
             for (int i = 0; i < 4; i++)
             {
                 var kind = Kinds[i]; bool has = Side.Installed(kind); var b = new Button { Text = Labels[i] + "\n" + (has ? What[i] : "이 컴퓨터에 없습니다"), Enabled = has, FlatStyle = FlatStyle.Flat, Location = new Point(S(28 + i % 2 * 196), S(112 + i / 2 * 116)), Size = new Size(S(188), S(108)), Font = new Font("Malgun Gothic", 12f), BackColor = Color.White };
@@ -76,7 +77,16 @@ namespace OfficeCoach
             }
             note.Text = Kinds.Any(Side.Installed) ? "연습하는 문서의 내용은 이 컴퓨터 안에서만 확인하며 밖으로 보내지 않습니다." : "이 앱을 쓰려면 엑셀, 워드, 파워포인트, 한글 가운데 하나가 컴퓨터에 설치되어 있어야 합니다."; note.Location = new Point(S(30), S(352)); note.Size = new Size(S(384), S(72)); Controls.Add(note);
             var small = new Font("Malgun Gothic", 9f); var link = new LinkLabel { Text = "개인정보처리방침", Font = small, LinkColor = Color.FromArgb(0x0A, 0x48, 0xC8), Location = new Point(S(28), S(430)), Size = new Size(S(384), S(22)) }; link.LinkClicked += (s, e) => { try { System.Diagnostics.Process.Start(Privacy); } catch (Exception x) { Store.Log("link", x); note.Text = "주소를 열지 못했습니다. " + Privacy; } }; Controls.Add(link);
-            Controls.Add(new Label { Text = "판 1.0.0. 정보원, 안보원 캐릭터와 그림 © 2026 Pointspot101\nMicrosoft, 한글과컴퓨터와 관련 없는 별도의 앱입니다. 제품 이름은 각 회사의 상표입니다.", Font = small, ForeColor = Color.FromArgb(0x50, 0x50, 0x50), Location = new Point(S(28), S(456)), Size = new Size(S(404), S(54)) });
+            Controls.Add(new Label { Text = "판 1.1.0. 정보원, 안보원 캐릭터와 그림 © 2026 Pointspot101\nMicrosoft, 한글과컴퓨터와 관련 없는 별도의 앱입니다. 제품 이름은 각 회사의 상표입니다.", Font = small, ForeColor = Color.FromArgb(0x50, 0x50, 0x50), Location = new Point(S(28), S(456)), Size = new Size(S(404), S(54)) });
+        }
+        /// <summary>화면 언어 단추. 누르면 기억해 두고 그 언어판으로 다시 연다</summary>
+        void Tongues(Func<int, int> S)
+        {
+            int x = 222; foreach (var l in new[] { new[] { "ko", "한국어" }, new[] { "en", "English" }, new[] { "ja", "日本語" } })
+            {
+                var id = l[0]; if (!System.IO.File.Exists(Program.Exe(id))) continue; var b = new Button { Text = l[1], AccessibleName = l[1], FlatStyle = FlatStyle.Flat, Font = new Font("Malgun Gothic", 8.5f, id == Ed.Lang ? FontStyle.Bold : FontStyle.Regular), BackColor = id == Ed.Lang ? Color.FromArgb(0xE8, 0xEF, 0xFF) : Color.White, Location = new Point(S(x), S(6)), Size = new Size(S(66), S(26)) };
+                b.Click += (s, e) => { if (id == Ed.Lang) return; Store.Set("lang", id); Program.Next = Program.Exe(id); Close(); }; Controls.Add(b); x += 69;
+            }
         }
         void Start(string kind)
         {
@@ -95,9 +105,16 @@ namespace OfficeCoach
         {
             try { SetProcessDPIAware(); } catch { }
             Application.EnableVisualStyles(); Application.SetCompatibleTextRenderingDefault(true);
+            // 고른 언어가 없으면 윈도우 표시 언어를 따른다. 그 언어판이 들어 있지 않으면 지금 것을 그대로 연다
+            var want = Store.Get("lang"); if (want == "") { var c = System.Globalization.CultureInfo.CurrentUICulture.TwoLetterISOLanguageName; want = c == "ko" || c == "ja" ? c : "en"; }
+            if (want != Ed.Lang && System.IO.File.Exists(Exe(want))) { Run(Exe(want)); return 0; }
             bool first; using (new Mutex(true, "OfficeCoach.Store.One", out first)) { if (!first) return 0; Application.ThreadException += (s, e) => Store.Log("side", e.Exception); Application.Run(new Chooser()); }
-            return 0;
+            if (Next != null) Run(Next); return 0;
         }
+        /// <summary>창을 닫은 뒤 이어서 열 언어판</summary>
+        public static string Next;
+        static void Run(string p) { System.Diagnostics.Process.Start(new System.Diagnostics.ProcessStartInfo(p) { UseShellExecute = false }); }
+        public static string Exe(string lang) { var root = Ed.Lang == "ko" ? Store.AppDir : System.IO.Path.GetDirectoryName(Store.AppDir); return System.IO.Path.Combine(lang == "ko" ? root : System.IO.Path.Combine(root, lang), "OfficeCoach.exe"); }
     }
 }
 #endif

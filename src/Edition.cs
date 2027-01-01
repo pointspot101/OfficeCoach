@@ -3,6 +3,8 @@ namespace OfficeCoach
     /// <summary>프로그램별 판. 빌드할 때 EXCEL, WORD, PPT, HWP 가운데 하나를 정하면 그 프로그램만 다루는 별도 추가 기능이 된다</summary>
     public static class Ed
     {
+        /// <summary>화면 언어</summary>
+        public static readonly string Lang = "ko";
         /// <summary>스토어판: 프로그램 안에 등록하지 않고 옆에 붙는 별도 창으로 돈다</summary>
 #if STORE
         public static readonly bool Side = true;

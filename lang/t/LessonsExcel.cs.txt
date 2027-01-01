@@ -1,0 +1,342 @@
+@]를 입력하세요.
+]. || ] を入力してください。
+] || ]
+] || ]
+@[A1]에 제목
+In [A1], type the title [{0}{1} || [A1] に題名 [{0}{1}
+Select [{0}], then merge and center it. || [{0}] までを選択して、セルを結合して中央揃えにしてください。
+Merge & Center || セルを結合して中央揃え
+Set the title to font size [20] and make it bold. || 題名をフォント サイズ [20]、太字に変えてください。
+Type 20 in the Font Size box and press Enter, then press Ctrl + B. || フォント サイズの欄に 20 と入力して Enter を押し、続けて Ctrl + B を押してください。
+Select [{0}] and add thousands separators. || [{0}] までを選択して、桁区切りのカンマを付けてください。
+Comma Style( , ) || 桁区切りスタイル( , )
+@[{0}]부터 [{1}]까지 선택해 모든
+Select [{0}] to [{1}] and add all borders. || [{0}] から [{1}] までを選択して、格子の罫線を付けてください。
+Borders || 罫線
+All Borders || 格子
+Make the heading row [{0}] to [{1}] bold, filled with a color, and centered. || 見出しの行 [{0}] から [{1}] までを、太字、塗りつぶしの色、中央揃えにしてください。
+Fill Color || 塗りつぶしの色
+Select the cells once, then click the three buttons one after another. || 1回選択したまま、3つを続けて押せば大丈夫です。
+@[Ctrl + P]로 인쇄 모양
+Press [Ctrl + P] to see how it will print. || [Ctrl + P] で印刷の見た目を確認してみましょう。
+Print || 印刷
+In the settings, check the page orientation and [Fit Sheet on One Page]. Press Esc to come back. When you have looked, click the button below. || 設定で、印刷の向きと [シートを 1 ページに印刷] を確認します。戻るときは Esc を押してください。確認したら下のボタンを押してください。
+@입력과 이동
+Type and move || 入力と移動
+Item|Qty|Note\nCoffee||Delete me\nTea|\nSugar| || 品目|数量|メモ\nコーヒー||消す内容\n緑茶|\n砂糖|
+Click a cell, type, press Enter. If you make a mistake, press Ctrl + Z. || セルをクリックして、入力して、Enter。間違えたら Ctrl + Z です。
+Click cell [B2]. || [B2] のセルをクリックしてください。
+Columns have letters and rows have numbers. The box where they meet is a cell. || 縦の並びはアルファベット(列)、横の並びは数字(行)です。2つが交わるマスがセルです。
+Type [12] and press Enter. || [12] を入力して Enter を押してください。
+With the cell selected, just start typing. || セルをクリックした状態で、そのまま打てば入ります。
+Pressing Enter moves you to the cell below. || Enter を押すと下のセルに移ります。
+@이어서 B3에
+Now type [8] in B3. || 続けて B3 に [8] を入力してください。
+Press Tab instead of Enter to move to the right. || Enter の代わりに Tab を押すと右のセルに移ります。
+Click B2 again and change it to [15]. || B2 をもう一度クリックして [15] に変えてください。
+Typing replaces the whole cell. To change only part of it, double-click. || そのまま打つと全部置き換わります。一部だけ直すときはダブルクリックします。
+Click [C2] and press the Delete key. || [C2] をクリックして Delete キーを押してください。
+The cell is now empty. || セルの内容が消えました。
+C2 := Delete me || C2 := 消す内容
+Press [Ctrl + Z] to bring back what you just deleted. || [Ctrl + Z] で、今消した内容を元に戻してください。
+You can always undo, so feel free to try things. || 間違えても元に戻せるので、気軽に押してみましょう。
+Undo || 元に戻す
+@합계와 평균
+Sum and average || 合計と平均
+Item|Oct|Nov\nRent|500|500\nFood|320|280\nTransport|90|110\nPhone|60|60\nOther|40|75\nTotal\nAverage || 項目|10月|11月\n家賃|500|500\n食費|320|280\n交通費|90|110\n通信費|60|60\nその他|40|75\n合計\n平均
+SUM adds and AVERAGE averages. Every function looks like =NAME(range). || 合計は SUM、平均は AVERAGE。形はどれも =関数名(範囲) です。
+In [B7], type [=SUM(], then drag from B2 to B6 with the mouse and press Enter. || [B7] に [=SUM(] まで入力し、B2 から B6 までマウスでドラッグして Enter を押してください。
+Dragging fills in the range B2:B6 for you. A formula always starts with =. || ドラッグすると範囲 B2:B6 が自動で入ります。数式は必ず = で始まります。
+The cell shows the result. The formula bar above the sheet shows the formula. || セルには結果が、シートの上の数式バーには数式が表示されます。
+Be careful not to include the total in B7 in the range. || 合計の B7 が範囲に入らないように気を付けてください。
+Click [C7], click AutoSum, then press Enter. || [C7] をクリックし、オート SUM を押してから Enter を押してください。
+It finds the numbers above and writes SUM for you. || 上にある数字を見つけて SUM を作ってくれます。
+AutoSum Σ || オート SUM Σ
+@수식 채우기
+Fill a formula down || 数式をコピーする
+Item|Price|Qty|Amount\nPencil|500|20\nNotebook|1500|12\nEraser|300|30\nRuler|800|5\nGlue|700|10 || 品目|単価|数量|金額\nお弁当|500|20\n花束|1500|12\n飲み物|300|30\nお菓子|800|5\n果物|700|10
+Write the first row, then fill. It works the same for a thousand rows. || 1行目だけ作ってコピー。千行あってもやり方は同じです。
+Use * to multiply and / to divide. || 掛け算は *、割り算は / です。
+Click D2, then drag the small square at its bottom right down to [D6]. || D2 をクリックし、セルの右下の小さな四角を [D6] までドラッグしてください。
+This is called the fill handle. Drag when the pointer turns into a +. || フィル ハンドルといいます。ポインターが + の形になったらドラッグします。
+Click [D4] and look at the formula bar. || [D4] をクリックして、数式バーを見てください。
+It now says =B4*C4. When you fill down, the row numbers change with each row. || =B4*C4 に変わっています。下にコピーすると、行番号が一緒に変わります。
+@보기 좋게
+Make it easy to read || 見やすくする
+Branch|Sales|Customers\nNorth|12500000|830\nSouth|9800000|1120\nEast|7450000|640\nWest|5300000|410 || 支店|売上|客数\n新宿|12500000|830\n渋谷|9800000|1120\n横浜|7450000|640\n千葉|5300000|410
+Select first, then format. The order is always the same. || 先に選択して、それから書式。順番はいつも同じです。
+Drag from [A1] to [C1] to select the cells. || [A1] から [C1] までドラッグして選択してください。
+With the cells selected, press [Ctrl + B] to make them bold. || 選択したまま [Ctrl + B] を押して太字にしてください。
+Add a fill color to the same cells. Any color is fine. || 同じセルに塗りつぶしの色を付けてください。色は自由です。
+Fill Color(paint bucket) || 塗りつぶしの色(バケツの絵)
+Select [B2] to [C5] and add thousands separators. || [B2] から [C5] までを選択して、桁区切りのカンマを付けてください。
+Do not type the commas yourself. Use the number format. Ctrl + Shift + 1 works, too. || カンマは自分で打たず、表示形式で付けるのがよい方法です。Ctrl + Shift + 1 でもできます。
+Only the look changes. The value stays the same. || 見た目だけが変わり、値はそのままです。
+@행 추가와
+Add and delete rows || 行の追加と削除
+No.|Task\n1|Collect data\n2|Make a table\n3|Check it\n4|Delete this row\n5|Hand it in || 順番|やること\n1|資料を集める\n2|表を作る\n3|見直す\n4|消す行\n5|提出する
+Right-click a row number to add or remove a row. Columns work the same way. || 行を足したり消したりするときは、行番号を右クリックします。列も同じやり方です。
+Right-click row number [4] on the left and insert a row. || 左の行番号 [4] を右クリックして、行を挿入してください。
+An empty row appears above the row you chose. || 選んだ行の上に空いた行ができます。
+Everything below moved down by one row. || 下の内容が1行ずつずれました。
+Right-click row number 4 || 行番号 4 を右クリック
+Check it || 見直す
+B4 := Check numbers || B4 := 数字の確認
+In the new cell [B4], type [Check numbers]. || 新しくできた [B4] に [数字の確認] を入力してください。
+Check numbers || 数字の確認
+@\"삭제할
+Delete the whole of row [6], which says "Delete this row". || "消す行" と書かれた [6] 行目を、行ごと削除してください。
+The Delete key only clears the contents. Deleting a row removes the row itself. || Delete キーは内容だけを消し、行の削除は行そのものをなくします。
+Right-click row number 6 || 行番号 6 を右クリック
+Delete || 削除
+Hand it in || 提出する
+@빠른 이동과
+Move and select fast || すばやい移動と選択
+Date|Item|Amount\nDay 1|Food|12000\nDay 2|Transport|3000\nDay 3|Food|9000\nDay 4|Supplies|5500\nDay 5|Food|15000\nDay 6|Transport|2800\nDay 7|Phone|33000\nDay 8|Food|8000\nDay 9|Supplies|4200\nDay 10|Transport|3000\nDay 11|Food|11000 || 日付|項目|金額\n1日|食費|1200\n2日|交通費|300\n3日|食費|900\n4日|文具|550\n5日|食費|1500\n6日|交通費|280\n7日|通信費|3300\n8日|食費|800\n9日|文具|420\n10日|交通費|300\n11日|食費|1100
+Ctrl + Arrow moves. Add Shift to select. || Ctrl + 矢印で移動、Shift を足すと選択です。
+Click A1 and press [Ctrl + ↓]. || A1 をクリックして [Ctrl + ↓] を押してください。
+You jump straight to the last row of data. || データが終わる最後の行まで一気に移動します。
+Even in a table with a thousand rows, once is enough. || 千行ある表でも1回で済みます。
+Press [Ctrl + Home] to go back to the first cell. || [Ctrl + Home] で最初のセルに戻ってください。
+On a laptop you may also need Fn. || ノートパソコンでは Fn も必要なことがあります。
+Press [Ctrl + Shift + ↓] to select column A down to the end. || [Ctrl + Shift + ↓] で A 列のデータを最後まで選択してください。
+Ctrl jumps to the end and Shift selects. This does both at once. || Ctrl は端まで移動、Shift は選択。2つを合わせたものです。
+Click one cell in the table and press [Ctrl + A]. || 表の中のセルを1つクリックして [Ctrl + A] を押してください。
+This selects the whole table or the whole sheet. || 表全体、またはシート全体が選択されます。
+@빠르게 입력하기
+Type faster || すばやく入力する
+Item|Price|Qty|Amount\nPen|1200|10\nNotepad|2500|4\nFolder|900|20\nTotal\n\nDate\nNote || 品目|単価|数量|金額\nペン|1200|10\nノート|2500|4\nファイル|900|20\n合計\n\n作成日\n備考
+Learn just Ctrl + D, Alt + = and Ctrl + ; and you will type much faster. || Ctrl + D、Alt + Shift + =、Ctrl + ;。この3つを覚えるだけで、入力がとても速くなります。
+Select D2 to D4 and press [Ctrl + D]. || D2 から D4 までを選択して [Ctrl + D] を押してください。
+This copies the top cell down. Dragging the fill handle gives the same result. || いちばん上のセルを下にコピーするキーです。フィル ハンドルをドラッグしても結果は同じです。
+Click D5, press [Alt + =], then press Enter. || D5 をクリックして [Alt + Shift + =] を押し、Enter を押してください。
+This key writes SUM for you in one go. || SUM を一度に入れるキーです。
+Click B7, press [Ctrl + ;], then press Enter. || B7 をクリックして [Ctrl + ;] を押し、Enter を押してください。
+This enters today's date. || 今日の日付が入ります。半角入力の状態で押してください。
+It is a fixed date. It will still be the same tomorrow. || 明日開いても変わらない、固定された日付です。
+B8 := Urgent\nPlease check || B8 := 至急\n要確認
+In B8, type [Urgent], press [Alt + Enter], type [Please check] and press Enter. || B8 に [至急] と入力して [Alt + Enter]、続けて [要確認] と入力して Enter を押してください。
+This key starts a new line inside the same cell. || 1つのセルの中で改行するキーです。
+Urgent\r?\n\s*Please || 至急\r?\n\s*要確認
+@서식 단축키
+Format with shortcuts || 書式のショートカット
+Branch|Sales|Target|Rate\nNorth|12500000|12000000|1.04\nSouth|9800000|11000000|0.89\nEast|7450000|7000000|1.06 || 支店|売上|目標|達成率\n新宿|12500000|12000000|1.04\n渋谷|9800000|11000000|0.89\n横浜|7450000|7000000|1.06
+1 for commas, 5 for %, 7 for a border. Hold Ctrl + Shift with each of them. || 1 はカンマ、5 は %、6 は外枠。どれも Ctrl + Shift と一緒に押します。
+Select A1 to D1 and press [Ctrl + B]. || A1 から D1 までを選択して [Ctrl + B] を押してください。
+Select B2 to C4 and press [Ctrl + Shift + 1]. || B2 から C4 までを選択して [Ctrl + Shift + 1] を押してください。
+This adds thousands separators. || 桁区切りのカンマが付きます。
+Select D2 to D4 and press [Ctrl + Shift + 5]. || D2 から D4 までを選択して [Ctrl + Shift + 5] を押してください。
+1.04 now shows as 104%. The real value has not changed. || 1.04 が 104% と表示されます。実際の値はそのままです。
+Percent Style( % ) || パーセント スタイル( % )
+Select A1 to D4 and press [Ctrl + Shift + 7]. || A1 から D4 までを選択して [Ctrl + Shift + 6] を押してください。
+Outside Borders || 外枠
+@바꾸기와 옮기기
+Replace and move || 置換と移動
+Team|Name|Note\nSales 1|Emma Clark|Move me\nSales 1|Liam Reed\nOffice|Mia Stone\nSales 1|Noah Wood || 部署|名前|メモ\n営業1課|佐藤 花|移す内容\n営業1課|鈴木 健\n総務部|高橋 恵\n営業1課|田中 実
+Do not fix cells one by one. Use Replace. || たくさんのセルを1つずつ直さず、置換を使いましょう。
+A2 := Field Sales ; A3 := Field Sales ; A5 := Field Sales || A2 := 国内営業課 ; A3 := 国内営業課 ; A5 := 国内営業課
+Press [Ctrl + H] and change every "Sales 1" to [Field Sales]. || [Ctrl + H] で "営業1課" をすべて [国内営業課] に変えてください。
+Enter what to find and what to replace it with, then click [Replace All]. || 検索する文字列と置換後の文字列を入れて、[すべて置換] を押します。
+Three cells changed at once. || 3つのセルが一度に変わりました。
+Find & Select || 検索と選択
+Office || 総務部
+clear C2 ; C5 := Move me || clear C2 ; C5 := 移す内容
+Click C2 and press [Ctrl + X], then click C5 and press [Ctrl + V]. || C2 をクリックして [Ctrl + X]、C5 をクリックして [Ctrl + V] を押してください。
+This cuts and moves it. Ctrl + C copies and keeps the original. || 切り取って移すキーです。Ctrl + C は元を残してコピーします。
+Move me || 移す内容
+Click inside the table and press [Ctrl + Shift + L] to turn on the filter. || 表の中をクリックして [Ctrl + Shift + L] でフィルターをオンにしてください。
+or Data || または データ
+Filter || フィルター
+Press the same keys again to turn the filter off. || 同じキーをもう一度押して、フィルターをオフにしてください。
+@함수
+Functions || 関数
+Max, min and rounding || 最大・最小・四捨五入
+Subject|Score||Item|Value\nEnglish|88||Highest\nMath|73||Lowest\nScience|95||Subjects\nHistory|81||Average\nArt|79||Rounded || 科目|点数||項目|値\n国語|88||最高点\n英語|73||最低点\n数学|95||科目数\n理科|81||平均\n社会|79||四捨五入
+Only the names differ. You use every function the same way. || 関数は名前が違うだけで、使い方は同じです。
+COUNT counts cells with numbers. COUNTA counts cells that are not empty. || COUNT は数字の入ったセル、COUNTA は空白でないセルを数えます。
+The last number is how many decimals to keep. 1 gives 83.2 and 0 gives 83. || 後ろの数字は残す小数の桁数です。1 なら 83.2、0 なら 83 です。
+@셀 고정
+Lock a cell with $ || セルの固定 $
+Discount|10%\n\nItem|Price|Saving\nShirt|30000\nPants|45000\nSocks|5000\nHat|20000 || 割引率|10%\n\n品目|定価|割引額\nコート|30000\nスーツ|45000\nシャツ|5000\nかばん|20000
+Use $ when every row must look at the same cell. || どの行も同じセルを見る必要があるときは $ で固定します。
+In [C4], type [=B4*B1]. Before pressing Enter, press [F4] to make it [=B4*$B$1], then press Enter. || [C4] に [=B4*B1] と入力し、Enter の前に [F4] を押して [=B4*$B$1] にしてから Enter を押してください。
+$ means locked. On a laptop it may be Fn + F4. You can also type $ yourself. || $ は固定の印です。ノートパソコンでは Fn + F4 のことがあります。$ を直接打ってもかまいません。
+B1 has no $. Double-click C4 and change it to =B4*$B$1. || B1 に $ が付いていません。C4 をダブルクリックして =B4*$B$1 に直してください。
+Use the fill handle to fill C4 down to [C7]. || C4 をフィル ハンドルで [C7] までコピーしてください。
+The price changes on each row, but the discount stays locked on B1. || 定価は行ごとに変わり、割引率は B1 に固定されます。
+Change [B1] to [20%]. || [B1] を [20%] に変えてみましょう。
+You changed one cell and every saving was recalculated. || 1つのセルを変えただけで、割引額がすべて計算し直されました。
+@IF 조건
+The IF function || IF の条件
+Name|Score|Result\nAnna|82\nBen|55\nCara|60\nDan|91\nEve|47 || 名前|点数|結果\n青木|82\n石田|55\n上野|60\n江口|91\n大西|47
+>= means at least, > means more than, and <> means not equal. || 以上は >=、より大きいは >、等しくないは <> です。
+The order is IF(test, if true, if false). Put text in double quotes. || IF(条件, 合うとき, 合わないとき) の順です。文字は " で囲みます。
+Pass || 合格
+Fill C2 down to [C6]. || C2 を [C6] までコピーしてください。
+Cara has exactly 60 and still passes, because >= means "at least". || ちょうど60点の上野さんも合格です。>= が "以上" だからです。
+Fail || 不合格
+Change Ben's score in [B3] to [70]. || 石田さんの点数 [B3] を [70] に変えてみましょう。
+The result changed to Pass by itself. || 結果が自動で合格に変わりました。
+@조건 여러 개
+Several conditions || 複数の条件
+Name|Written|Practical|Grade|Course\nAnna|92|85\nBen|84|78\nCara|71|90\nDan|88|80 || 名前|筆記|実技|評価|修了\n青木|92|85\n石田|84|78\n上野|71|90\n江口|88|80
+For several levels, put IF inside IF. For several conditions, use AND or OR. || 段階が複数なら IF の中に IF、条件が複数なら AND や OR です。
+90 or more is A. If not, it checks for 80 or more. This is an IF inside an IF. || 90以上なら A、そうでなければ 80以上かどうかを見ます。IF の中に IF を入れた形です。
+Fill D2 down to D5. || D2 を D5 までコピーしてください。
+AND is true when everything is true. OR is true when at least one is. || AND はすべて合うとき、OR は1つでも合うときです。
+Complete || 修了
+Fill E2 down to E5. || E2 を E5 までコピーしてください。
+Ben's practical score and Cara's written score are below 80, so both must retake. || 石田さんは実技が、上野さんは筆記が80点に届かないので補習です。
+Retake || 補習
+@조건별 집계
+Count and add by condition || 条件ごとの集計
+Region|Sales||Item|Value\nNorth|420||North count\nSouth|610||North sales\nNorth|380||500 or more\nEast|290||North average\nSouth|530\nNorth|700 || 地域|売上||項目|値\n東京|420||東京の件数\n大阪|610||東京の売上\n東京|380||500以上\n福岡|290||東京の平均\n大阪|530\n東京|700
+COUNTIF counts, SUMIF adds and AVERAGEIF averages. || 件数は COUNTIF、合計は SUMIF、平均は AVERAGEIF です。
+COUNTIF(range, condition) counts the cells that match. || COUNTIF(範囲, 条件) は条件に合うセルを数えます。
+The order is the range to check, the condition, then the range to add. || 条件を見る範囲、条件、足す範囲の順です。
+420 + 380 + 700 = 1500. || 420 + 380 + 700 = 1500 です。
+1500 divided by 3 is 500. || 1500 を3件で割った 500 です。
+Code|Item|Price||Find code|Price\nP01|Pen|1200||P03\nP02|Notepad|2500\nP03|Folder|900\nP04|Tape|1800\nP05|Scissors|3200 || コード|品名|価格||探すコード|価格\nP01|ペン|1200||P03\nP02|ノート|2500\nP03|ファイル|900\nP04|テープ|1800\nP05|はさみ|3200
+@VLOOKUP은
+VLOOKUP searches only in the first column of the table. || VLOOKUP は表のいちばん左の列だけを探します。
+The order is what to find, the table, which column to return, and FALSE for an exact match. || 探す値、表の範囲、取り出す列の番号、完全一致(FALSE) の順です。
+Check that the column number is 3 and that the last part is FALSE. || 列の番号が 3 か、最後に FALSE を入れたか確認してください。
+Change [E2] to [P05]. || [E2] を [P05] に変えてみましょう。
+The price changed, too. || 価格も一緒に変わりました。
+Try [P09], which is not in the table. || 表にない [P09] を入れてみましょう。
+#N/A means the value is not in the table. || #N/A は、探す値が表にないという意味です。
+Change F2 to [=IFERROR(VLOOKUP(E2,A2:C6,3,FALSE),"None")]. || F2 を [=IFERROR(VLOOKUP(E2,A2:C6,3,FALSE),"なし")] に直してください。
+None || なし
+@글자 함수
+Text functions || 文字の関数
+ID|Name|Title|Dept|Joined|Display name\nHR-2021-015|Emma|Clark\nIT-2019-003|Liam|Reed\nPR-2024-021|Mia|Stone || 社員番号|名前|役職|部署コード|入社年|表示名\nHR-2021-015|佐藤 花|主任\nIT-2019-003|鈴木 健|課長\nPR-2024-021|高橋 恵|社員
+Use LEFT, MID and RIGHT to cut text, and & to join it. || 切り出すときは LEFT、MID、RIGHT。つなぐときは & です。
+This takes 2 letters from the left. RIGHT takes them from the right. || 左から2文字を取り出します。右からは RIGHT です。
+This takes 4 letters starting from the 4th. || 4文字目から4文字を取り出します。
+& joins text together. The " " in the middle is one space. || & は文字をつなぎます。間の " " は空白1つです。
+Emma Clark || 佐藤 花 主任
+Select D2 to F2 and fill down to row 4 in one go. || D2 から F2 までを選択して、4行目まで一度にコピーしてください。
+Mia Stone || 高橋 恵 社員
+Liam Reed || 鈴木 健 課長
+@날짜 함수
+Date functions || 日付の関数
+Today\n\nEvent|Start|End|Days|Start month|3 months later\nTraining|2026-03-02|2026-03-20\nInspection|2026-05-11|2026-05-15 || 今日\n\n予定|開始日|終了日|期間(日)|開始月|3か月後\n研修|2026-03-02|2026-03-20\n点検|2026-05-11|2026-05-15
+Dates are numbers, so you can add and subtract them. || 日付は数字なので、足したり引いたりできます。
+It changes to the current date whenever you open the file. Leave the brackets empty. || 開くたびにその日の日付に変わります。かっこの中は空のままにします。
+Subtracting dates gives the number of days. Add 1 to count the first day as well. || 日付どうしを引くと日数が出ます。開始日も1日と数えるには 1 を足します。
+March 2 to March 20 is 19 days. If you see a date instead, change the number format to [General]. || 3月2日から20日までは19日です。日付の形で表示されたら、表示形式を [標準] に変えてください。
+Use YEAR for the year and DAY for the day. || 年は YEAR、日は DAY です。
+Seeing only a number is normal. Excel stores dates as numbers. Change the number format on the Home tab to Short Date to see the date. || 数字だけ見えても正常です。Excel は日付を数字で保存します。ホームの表示形式を短い日付形式に変えると日付で見えます。
+@데이터 활용
+Work with data || データの活用
+Sort and filter || 並べ替えとフィルター
+Region|Person|Sales\nNorth|Emma|420\nSouth|Liam|610\nNorth|Mia|380\nEast|Noah|290\nSouth|Ava|530\nNorth|Leo|700 || 地域|担当|売上\n東京|佐藤|420\n大阪|鈴木|610\n東京|高橋|380\n福岡|田中|290\n大阪|伊藤|530\n東京|渡辺|700
+Sorting changes the order. Filtering shows only the rows you need. || 並べ替えは順番を変え、フィルターは必要な行だけを表示します。
+Click one number in the Sales column, for example [C3]. || 売上の列の数字を1つ、たとえば [C3] をクリックしてください。
+Click only one cell, so that whole rows are sorted together. || 1つだけクリックすると、行全体が一緒に並べ替わります。
+Sort from the largest sales to the smallest. || 売上の大きい順(降順)に並べ替えてください。
+The region and person moved along, too. || 地域と担当も一緒に動きました。
+Sort Largest to Smallest || 降順
+Leo || 渡辺
+Turn on the filter. || フィルターをオンにしてください。
+▼ buttons appear in the heading row. || 見出しの行に ▼ のボタンが出ます。
+show A2:A7 North || show A2:A7 東京
+@지역의 ▼
+Click ▼ next to Region and keep only [North]. || 地域の ▼ を押して [東京] だけを残してください。
+Clear (Select All), check only North, then click [OK]. || (すべて選択) を外し、東京だけにチェックして [OK] を押してください。
+The other rows are hidden, not deleted. || 消えたのではなく、隠れている状態です。
+North || 東京
+Click Filter again to show everything. || フィルターをもう一度押して、全部表示してください。
+Lists and highlights || リストと強調
+Task|Person|Status\nPlan|Emma\nDesign|Liam\nBuild|Mia\nTest|Noah\nPresent|Ava || 業務|担当|状態\n企画書|佐藤\nデザイン|鈴木\n開発|高橋\nテスト|田中\n発表|伊藤
+A list prevents typing mistakes. Conditional formatting makes important cells stand out. || リストは入力ミスを防ぎ、条件付き書式は大事なセルを目立たせます。
+dv C2:C6 Waiting,Active,Done || dv C2:C6 待機,進行中,完了
+Select C2 to C6 and create a list to choose from. || C2 から C6 までを選択して、選べるリストを作ってください。
+In the Source box, type the items below separated by commas, then click [OK]. || 元の値の欄に、下のようにカンマで区切って入れ、[OK] を押してください。
+Waiting,Active,Done || 待機,進行中,完了
+Source box || 元の値の欄
+Now a ▼ appears when you click the cell. || これでセルをクリックすると ▼ が出ます。
+Data Validation || データの入力規則
+Allow: List || 入力値の種類: リスト
+C2 := Done ; C3 := Active ; C4 := Done ; C5 := Waiting ; C6 := Waiting || C2 := 完了 ; C3 := 進行中 ; C4 := 完了 ; C5 := 待機 ; C6 := 待機
+Use ▼ to choose a status for C2 to C6. Choose "Done" at least once. || C2 から C6 まで ▼ を押して状態を選んでください。"完了" を1つ以上入れます。
+There are fewer mistakes than when you type. || 直接打つより間違いがありません。
+Waiting || 待機
+Active || 進行中
+Done || 完了
+@cond C2
+cond C2:C6 Done || cond C2:C6 完了
+Select C2 to C6 and give the "Done" cells a color. || C2 から C6 までを選択して、"完了" のセルに色が付くようにしてください。
+Condition box || 条件の欄
+Change a status and the color changes, too. || 状態を変えると、色も自動で変わります。
+Conditional Formatting || 条件付き書式
+Highlight Cells Rules || セルの強調表示ルール
+Text that Contains || 文字列
+Freeze the top row so the headings stay when you scroll. || 先頭の行を固定して、スクロールしても見出しが見えるようにしてください。
+Freeze Panes || ウィンドウ枠の固定
+Freeze Top Row || 先頭行の固定
+@차트
+Chart || グラフ
+Month|Sales\nJan|320\nFeb|280\nMar|410\nApr|390\nMay|520 || 月|売上\n1月|320\n2月|280\n3月|410\n4月|390\n5月|520
+Select the data, go to Insert, choose a chart. || データを選択、挿入、グラフの種類の順です。
+Select [A1] to [B6]. || [A1] から [B6] までを選択してください。
+Include the heading row so the chart gets its names. || 見出しの行まで含めると、グラフに名前が付きます。
+Insert a column chart. || 縦棒グラフを入れてください。
+Insert Column or Bar Chart || 縦棒/横棒グラフの挿入
+Clustered Column || 集合縦棒
+Change [B3] to [600] and watch the February column. || [B3] を [600] に変えて、2月の棒を見ていてください。
+When you edit the table, the chart changes, too. || 表を直すと、グラフも一緒に変わります。
+@종합 실습
+All together || 総合練習
+Product|Price|Qty|Amount|Type\nKeyboard|45000|12\nMouse|18000|30\nMonitor|210000|4\nStand|25000|9\nTotal || 商品|単価|数量|金額|判定\nキーボード|45000|12\nマウス|18000|30\nモニター|210000|4\nスタンド|25000|9\n合計
+You finished a whole table without help. || 手助けなしで表を1つ完成させました。
+Work out the amounts in D2 to D5 as price × quantity. || 金額 D2 から D5 を、単価 × 数量で求めてください。
+Work out the total amount in D6. || D6 に金額の合計を求めてください。
+Fill E2 to E5 so they show "Key" if the amount is 500000 or more, and "Normal" if not. || 金額が 500000 以上なら "主力"、そうでなければ "一般" と出るように E2 から E5 を埋めてください。
+Key || 主力
+Normal || 一般
+Add thousands separators to D2 to D6. || D2 から D6 に桁区切りのカンマを付けてください。
+Macros || マクロ
+Record Macro || マクロの記録
+Branch|Sales|Target\nNorth|1250|1200\nSouth|980|1100\n\nProduct|Qty|Price\nPen|120|900\nNotepad|45|2500 || 支店|売上|目標\n新宿|1250|1200\n渋谷|980|1100\n\n商品|数量|単価\nペン|120|900\nノート|45|2500
+Select the cells before you record, and the macro will work on other cells, too. || 先にセルを選択してから記録すると、別のセルにも使えるマクロになります。
+@[A1]부터 [C1]까지 선택하세요
+Select [A1] to [C1]. || [A1] から [C1] までを選択してください。
+A macro records the steps you repeat and plays them back with one shortcut. It is important to select the cells before you start recording. || 何度も繰り返す操作を録画しておき、ショートカット1つで実行するのがマクロです。記録の前に、先に選択しておくことが大切です。
+Start recording a macro. Name it [HeadingStyle], press [Shift + Q] in the shortcut key box, and click [OK]. || マクロの記録を始めてください。名前は [見出しの飾り]、ショートカット キーの欄で [Shift + Q] を押して [OK] です。
+HeadingStyle || 見出しの飾り
+Macro name box || マクロ名の欄
+Names cannot contain spaces. The shortcut will be Ctrl + Shift + Q. When you have started, click the button below. || 名前に空白は使えません。ショートカット キーは Ctrl + Shift + Q になります。始めたら下のボタンを押してください。
+With the same cells selected, press [Ctrl + B]. || 選択したまま [Ctrl + B] を押してください。
+Everything you press from now on is recorded. Do not click other cells. || ここから押したものはすべて記録されます。別のセルはクリックしないでください。
+Now add a fill color. || 続けて塗りつぶしの色を付けてください。
+Stop recording. || 記録を止めてください。
+Stop Recording || 記録終了
+You can also click the square (■) at the bottom left. When it has stopped, click the button below. || 左下のステータス バーの四角(■) を押してもかまいません。止めたら下のボタンを押してください。
+Select [A5] to [C5] and press [Ctrl + Shift + Q]. || [A5] から [C5] までを選択して [Ctrl + Shift + Q] を押してください。
+If it does not work, go to View, Macros, View Macros, choose HeadingStyle and click [Run]. || うまくいかないときは、表示、マクロ、マクロの表示で 見出しの飾り を選び、[実行] を押してください。
+Two jobs done in one go. You cannot undo a macro with Ctrl + Z, so save important files first. || 2回分の作業が一度でできました。マクロの実行後は Ctrl + Z で戻せないので、大事なファイルは先に保存しましょう。
+@매크로 고치기
+Write a macro and add a button || マクロを書いてボタンを付ける
+Item|Amount\nRent|500\nFood|320\nTransport|90\nPhone|60\nOther|40\nTotal\nAverage || 項目|金額\n家賃|500\n食費|320\n交通費|90\n通信費|60\nその他|40\n合計\n平均
+To keep a macro, save the file as an [Excel Macro-Enabled Workbook (.xlsm)]. Never turn on macros in files from people you do not know. || マクロの入ったファイルは [Excel マクロ有効ブック (.xlsm)] で保存しないと残りません。出どころの分からないファイルのマクロは有効にしないでください。
+Press [Alt + F11] to open the editor and insert a new module. || [Alt + F11] を押して編集画面を開き、新しい標準モジュールを入れてください。
+Module || 標準モジュール
+When a white window opens, you are ready. On a laptop it may be Alt + Fn + F11. Then click the button below. || 白い入力画面が開けば準備完了です。ノートパソコンでは Alt + Fn + F11 のことがあります。開いたら下のボタンを押してください。
+Type these four lines exactly in the white window. || 白い画面に、下の4行をそのまま入力してください。
+Sub AddTotals()\nRange("B7").Formula = "=SUM(B2:B6)"\nRange("B8").Formula = "=AVERAGE(B2:B6)"\nEnd Sub || Sub 合計を入れる()\nRange("B7").Formula = "=SUM(B2:B6)"\nRange("B8").Formula = "=AVERAGE(B2:B6)"\nEnd Sub
+Module window || モジュールの画面
+It starts with Sub name() and ends with End Sub. End Sub may appear by itself. When you have typed it, click the button below. || Sub 名前() で始まり、End Sub で終わります。End Sub は自動で出ることもあります。打ち終わったら下のボタンを押してください。
+@코드 안을
+Click inside the code and press [F5] to run it. || コードの中をクリックして、[F5] で実行してください。
+Then press Alt + F11 to return to Excel. B7 and B8 are filled in. If it will not run, check the macro settings in File, Options, Trust Center. || そのあと Alt + F11 で Excel に戻ると、B7 と B8 が埋まっています。実行できないときは、ファイル、オプション、トラスト センターのマクロの設定を確認してください。
+Formulas you did not type are now in place. || 手で打っていない数式が入りました。
+Select [B7] and [B8] and press Delete to clear them. || [B7] と [B8] を選択して Delete で消してください。
+You will fill them again with a button. || ボタンでもう一度実行してみるためです。
+Draw a shape, right-click it, choose [Assign Macro] and pick AddTotals. || 図形を1つかいて右クリックし、[マクロの登録] で 合計を入れる を選んでください。
+Shapes || 図形
+Right-click || 右クリック
+Assign Macro || マクロの登録
+The shape works as a button now. || 図形が実行ボタンになります。
+Click an empty cell once, then click your shape. || 空いたセルを1回クリックしてから、作った図形をクリックしてください。
+One button filled in both the total and the average. || ボタン1つで合計と平均が入りました。

@@ -1,0 +1,69 @@
+@<customUI
+<customUI xmlns="http://schemas.microsoft.com/office/2006/01/customui"><ribbon><tabs><tab id="ocTab" label="Coach"><group id="ocGroup" label="{0}">\n<button id="ocUse" size="large" label="Learn the basics" imageMso="HappyFace" onAction="OnUse" screentip="Learn the basics" supertip="Info Agent or Security Agent guides you one step at a time."/>\n<button id="ocForm" size="large" label="Make documents" imageMso="FileNew" onAction="OnForm" screentip="Make documents" supertip="Follow along to make documents people really use. You can open a finished sample, too."/>\n<button id="ocHide" size="large" label="Close guide" imageMso="WindowClose" onAction="OnHide"/>\n</group></tab></tabs></ribbon></customUI> || <customUI xmlns="http://schemas.microsoft.com/office/2006/01/customui"><ribbon><tabs><tab id="ocTab" label="練習ガイド"><group id="ocGroup" label="{0}">\n<button id="ocUse" size="large" label="使い方を学ぶ" imageMso="HappyFace" onAction="OnUse" screentip="使い方を学ぶ" supertip="情報員か保安員が、横で1つずつ案内します。"/>\n<button id="ocForm" size="large" label="書類を作る" imageMso="FileNew" onAction="OnForm" screentip="書類を作る" supertip="実際に使う書類を、手順どおりに作ってみます。完成見本も開けます。"/>\n<button id="ocHide" size="large" label="案内を閉じる" imageMso="WindowClose" onAction="OnHide"/>\n</group></tab></tabs></ribbon></customUI>
+The guide window could not be opened.\n{0}\n\nOpen a new document and click again. || 案内画面を開けませんでした。\n{0}\n\n新しい文書を開いてから、もう一度押してください。
+Excel || Excel
+$1 to $2 || $1 から $2
+@여기를 끌어서
+Select these cells by dragging || ここをドラッグして選択
+Drag from [{0}] to [{1}] to select. || [{0}] から [{1}] までドラッグして選択してください。
+Type here again, then press Enter || ここに入力し直して Enter
+Type the formula in {0} again, then press Enter. || {0} に数式を入力し直して Enter を押してください。
+Click here || ここを押してください
+The formula in [{0}] needs fixing. Click this cell. || [{0}] の数式を直す必要があります。このセルを押してください。
+@오른쪽 아래 네모를
+Drag the small square down to {0} || 右下の四角を {0} までドラッグしてコピー
+Drag the small square at the bottom right of {0} to {1}. || {0} の右下の小さな四角を {1} までドラッグしてください。
+Type here, then press Enter || ここに入力して Enter
+Type in {0}, then press Enter. || {0} に入力して Enter を押してください。
+Click [{0}]. || [{0}] のセルを押してください。
+@여기에 [Ctrl
+Press [Ctrl + ;] here, then Enter || ここで [Ctrl + ;] を押して Enter
+Press [Ctrl + ;], then Enter. || [Ctrl + ;] を押して Enter を押してください。
+Drag to select [{0}]. || [{0}] までドラッグして選択してください。
+Increase Decimal || 小数点以下の表示桁数を増やす
+@백분율
+Percent || パーセント
+Increase Decimal or Decrease Decimal || 小数点以下の表示桁数を増やす または 減らす
+Decrease Decimal || 小数点以下の表示桁数を減らす
+@연습 {0}
+Practice {0} || 練習 {0}
+The practice sheet is gone. Click [Start over] to begin again. || 練習用のシートがありません。[最初から] を押してやり直してください。
+On the sheet tabs at the bottom, click [{0}] to go back to your practice sheet. || 下のシート見出しで [{0}] を押してください。練習用のシートに戻ります。
+#ERROR || #エラー
+Word || Word
+@여기서부터
+Drag across {0} cells from here || ここから {0} セルをドラッグして選択
+Click this cell || このセルを押してください
+Drag across the heading cells from here || ここから見出しのセルをドラッグして選択
+Click the highlighted cell. || 印の付いたセルを押してください。
+Starting at the highlighted cell, drag right across {0} cells. || 印の付いたセルから右へ {0} セルをドラッグして選択してください。
+Starting at the highlighted cell, drag across the heading cells. || 印の付いたセルから見出しのセルをドラッグして選択してください。
+@칸
+cell || セル
+Triple-click this line to select it || この行を3回続けて押して選択
+Click this line || この行を押してください
+Triple-click the highlighted line to select it. || 印の付いた行を3回続けて押して選択してください。
+Click the highlighted line. || 印の付いた行を押してください。
+@표시된
+highlighted || 印の付いた
+described || 案内に書かれた
+PowerPoint || PowerPoint
+^Slide (\d+):  || ^(\d+)枚目のスライドの
+On the first slide || 最初のスライド
+Click slide {0} in the list on the left. || 左の一覧で {0} 枚目のスライドを押してください。
+Click the highlighted spot. || 印の付いた場所を押してください。
+@제목
+Title || タイトル
+subtitle || サブタイトル
+Triple-click here to select the text || 3回続けて押して文字を選択
+Triple-click the highlighted text to select it. || 印の付いた文字を3回続けて押して選択してください。
+together || 一緒に
+@맞추
+align || 揃え
+Hold Shift and click this shape, too || Shift を押したまま、この図形も押してください
+Hold Shift and click the highlighted shape, too. || Shift を押したまま、印の付いた図形も押してください。
+Click the shape || 図形を押してください
+Click the highlighted shape. || 印の付いた図形を押してください。
+@여기에 입력하세요
+Type here || ここに入力してください
+Type in the highlighted spot. || 印の付いた場所に入力してください。

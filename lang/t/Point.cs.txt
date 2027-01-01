@@ -1,0 +1,13 @@
+@테이블 레이아웃
+Table Tools Layout || 表ツール レイアウト
+Insert Rows Below || 下に行を挿入
+Insert Row Below || 下に挿入
+@수식...
+Formula... || 計算式...
+Formula… || 計算式…
+AutoSum || オート SUM
+Sort Smallest to Largest (number) || 降順 (数値)
+Sort Z to A || 降順で並べ替え
+Insert Bar or Column Chart || 縦棒または横棒グラフの挿入
+Font Size: || フォント サイズ:
+Size || サイズ

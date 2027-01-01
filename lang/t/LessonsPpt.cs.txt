@@ -1,0 +1,81 @@
+@다른 슬라이드에
+That is on a different slide. Click slide {0} in the list on the left. || 別のスライドに入力しました。左の一覧で {0} 枚目のスライドを押してください。
+On the first slide, type in the title and subtitle boxes. || 最初のスライドのタイトルとサブタイトルの枠に入力してください。
+Title and subtitle boxes || タイトルとサブタイトルの枠
+Click a box and start typing. When you finish, click an empty area. || 枠をクリックして、そのまま入力します。終わったら何もないところをクリックしてください。
+Add slide {0}. || {0}枚目のスライドを追加してください。
+New Slide || 新しいスライド
+You can also press [Ctrl + M]. Change the layout under Home, Layout. || [Ctrl + M] を押してもかまいません。形はホーム、レイアウトで変えられます。
+Slide {0}: type the title. || {0}枚目のスライドのタイトルを入力してください。
+Title box || タイトルの枠
+@내용 칸에
+Type these in the content box, one per line. || 内容の枠に1行ずつ入力してください。
+Content box || 内容の枠
+Press Enter and the next bullet appears by itself. || Enter を押すと、行頭の記号が自動で続きます。
+Select the text "{0}" and set its size to [{1}]. || "{0}" の文字を選択して、大きさを [{1}] に変えてください。
+Click the border of the text box to change all the text in it at once. || テキストの枠線をクリックすると、中の文字をまとめて変えられます。
+Select the text "{0}" and press [Ctrl + B] to make it bold. || "{0}" の文字を [Ctrl + B] で太字にしてください。
+Insert a table with [{0}] rows and [{1}] columns. || [{0}] 行 [{1}] 列の表を入れてください。
+You can also click the table icon in the middle of the content box. || 内容の枠の中央にある表の絵をクリックしてもかまいません。
+The table is on a different slide. Put it on slide {0}. || 表が別のスライドに入りました。{0} 枚目のスライドに入れてください。
+@하나를 그린
+Draw one, keep it selected and press [Ctrl + D] to make an exact copy. || 1つかいたあと、選択したまま [Ctrl + D] を押すと、同じ図形が複製されます。
+Inside the shape || 図形の中
+Click the shape and start typing to put text in it. || 図形をクリックしてそのまま入力すると、中に文字が入ります。
+Align || 配置
+Align Top || 上揃え
+Hold Shift and click each shape, or drag around all of them. If they already line up, this step passes by itself. || Shift を押したまま順にクリックするか、全体を囲むようにドラッグすると一緒に選択できます。もう揃っていれば、そのまま次に進みます。
+Shape Fill || 図形の塗りつぶし
+Use a strong color on just one shape and eyes go there first. || 目立たせたい1つだけを濃い色にすると、そこに目が行きます。
+@선
+Line || 線
+Elbow Connector || コネクタ: カギ線
+Drag from a dot on the edge of one shape to a dot on another. The line then follows when you move a shape. || 図形の縁の点から別の図形の点までドラッグすると、図形を動かしても線が付いてきます。
+Insert a {0} chart. || {0} のグラフを入れてください。
+The chart type or the slide is different. Put a {1} chart on slide {0}. || グラフの種類かスライドが違います。{0} 枚目のスライドに {1} のグラフを入れてください。
+Choose a theme you like. || 好きなテーマを1つ選んでください。
+Themes || テーマ
+Colors and fonts change on every slide at once. For work, a white background is a safe choice. || 色とフォントがすべてのスライドに一度に適用されます。仕事用なら白い背景が無難です。
+Add slide numbers. || スライド番号を入れてください。
+Slide Number || スライド番号の挿入
+@슬라이드 번호 체크
+Check Slide number || スライド番号にチェック
+Apply to All || すべてに適用
+Add the same transition to every slide. || すべてのスライドに同じ画面切り替えを付けてください。
+Fade || フェード
+Using just one effect looks best. || 効果は1つに揃えると見やすくなります。
+In [Notes] at the bottom, write what you will say. || 下の [ノート] に、話す内容を書いてください。
+Notes || ノート
+Only the presenter sees them. The audience does not. || 発表する人にだけ見え、聞く人の画面には出ません。
+Press [F5] to start the show, click through it, then press [Esc] to leave. || [F5] で発表の画面を開き、めくってみてから [Esc] で戻ってください。
+@처음부터
+From Beginning || 最初から
+On a laptop it may be Fn + F5. When you have tried it, click the button below. || ノートパソコンでは Fn + F5 のことがあります。試したら下のボタンを押してください。
+Slides and text || スライドと文字
+Click to type, select to format. It works the same for all text. || クリックして入力、選択して飾る。どの文字も同じやり方です。
+Title and Content || タイトルとコンテンツ
+Our Corner Cafe || 町のカフェ
+Make one shape well, copy it, then align. That is the basis of a clean diagram. || 1つをきちんと作り、複製して、揃える。すっきりした図の基本です。
+Insert one rectangle. || 正方形/長方形の図形を1つ入れてください。
+Rectangle || 正方形/長方形
+Drag diagonally where you want it. || 置きたい場所で斜めにドラッグするとかけます。
+With the shape selected, type [Step 1]. || 図形を選択したまま [ステップ1] と入力してください。
+Step 1 || ステップ1
+@도형의 채우기
+Change the shape to a different fill color. || 図形の塗りつぶしを別の色に変えてください。
+Select the shape and press [Ctrl + D] to copy it. || 図形を選択して [Ctrl + D] で複製してください。
+A copy has exactly the same size and color, so you do not need to draw it again. || かき直さずに複製すれば、大きさも色もまったく同じになります。
+Hold Shift and click both shapes to select them together, then use Align Top. || Shift を押したまま2つの図形をクリックして一緒に選択し、上揃えにしてください。
+If the shapes overlap, move one to the side first. || 2つが重なっているときは、先に横に離してください。
+They are now at exactly the same height. || 高さがぴったり同じになりました。
+A table does not have to be perfect from the start. You can add rows and columns at any time. || 表は最初から完璧でなくて大丈夫です。行と列はいつでも増やせます。
+Fill in the first row of the table. || 表の1行目を埋めてください。
+Menu|Price|Notes || メニュー|価格|備考
+Add one more row to the table. || 表に行をもう1つ追加してください。
+Pressing Tab in the last cell also adds a row. || 表の最後のセルで Tab を押しても行が増えます。
+@순서 정리
+Order and present || 順番の整理と発表
+Copy, drag to move, delete. You can arrange everything from the list on the left. || 複製、ドラッグで移動、削除。順番は左の一覧ですべて整理できます。
+Click a slide in the list on the left and press [Ctrl + D] to copy it. || 左の一覧でスライドを1枚クリックし、[Ctrl + D] で複製してください。
+Drag a slide in the list on the left to change the order. || 左の一覧でスライドを1枚ドラッグして、順番を変えてください。
+Click a slide you do not need and press Delete. || いらないスライドを1枚クリックして、Delete で消してください。

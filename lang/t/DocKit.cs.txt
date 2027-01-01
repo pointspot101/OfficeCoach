@@ -1,0 +1,242 @@
+@표 아래 빈 줄을
+Click the empty line below the table and type. [Ctrl + End] takes you to the end of the document. || 表の下の空いた行をクリックして入力してください。[Ctrl + End] で文書の最後に移動できます。
+Triple-click the line to select the whole paragraph. || 行を3回続けてクリックすると、段落全体を選択できます。
+Keep typing below the table. || 表の下に続けて入力してください。
+@아래 글을
+Type the text below exactly as shown, then press Enter. || 下の文をそのまま入力して Enter を押してください。
+Below the table || 表の下
+The text is different from the example. Spacing does not have to match. || 文字が見本と違います。空白は違っていてもかまいません。
+{0}zz || {0}ゞ
+The line {0} has different letters. Compare it with the example one letter at a time. || {0} の行に違う文字があります。見本と1文字ずつ見比べてください。
+@으로
+ || 
+ || 
+@{0} 줄을 선택하고
+Select the line {0} and set the font size to [{1}]. || {0} の行を選択して、文字の大きさを [{1}] に変えてください。
+Home || ホーム
+Font Size || フォント サイズ
+Text size || 文字の大きさ
+@을
+ || 
+ || 
+Select {0} and press [Ctrl + B] to make it bold. || {0} を選択して、[Ctrl + B] で太字にしてください。
+Bold || 太字
+You can do one line at a time. || 1行ずつ順番に選択してもかまいません。
+Select {0} and press [Ctrl + U] to underline it. || {0} を選択して、[Ctrl + U] で下線を引いてください。
+Underline || 下線
+@가운데로 맞추세요
+center it || 中央に揃えてください
+Center || 中央揃え
+align it to the right || 右に揃えてください
+Align Right || 右揃え
+@{0} 줄에 커서를
+Put the cursor in {0} and press [{1}] to {2}. || {0} の行にカーソルを置いて、[{1}] で{2}。
+You can also select several lines and do them all at once. || 何行かまとめて選択してから押してもかまいません。
+Alignment applies to the whole paragraph, so you do not need to select the text. || 配置は段落全体にかかるので、文字を選択しなくてもかまいません。
+Put the cursor in {0} and press [{1}] to change the line spacing to [{2}]. || {0} の段落にカーソルを置いて、[{1}] で行間を [{2}] に変えてください。
+Line and Paragraph Spacing || 行と段落の間隔
+@{0}부터 {1}까지 선택하고 글머리
+Select from {0} to {1} and add bullets. || {0} から {1} までを選択して、箇条書きにしてください。
+Bullets || 箇条書き
+Drag from the start of the first line to the end of the last line to select several paragraphs. || 最初の行の先頭から最後の行の終わりまでドラッグすると、複数の段落を選択できます。
+@맨 아래 빈 줄에
+On the empty line at the bottom, insert a table with [{0}] rows and [{1}] columns. || いちばん下の空いた行に、[{0}] 行 [{1}] 列の表を入れてください。
+Insert || 挿入
+Table || 表
+{0} x {1} Table || {0} x {1} 表
+Type || 入力
+@격자에 없으면
+If the grid is too small, use Insert, Table, Insert Table and enter {0} columns and {1} rows. || マス目が足りないときは、挿入、表、表の挿入で列数 {0}、行数 {1} を入れてください。
+(empty) || (空欄)
+At each │ press [Tab] to move to the next cell. || │ のところで [Tab] を押して次のセルに移ってください。
+All the text is there, but some of it is in the wrong cell. Check that each item is in the same row and column as the example. || 文字はすべてありますが、セルの位置が違います。見本と同じ行、同じ列にあるか確認してください。
+@ 등
+ and more || など
+ || 
+Make the heading cells {0}{1} bold and centered. || 見出しのセル {0}{1} を太字にして、中央に揃えてください。
+@칸을 끌어서
+Drag across the cells to select several at once. || セルをドラッグすると、まとめて選択できます。
+Give the same heading cells a light background color. || 同じ見出しのセルに、薄い背景色を付けてください。
+Table Design || テーブル デザイン
+Shading || 塗りつぶし
+Any color is fine. Pick a light one so the text is easy to read. || 色は自由です。文字が読みやすい薄い色を選んでください。
+@레이아웃(표)
+Layout (table) || レイアウト (表)
+Merge Cells || セルの結合
+Drag to select the cells you want to merge, then click the button. || 結合するセルをドラッグで選択してから押してください。
+Different cells were merged. Press [Ctrl + Z] to undo, then merge row {0}. || 別のセルが結合されました。[Ctrl + Z] で元に戻して、{0} 行目を結合してください。
+@표에 줄을
+Add one more row to the table. || 表に行をもう1つ追加してください。
+Insert Below || 下に行を挿入
+Pressing [Tab] in the last cell also adds a row. || 表の最後のセルで [Tab] を押しても行が増えます。
+Click the {0} cell and add the total with a table formula. || {0} のセルをクリックして、表の計算式で合計を入れてください。
+Formula || 計算式
+OK || OK
+@표 레이아웃
+Table Layout || テーブル レイアウト
+Formula cell || 計算式の欄
+This adds up all the numbers above. If you change a number later, click the result and press F9 to recalculate. || 上の数字をすべて足すという意味です。数字を直したあとは、結果をクリックして F9 を押すと計算し直されます。
+The total is in the wrong row. Put it in the {0} cell. || 合計が別の行に入りました。{0} のセルに入れてください。
+You typed the number yourself. Delete it and use [Formula], so it can be recalculated when the numbers change. || 数字を直接入力しています。消してから [計算式] で入れてください。そうすれば、数字が変わったときに計算し直せます。
+@쪽 번호를
+Add page numbers. || ページ番号を入れてください。
+Page Number || ページ番号
+Bottom of Page || ページの下部
+Plain Number 2 || 番号のみ 2
+Then click [Close Header and Footer], or double-click the body text to go back. || 入れたあとは [ヘッダーとフッターを閉じる] を押すか、本文をダブルクリックすると戻ります。
+@머리글
+Header || ヘッダー
+In the {0}, type the text below. || {0}に下の文を入れてください。
+Blank || 空白
+You can also double-click the very top of the page. When you finish, double-click the body text to leave. || 用紙のいちばん上をダブルクリックしてもかまいません。終わったら本文をダブルクリックして戻ってください。
+@용지를 가로로
+Change the page to landscape. || 用紙を横向きに変えてください。
+Layout || レイアウト
+Orientation || 印刷の向き
+Landscape || 横
+Settings || 設定
+@왼쪽 여백을
+Set the left margin to [{0}mm]. Make the right margin the same. || 左の余白を [{0}mm] に変えてください。右も同じにします。
+Margins || 余白
+Custom Margins || ユーザー設定の余白
+Left margin box || 左余白の欄
+Click just before {0} and press [Ctrl + Enter]. || {0} のすぐ前をクリックして [Ctrl + Enter] を押してください。
+This is more reliable than pressing Enter many times. The text always starts on a new page, even if the part before it grows. || Enter を何度も押すより確実です。前の内容が増えても、必ず新しいページから始まります。
+@또는 삽입
+or Insert || または 挿入
+Page Break || ページ区切り
+Press [Ctrl + H] and replace every "{0}" with [{2}]. || [Ctrl + H] で "{0}" をすべて [{2}] に置き換えてください。
+Replace with box || 置換後の文字列の欄
+or Home || または ホーム
+Replace || 置換
+Replace All || すべて置換
+@여러 곳이
+Every match changed at once. || 何か所も一度に変わりました。
+Press [Ctrl + P] to check how it will print. || [Ctrl + P] で印刷の見た目を確認してください。
+Check that it fits on the page and no table is cut off. Press Esc to come back, then click the button below. || 1ページに収まっているか、表が切れていないかを見ます。Esc で戻ったら、下のボタンを押してください。
+Press [{0}] to save the document. || [{0}] で保存してみましょう。
+File name || ファイル名
+@날짜와 제목을
+Putting the date and title in the file name makes it easy to find later. Note which folder you save it in. || 日付と題名をファイル名に入れておくと、あとで探しやすくなります。どのフォルダーに保存するかも見ておきましょう。
+The file is saved, but the name is different. It is now {0}. Save it under the other name. || 保存はできましたが、名前が違います。今の名前は {0} です。別の名前で保存してみてください。
+I saved it || 保存しました
+Press [{0}] to save it under a new name. || [{0}] を押して、別の名前で保存してください。
+The original file stays as it was, and your edited document becomes a new file. || 元のファイルはそのまま残り、直した文書が新しいファイルになります。
+@또는 파일
+or File || または ファイル
+Save As || 名前を付けて保存
+Close the document, then find the saved file and open it again. || 文書を閉じて、保存したファイルを探してもう一度開いてみましょう。
+Look in your [Documents] folder or the recent files in the [File] menu. If the guide window closes, open it again and come back to the last step of this lesson. When you have found the file, click the button below. || [ドキュメント] フォルダーか、[ファイル] メニューの最近使ったファイルから探せます。案内画面が閉じたら開き直して、このコースの最後の手順に戻ってください。見つかったら下のボタンを押してください。
+@{0} 줄을 선택해
+Select the line {0}, copy it with [Ctrl + C], then paste it on the empty line at the bottom with [Ctrl + V]. || {0} の行を選択して [Ctrl + C] でコピーし、いちばん下の空いた行に [Ctrl + V] で貼り付けてください。
+{0} Hold Ctrl and press C once to copy. Nothing changes on the screen. || {0} Ctrl を押したまま C を1回押すとコピーされます。画面は変わりません。
+Change the line {0} to the text below. || {0} の行を下のように直してください。
+Delete only the part that changed and type it again. Do not add a new line. || 変わった部分だけ消して打ち直せば大丈夫です。新しい行は作らないでください。
+You added a new line and the old one is still there. Delete the old line. || 新しい行ができて、前の行も残っています。前の行は消してください。
+@12월 정기
+December Team Meeting || 12月 定例会議のお知らせ
+Date: Monday, December 28, 2026, 10:00 a.m. || 日時: 2026年12月28日(月) 午前10時
+Place: Meeting Room, 3rd floor || 場所: 3階 会議室
+Please bring: your department's budget plan for next year || 持ち物: 部署ごとの来年度予算案
+Documents || 書類
+@회의 안내문
+Meeting notice || 会議の案内文
+Before you email it, check the file name, the date and the attachment once more. || メールで送る前に、ファイル名、日付、添付ファイルをもう一度確認しましょう。
+Type the details of the meeting. || 案内の内容を入力してください。
+Our regular meeting will be held as follows. || 下記のとおり定例会議を開きます。
+Place: Conference Hall, 5th floor || 場所: 5階 大会議室
+You were told that the place has changed. Edit only that part. || 場所が変わったと連絡がありました。変わった部分だけ直してください。
+@봄맞이
+Spring Walking Day || 春のウォーキング会のお知らせ
+Date: Saturday, April 10, 2027, 9:00 a.m. || 日時: 2027年4月10日(土) 午前9時
+Place: Main gate, Green Park || 場所: みどり公園 正門
+On your own || ひとりで挑戦
+@혼자 만드는
+Event notice on your own || ひとりで作る行事の案内文
+If you got stuck anywhere, change the numbers and names and try once more. || つまずいたところは、数字と名前を変えてもう一度やってみましょう。
+Type the title, date, place and what to bring, one per line. || 題名、日時、場所、持ち物を1行ずつ書いてください。
+Please bring: comfortable shoes and water || 持ち物: 歩きやすい靴と水
+Write the schedule in the table. || 当日の流れを表に書いてください。
+@시간|내용
+Time|Activity || 時間|内容
+09:00|Warm-up || 09:00|準備運動
+09:20|Two laps of the park || 09:20|公園を2周
+Time || 時間
+Activity || 内容
+Date: Saturday, April 17, 2027, 9:00 a.m. || 日時: 2027年4月17日(土) 午前9時
+The event has moved back one week. || 行事の日が1週間延びました。
+Walking Day notice || ウォーキング会の案内文
+@안녕하세요. 총무팀
+Hello. This is Emma Clark from the Office Team. || お疲れさまです。総務部の佐藤です。
+Here is the schedule for next week's equipment check. || 来週の備品点検の日程をお知らせします。
+Please leave your desk clear during the check. || 点検の時間は席を空けてください。
+First steps || はじめの一歩
+@한 줄 쓰고
+Write a line and save || 1行書いて保存する
+Open, type, save, open again. Once you can do these four on your own, the rest is practice. || 文書を開く、入力する、保存する、開き直す。この4つがひとりでできれば、あとは練習だけです。
+Nice to meet you. || こんにちは。はじめまして。
+The blinking bar that shows where text will go is called the cursor. Click the blank page once, then type. || 文字が入る場所で点滅している棒をカーソルといいます。白い用紙を1回クリックしてから入力してください。
+Hold Shift while you type the first letter to get a capital H. || キーボードの [半角/全角] キーを1回押すと英字が入力できます。もう一度押すと日本語に戻ります。最初の文字は Shift を押したまま打ってください。
+First steps practice || はじめの練習
+Basics || 基本
+@글 입력과
+Type and format text || 文字の入力と飾り
+Write all the text first and format it later. That is the fastest order. || 先に文字をすべて書いて、飾りはあとから。この順番がいちばん速くできます。
+Equipment Check || 備品点検のお知らせ
+Start with the title. You will change the size and alignment later, so just type for now. || 題名から書きます。大きさや配置はあとで変えるので、今は文字だけ打ってください。
+Now type three more lines. || 続けて3行入力してください。
+Press Enter at the end of each line. || 1行終わるたびに Enter を押してください。
+@문단 다듬기
+Tidy up paragraphs || 段落を整える
+Alignment, line spacing and bullets all apply to whole paragraphs. || 配置、行間、箇条書きは、どれも段落にかかります。
+What to bring || 持ち物
+Type three things to bring, one per line. || 持ち物を3つ、1行に1つずつ入力してください。
+Photo ID || 身分証明書
+Laptop and charger || ノートパソコンと充電器
+Three copies of the handout || 会議資料 3部
+@표 만들기
+Make a table || 表を作る
+Choose the rows and columns first, then fill the table in, moving with Tab. || 行と列の数を決めて入れ、Tab で移りながら埋めていきます。
+Equipment request || 備品の申請一覧
+Type the headings in the first row. || 1行目に見出しを入力してください。
+Item|Qty|Reason || 品名|数量|理由
+Fill in the next two rows. || 残りの2行を埋めてください。
+Mouse|2|Broken || マウス|2|故障
+Monitor stand|1|New employee || モニター台|1|新入社員
+Fill in the new row. || 新しくできた行を埋めてください。
+Keyboard|1|Replacement || キーボード|1|交換
+Item || 品名
+Qty || 数量
+Reason || 理由
+@칸 합치기와
+Merge cells and add a total || セルの結合と合計
+A merged cell makes the total row easier to read. || 合計の行は、セルを結合しておくと読みやすくなります。
+Fill in the table. || 表を埋めてください。
+Item|Qty|Amount || 品名|数量|金額
+Mouse|2|30,000 || マウス|2|30,000
+Keyboard|1|45,000 || キーボード|1|45,000
+Total || 合計
+@합계 줄의
+last cell of the Total row || 合計の行の最後
+Merge the "Total" cell with the empty cell to its right. || "合計" のセルと、すぐ右の空いたセルを結合してください。
+Amount || 金額
+Headers and page numbers || ページの飾り
+Add page numbers and a header once, and they appear on every page. || ページ番号とヘッダーは、1回入れればすべてのページに出ます。
+Type two lines. || 2行入力してください。
+Part 1 Overview || 第1章 現状
+Part 2 Plan || 第2章 計画
+For internal review || 社内確認用
+@단축키
+Shortcuts || ショートカット
+Fix text fast || すばやく直す
+Ctrl + H to replace, Ctrl + Z to undo, F4 to repeat the last action. Learn these three first. || Ctrl + H で置換、Ctrl + Z で元に戻す、F4 で直前の操作の繰り返し。まずこの3つを覚えましょう。
+Type three lines. || 3行入力してください。
+Sales Team 1 meets on Monday. || 営業1課の会議は月曜日です。
+Sales Team 1 keeps its files in the shared folder. || 営業1課の資料は共有フォルダーにあります。
+The Office Team meets on Tuesday. || 総務部の会議は火曜日です。
+Sales Team 1 || 営業1課
+@국내영업팀
+Field Sales || 国内営業課
+Field Sales meets on Monday. || 国内営業課の会議は月曜日です。
+Field Sales keeps its files in the shared folder. || 国内営業課の資料は共有フォルダーにあります。
+Meeting schedule || 会議の予定

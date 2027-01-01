@@ -1,0 +1,17 @@
+@이 컴퓨터에서
+{0} was not found on this computer. || このパソコンに {0} が見つかりません。
+Tables and sums || 表と計算
+Reports and resumes || 報告書と履歴書
+Presentations || 発表資料
+@무엇을
+What would you like to learn? || 何を練習しますか？
+The program opens with a guide window beside it. || 選んだソフトが開き、横に案内画面が並びます。
+Not on this computer || このパソコンにありません
+Your practice documents are checked only on this computer and are never sent anywhere. || 練習する文書の内容はこのパソコンの中だけで確認し、外には送りません。
+This app needs Excel, Word or PowerPoint installed on your computer. || このアプリを使うには、Excel、Word、PowerPoint のどれかがパソコンに入っている必要があります。
+@개인정보
+Privacy policy || プライバシー ポリシー
+The address could not be opened. {0} || アドレスを開けませんでした。{0}
+Characters and artwork © 2026 Pointspot101\nAn independent app, not affiliated with Microsoft. Product names are trademarks of their owners. || キャラクターと絵 © 2026 Pointspot101\nMicrosoft とは関係のない独立したアプリです。製品名は各社の商標です。
+Opening {0}. || {0} を開いています。
+Could not connect to {0}. If a dialog box is open or you are typing in a cell, close it and click again.\n({1}) || {0} につながりませんでした。開いているダイアログや入力中のセルがあれば閉じて、もう一度押してください。\n({1})

@@ -1,0 +1,13 @@
+@데이터
+Data || データ
+View || 表示
+Design || デザイン
+Transitions || 画面切り替え
+Slide Show || スライド ショー
+Shape Format || 図形の書式
+@파일
+File || ファイル
+Home or Formulas || ホーム または 数式
+^\d x \d Table$ || ^\d x \d 表$
+or  || または 
+B || い

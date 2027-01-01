@@ -1,0 +1,25 @@
+@그렇게
+I did it || できました
+^(\d{1,2}\.(?!\d)|\d{1,2}\)|[-•·○●□■◦▪※▶]) || ^(\d{1,2}\.(?!\d)|\d{1,2}\)|[-•·・○●□■◦▪※▶])
+Reading stopped || 読み取りを中止しました
+@S혼자
+SOn my own || S自力
+HWith a hint || Hヒントを見て
+GGuided || G案内どおり
+CSelf-checked || C自分で確認
+XSkipped || Xスキップ
+.Left || .残り
+@프로그램,과정
+Program,Lesson,Date,Step,Instruction,Result\r\n || プログラム,コース,日付,手順,案内,結果\r\n
+On my own || 自力でできた
+With a hint || ヒントを見た
+Guided || 案内どおり
+Self-checked || 自分で確認
+Skipped || スキップ
+Not yet || まだ
+@마지막 확인
+Final check,{0},,,,{1}\r\n || 最終確認,{0},,,,{1}\r\n
+Document Class || 文書教室
+Office Coach || オフィス練習
+@완성본
+Finished samples || 完成見本

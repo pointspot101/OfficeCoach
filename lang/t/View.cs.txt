@@ -1,0 +1,203 @@
+@정보원
+Info Agent || 情報員
+Kind and patient. || やさしく教えます。
+Hello. I'll guide you from right here. || こんにちは。横でご案内しますね。
+Type this in {0}. || {0}に、このとおり入力してくださいね。
+Type this, just as it is. || このとおり入力してくださいね。
+Click these in order. || この順番で押してみてください。
+Go ahead. I'll be watching. || その間、見ていますね。
+Take your time. || ゆっくりで大丈夫ですよ。
+That's all right. Let's try again. || 大丈夫ですよ。もう一度やってみましょう。
+Shall we go back to your practice document? || さっき練習していた文書に戻りましょうか？
+You made it to the end! || 最後までできました！
+@잘하셨어요
+Well done! || よくできました！
+That's right! || 正解です！
+Great, on to the next one. || いいですね、次に進みましょう。
+Security Agent || 保安員
+Short and precise. || 短く正確に。
+Security Agent here. Let's build this up from the basics. || 保安員です。基礎から順に進めます。
+Enter this in {0}. || {0}に、そのまま入力してください。
+Enter it exactly. || そのまま入力してください。
+Click in this order. || この順に押してください。
+@지켜보고
+I'm watching. Proceed. || 見ています。進めてください。
+No rush. One step at a time. || 急ぐことはありません。1つずつ進めます。
+No problem. Check it and go again. || 問題ありません。確認してもう一度です。
+Mission complete. Good work. || 任務完了です。お疲れさまでした。
+Correct. || 正確です。
+Confirmed. || 確認しました。
+Good. Next one. || いいでしょう。次に進みます。
+@사용법
+Basics || 使い方
+8 weeks || 8週コース
+My record || 学習記録
+Open sample || 完成見本を開く
+Shortcuts || ショートカット一覧
+Voice off || 音声を切る
+Repeat || もう一度聞く
+Speed || 速さ
+Choose {0} || {0}を選ぶ
+@한 주에
+Once a week, 90 minutes. {0}. || 週に1回、90分です。{0}。
+Only the weeks that use this program are shown. || このソフトを使う週だけを表示しています。
+Week {0}. {1} || 第{0}週 {1}
+Together: {0}. || 一緒に: {0}。
+On your own: {0} || ひとりで: {0}
+Did it alone || ひとりでできた
+Did it with hints || ヒントを見てできた
+Needs practice || もっと練習
+Writing || 文書作成
+Sums || 計算
+Editing || 修正
+Save and reopen || 保存と開き直し
+@아직 기록이
+No records yet. Start a lesson and it will appear here. || まだ記録がありません。コースを始めると、ここに残ります。
+Final check for the 8-week course || 8週コースの最終確認
+Each click changes the result. You or your teacher can choose it. || 押すたびに結果が変わります。本人か講師が選んでください。
+Save to a file || ファイルに残す
+Save as a spreadsheet file || 表のファイルに保存
+Learning record {0}.csv || 学習記録 {0}.csv
+Saved as [{0}] in the practice folder inside Documents. It does not contain your name or any document content. || ドキュメントの中の練習用フォルダーに [{0}] として保存しました。名前や文書の内容は入っていません。
+Could not save. {0} || 保存できませんでした。{0}
+Color || 色
+High contrast || ハイコントラスト
+Button size || ボタンの大きさ
+Large || 大きく
+Practice mode || 練習方法
+Guided || 案内を見ながら
+No hints || ヒントなし
+Show where to click || 押す場所の表示
+On || オン
+Off || オフ
+@음성
+Voice || 音声
+Reading speed || 読む速さ
+I will read at this speed. || この速さで読みます。
+Guide || 案内役
+More || その他
+, selected || 、選択中
+@완성본 파일이
+The sample file is missing. Please install the program again. || 完成見本のファイルがありません。もう一度インストールしてください。
+Could not open the sample. {0} || 完成見本を開けませんでした。{0}
+You are typing in a cell. Press [Enter], then click [Start] again. || セルに入力中です。[Enter] を押してから、もう一度 [始める] を押してください。
+Excel is waiting for input in a cell. Click an empty cell, press [Esc], then click [Start over] again. || Excel がセルの入力待ちです。シートの空いたセルを1回押して [Esc] を押し、もう一度 [最初から] を押してください。
+Could not start. If you are editing a cell or text, press Esc. If [Enable Editing] is shown at the top, click it and try again. ({0}) || 始められませんでした。セルや文字を編集中なら Esc を押し、上に [編集を有効にする] が出ていれば押してから、もう一度お試しください。({0})
+Good job. || よくできました。
+This step was skipped. You can do it later. || この手順はスキップしました。あとでもう一度できます。
+@앞 단계로
+You are back at the previous step. Try it again, or click [Next] to leave it as it is. || 前の手順に戻りました。もう一度やるか、そのままにするなら [次へ] を押してください。
+You have already done this step. || もう終わった手順です。
+This is a step you skipped. || スキップした手順です。
+This computer has no English voice. Add one in Windows [Settings], [Time & language], [Speech], then click again. || このパソコンには日本語の音声がありません。Windows の [設定]、[時刻と言語]、[音声認識] で日本語の音声を追加してから、もう一度押してください。
+On the sheet tabs || 下のシート見出し
+The practice || 練習用の
+You reached the end, but some steps were skipped. || 最後まで来ました。スキップした手順があります。
+If you get stuck, click Show hint. || 困ったら、ヒントを見るを押してください。
+@문서를 읽지
+Cannot read || 文書を読み取れ
+Cannot read the document. If you are typing, press Enter. If a dialog box is open, close it. || 文書を読み取れません。入力中なら Enter を押し、開いている画面があれば閉じてください。
+You are typing in a cell. Press [Enter] when you finish, or [Esc] to cancel. || セルに入力中です。書き終わったら [Enter] を押してください。間違えたときは [Esc] を押してください。
+This shows {0}, which means an error. Check the function name, brackets, commas and quotation marks. || {0} エラーです。関数名、かっこ、カンマ、引用符を確認してください。
+A formula must start with =. || 数式は先頭に = が必要です。
+{0} is different from the example. Check it again. || {0} の内容が見本と違います。もう一度確認してください。
+error || エラー
+@건너뛴 단계만
+Just finish the steps you skipped. || スキップした手順を終えれば完了です。
+Try it on your own. If you get stuck, click [Show hint]. || ひとりでやってみましょう。困ったら [ヒントを見る] を押してください。
+Guide: {0} || 案内役の{0}
+A new practice sheet is added when you start. If a saved file is open, practice starts in a new workbook. Your own work is not touched. || 始めると練習用の新しいシートができます。保存済みのファイルが開いているときは、新しいブックで始めます。作業中の内容には触れません。
+If the document is empty, practice starts here. Otherwise it starts in a new document. Your own work is not touched. || 白紙の文書ならここで始め、内容があれば新しい文書を作って始めます。作業中の文書には触れません。
+You can change your guide at any time and keep your progress. || 案内役はいつでも変えられ、進み具合はそのまま続きます。
+@셀 입력은
+Press Enter after typing in a cell.  || セルの入力は Enter を押すと確認されます。
+It checks when you stop typing for a moment.  || 入力を少し止めると確認します。
+Your work is checked automatically and the next step appears. {0}Everything stays on this computer. || 操作すると自動で確認して次に進みます。{0}文書の内容はこのパソコンの中だけで確認します。
+Do skipped steps || スキップした手順をやる
+Next lesson || 次のコース
+Compare with sample || 完成見本と比べる
+Do it again || もう一度やる
+I tried it || やってみました
+Skip || スキップ
+@이전
+Back || 前へ
+Next || 次へ
+Show hint || ヒントを見る
+Start || 始める
+See the sample first || 先に完成見本を見る
+Who would you like to learn with? || だれと練習しますか？
+@과 
+ for  || と 
+ for  || と 
+Close || 閉じる
+Voice on || 音声を出す
+Speed: {0} || 速さ: {0}
+@{0}, 일부
+{0}: partly done. {1} steps skipped || {0}、一部完了。スキップした手順 {1}個
+{0}: done! || {0} 完了！
+Make this on your own, without hints. If you get stuck, click [Show hint] at any time. {0} || ヒントなしでひとりで作る課題です。困ったらいつでも [ヒントを見る] を押してください。{0}
+(?i)drag|select|fill || ドラッグ|選択|コピー
+in {0} || {0}で
+Done ✓ || 完了 ✓
+Partly done, {0} skipped || 一部完了、スキップ {0}
+Save || 保存する
+@Ctrl + 방향키
+Ctrl + Arrow|Go to the edge of the data || Ctrl + 矢印|データの端に移動
+Ctrl + Shift + Arrow|Select to the edge || Ctrl + Shift + 矢印|端まで選択
+Ctrl + Home|Go to the first cell || Ctrl + Home|最初のセルへ
+F2|Edit the cell || F2|セルの内容を編集
+F4|Lock a cell with $ (in a formula) || F4|セルを $ で固定 (数式の入力中)
+Ctrl + D|Fill down || Ctrl + D|下にコピー
+Alt + =|AutoSum || Alt + Shift + =|オート SUM
+Ctrl + ;|Today's date || Ctrl + ;|今日の日付
+Alt + Enter|New line inside a cell || Alt + Enter|セルの中で改行
+Ctrl + 1|Format cells || Ctrl + 1|セルの書式設定
+@Ctrl + Shift + 1
+Ctrl + Shift + 1|Thousands separator || Ctrl + Shift + 1|桁区切りのカンマ
+Ctrl + Shift + 5|Percent || Ctrl + Shift + 5|パーセント
+Ctrl + Shift + 7|Outside border || Ctrl + Shift + 6|外枠の罫線
+Ctrl + Shift + L|Filter on or off || Ctrl + Shift + L|フィルターのオン、オフ
+Alt + F8|Macro list || Alt + F8|マクロの一覧
+Alt + F11|Macro editor || Alt + F11|マクロの編集画面
+Ctrl + E|Center || Ctrl + E|中央揃え
+Ctrl + L|Align left || Ctrl + L|左揃え
+Ctrl + R|Align right || Ctrl + R|右揃え
+Ctrl + J|Justify || Ctrl + J|両端揃え
+@Ctrl + 1 / 5
+Ctrl + 1 / 5 / 2|Line spacing 1 / 1.5 / 2 || Ctrl + 1 / 5 / 2|行間 1 / 1.5 / 2
+Ctrl + ] / [|Larger / smaller text || Ctrl + ] / [|文字を大きく / 小さく
+Ctrl + Enter|New page || Ctrl + Enter|新しいページ
+Ctrl + End|End of the document || Ctrl + End|文書の最後へ
+F4|Repeat the last action || F4|直前の操作を繰り返す
+F9|Recalculate table formulas || F9|表の計算式を計算し直す
+Ctrl + Alt + 1|Heading 1 style || Ctrl + Alt + 1|見出し 1 スタイル
+Ctrl + M|New slide || Ctrl + M|新しいスライド
+Ctrl + D|Duplicate || Ctrl + D|複製
+Ctrl + G|Group || Ctrl + G|グループ化
+@Shift + 끌기
+Shift + Drag|Move in a straight line || Shift + ドラッグ|まっすぐ動かす
+Ctrl + Drag|Move a copy || Ctrl + ドラッグ|コピーして動かす
+F5|Present from the beginning || F5|最初から発表
+Shift + F5|Present from this slide || Shift + F5|今のスライドから発表
+B|Black screen while presenting || B|発表中に画面を黒くする
+Ctrl + Z|Undo || Ctrl + Z|元に戻す
+Ctrl + C / X / V|Copy / Cut / Paste || Ctrl + C / X / V|コピー / 切り取り / 貼り付け
+Ctrl + A|Select all || Ctrl + A|すべて選択
+Ctrl + B / U|Bold / Underline || Ctrl + B / U|太字 / 下線
+Ctrl + H|Replace || Ctrl + H|置換
+@Ctrl + P
+Ctrl + P|Print || Ctrl + P|印刷
+Ctrl + S|Save || Ctrl + S|保存
+Drag the small square || ドラッグしてコピー
+Extra options || 追加のオプション
+You clicked here || 今押した場所
+^(\d+) x (\d+) Table$ || ^(\d+) x (\d+) 表$
+Choose one from the open list. || 開いた一覧から1つ選んでください。
+In the open grid, click where {0} columns and {1} rows are highlighted. || 開いたマス目で、横 {0}、縦 {1} に色が付くところを押してください。
+In the open menu, find and click [{0}]. || 開いたメニューから [{0}] を探して押してください。
+@[{0}]{1} 누르세요
+Click [{0}]. || [{0}] を押してください。
+ If you cannot see it, scroll the sheet up. || 画面に見えないときは、シートを上に動かしてみてください。
+You clicked: [{0}]{1}\n || 今押した場所: [{0}]{1}\n
+Click next: {0} || 次に押す場所: {0}
+No button {0} || ボタンなし {0}
